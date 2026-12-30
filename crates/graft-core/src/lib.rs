@@ -11,6 +11,7 @@ pub mod emit;
 pub mod mutate;
 pub mod page;
 pub mod raw;
+pub mod store;
 
 pub use page::{Block, FieldKind, GroupRole, Note, PageModel};
 pub use raw::{RawNode, Shadow};

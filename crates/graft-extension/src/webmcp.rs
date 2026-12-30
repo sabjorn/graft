@@ -34,6 +34,7 @@ pub fn register() -> Result<bool, JsError> {
 
     register_read_tools(&model_context)?;
     register_edit_tools(&model_context)?;
+    register_storage_tools(&model_context)?;
 
     Ok(true)
 }
@@ -88,6 +89,53 @@ fn register_read_tools(model_context: &JsValue) -> Result<(), JsError> {
             Ok(format!("echo: {text}"))
         },
     )?;
+    Ok(())
+}
+
+/// Tools whose work is asynchronous, so they resolve the promise rather than returning.
+fn register_storage_tools(model_context: &JsValue) -> Result<(), JsError> {
+    register_async_tool(
+        model_context,
+        "graft_save_design",
+        "Saves the current design to IndexedDB, keyed by a URL pattern. Without a pattern it \
+         saves for the whole origin. Revisiting a matching URL restores it automatically.",
+        &serde_json::json!({
+            "type": "object",
+            "properties": {
+                "pattern": {
+                    "type": "string",
+                    "description": "URL glob, e.g. https://bandcamp.com/album/*. Defaults to the origin.",
+                },
+            },
+        }),
+        |input| {
+            let pattern = input
+                .get("pattern")
+                .and_then(serde_json::Value::as_str)
+                .map(ToOwned::to_owned);
+            Box::pin(crate::state::save_design(pattern))
+        },
+    )?;
+
+    register_async_tool(
+        model_context,
+        "graft_forget_design",
+        "Deletes the saved design stored under a URL pattern.",
+        &serde_json::json!({
+            "type": "object",
+            "properties": { "pattern": { "type": "string" } },
+            "required": ["pattern"],
+        }),
+        |input| {
+            let pattern = input
+                .get("pattern")
+                .and_then(serde_json::Value::as_str)
+                .unwrap_or_default()
+                .to_owned();
+            Box::pin(async move { crate::state::forget_design(&pattern).await })
+        },
+    )?;
+
     Ok(())
 }
 
@@ -182,6 +230,42 @@ fn require_str(input: &serde_json::Value, key: &str) -> Result<String, String> {
 /// A tool implementation: JSON in, a text response out.
 type Handler = fn(&serde_json::Value) -> Result<String, String>;
 
+/// An asynchronous tool implementation, for the ones that touch IndexedDB.
+type AsyncHandler =
+    fn(&serde_json::Value) -> std::pin::Pin<Box<dyn Future<Output = Result<String, String>>>>;
+
+/// Registers a tool whose work happens off the call stack.
+///
+/// WebMCP already expects `execute` to return a promise, so the only difference from
+/// [`register_tool`] is that this one resolves it later instead of immediately.
+fn register_async_tool(
+    model_context: &JsValue,
+    name: &str,
+    description: &str,
+    input_schema: &serde_json::Value,
+    handler: AsyncHandler,
+) -> Result<(), JsError> {
+    let descriptor = Object::new();
+    set(&descriptor, "name", &name.into())?;
+    set(&descriptor, "description", &description.into())?;
+    set(&descriptor, "inputSchema", &to_js(input_schema)?)?;
+
+    let execute = Closure::<dyn Fn(JsValue) -> Promise>::new(move |input: JsValue| {
+        let parsed = serde_wasm_value(&input);
+        wasm_bindgen_futures::future_to_promise(async move {
+            let (text, is_error) = match handler(&parsed).await {
+                Ok(text) => (text, false),
+                Err(message) => (message, true),
+            };
+            content_response(&text, is_error).map_err(Into::into)
+        })
+    });
+    set(&descriptor, "execute", execute.as_ref())?;
+    execute.forget();
+
+    call_register(model_context, name, &descriptor)
+}
+
 /// Builds the descriptor WebMCP expects and hands it to `modelContext.registerTool`.
 fn register_tool(
     model_context: &JsValue,
@@ -203,12 +287,17 @@ fn register_tool(
     // outlive this function. It is leaked deliberately; tools live as long as the document.
     execute.forget();
 
+    call_register(model_context, name, &descriptor)
+}
+
+/// Hands a finished descriptor to `document.modelContext.registerTool`.
+fn call_register(model_context: &JsValue, name: &str, descriptor: &Object) -> Result<(), JsError> {
     let register = Reflect::get(model_context, &"registerTool".into())
         .ok()
         .and_then(|f| f.dyn_into::<Function>().ok())
         .ok_or_else(|| JsError::new("document.modelContext.registerTool is not a function"))?;
     register
-        .call1(model_context, &descriptor)
+        .call1(model_context, descriptor)
         .map_err(|e| JsError::new(&format!("registerTool({name}) failed: {e:?}")))?;
     Ok(())
 }

@@ -9,6 +9,7 @@
 
 mod menu;
 mod state;
+mod storage;
 mod takeover;
 mod webmcp;
 

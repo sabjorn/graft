@@ -10,6 +10,7 @@ use crate::takeover::{Takeover, take_over};
 use graft_core::PageModel;
 use graft_core::emit::emit_surface;
 use graft_core::mutate::{self, Direction};
+use graft_core::store::UrlPattern;
 use graft_dom::{SettleOptions, current_url, sleep_ms, wait_for_change, wait_for_settled_dom};
 use serde_json::Value;
 
@@ -56,6 +57,14 @@ pub async fn watch() {
         PAGE_MODEL.with_borrow_mut(|slot| *slot = Some(model));
         SURFACE.with_borrow_mut(|slot| *slot = Some(surface));
 
+        // F19: a saved design takes over on its own, without waiting to be asked. Checked
+        // after extraction so the page model still describes the real site -- which is what
+        // the agent reads, and what a re-save would otherwise overwrite with our own
+        // rendering.
+        if restore_saved_design(&document).await {
+            return;
+        }
+
         let url = current_url(&document);
         if wait_for_change(&document, &url).await.is_err() {
             return;
@@ -90,6 +99,68 @@ pub fn surface<T>(f: impl FnOnce(Option<&Value>) -> T) -> T {
 /// Whether the page has been taken over.
 pub fn is_taken_over() -> bool {
     TAKEOVER.with_borrow(Option::is_some)
+}
+
+/// The pattern the current page's design is saved under.
+///
+/// Defaults to the origin (F18's fallback) rather than the exact URL: a design made on one
+/// Bandcamp page is almost always meant for Bandcamp, and a user who wants it narrower can
+/// say so. `graft_save_design` takes an explicit pattern for that.
+fn default_pattern(document: &web_sys::Document) -> UrlPattern {
+    UrlPattern::origin_of(&current_url(document))
+}
+
+/// An ISO 8601 timestamp for "now".
+fn now() -> String {
+    js_sys::Date::new_0().to_iso_string().into()
+}
+
+/// Saves the current design (F18).
+///
+/// # Errors
+/// If the page has not been taken over, or IndexedDB refuses the write.
+pub async fn save_design(pattern: Option<String>) -> Result<String, String> {
+    let document = web_sys::window()
+        .and_then(|w| w.document())
+        .ok_or("no document")?;
+    let surface = SURFACE
+        .with_borrow(Clone::clone)
+        .ok_or("there is no surface to save yet")?;
+    let pattern = pattern.map_or_else(|| default_pattern(&document), |p| UrlPattern::new(&p));
+
+    crate::storage::save(&pattern, &surface, &now()).await?;
+    Ok(format!("saved the design for {pattern}"))
+}
+
+/// Forgets the design saved under `pattern`.
+///
+/// # Errors
+/// If IndexedDB refuses the delete.
+pub async fn forget_design(pattern: &str) -> Result<String, String> {
+    crate::storage::forget(&UrlPattern::new(pattern)).await?;
+    Ok(format!("forgot the design for {pattern}"))
+}
+
+/// Restores a saved design for this page, if one applies (F19).
+///
+/// Returns whether a design was found. Nothing happens when none matches, which is the
+/// ordinary case on most of the web.
+async fn restore_saved_design(document: &web_sys::Document) -> bool {
+    let url = current_url(document);
+    let Ok(Some(design)) = crate::storage::load_for(&url).await else {
+        return false;
+    };
+
+    let Ok(live) = take_over(document, &design.surface) else {
+        return false;
+    };
+    TAKEOVER.with_borrow_mut(|slot| *slot = Some(live));
+    // The restored design, not a freshly emitted one, is now what edits and exports act on.
+    SURFACE.with_borrow_mut(|slot| *slot = Some(design.surface));
+    if let Some(root) = document.document_element() {
+        let _ = root.set_attribute("data-graft-restored", design.pattern.as_str());
+    }
+    true
 }
 
 /// Removes a component and re-renders from the map (E15/E16).
