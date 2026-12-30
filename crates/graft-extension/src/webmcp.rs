@@ -64,6 +64,15 @@ pub fn register() -> Result<bool, JsError> {
 
     register_tool(
         &model_context,
+        "graft_take_over",
+        "Replaces the page with Graft's rendered A2UI surface: clears the body and every site \
+         stylesheet, then mounts the surface. Reload the page to get the original back.",
+        &serde_json::json!({ "type": "object", "properties": {} }),
+        |_| crate::state::begin_takeover(),
+    )?;
+
+    register_tool(
+        &model_context,
         "graft_echo",
         "Echoes its `text` argument back. A liveness probe for Graft's WebMCP surface.",
         &serde_json::json!({

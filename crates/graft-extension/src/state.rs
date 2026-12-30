@@ -5,6 +5,8 @@
 
 use std::cell::RefCell;
 
+use crate::takeover::{Takeover, take_over};
+
 use graft_core::PageModel;
 use graft_core::emit::emit_surface;
 use graft_dom::{SettleOptions, current_url, sleep_ms, wait_for_change, wait_for_settled_dom};
@@ -13,6 +15,7 @@ use serde_json::Value;
 thread_local! {
     static PAGE_MODEL: RefCell<Option<PageModel>> = const { RefCell::new(None) };
     static SURFACE: RefCell<Option<Value>> = const { RefCell::new(None) };
+    static TAKEOVER: RefCell<Option<Takeover>> = const { RefCell::new(None) };
 }
 
 /// The surface id every page gets. One page, one surface.
@@ -39,6 +42,13 @@ pub async fn watch() {
 
     loop {
         let _ = wait_for_settled_dom(&document, &SettleOptions::default()).await;
+
+        // After takeover the DOM is our own rendering, so re-extracting would model the
+        // surface rather than the site and overwrite the real page model with it.
+        if is_taken_over() {
+            return;
+        }
+
         let model = graft_dom::extract(&document);
         publish(&document, &model);
         let surface = emit_surface(&model, SURFACE_ID);
@@ -74,4 +84,38 @@ pub fn page_model<T>(f: impl FnOnce(Option<&PageModel>) -> T) -> T {
 /// The current `createSurface` message, if extraction has finished.
 pub fn surface<T>(f: impl FnOnce(Option<&Value>) -> T) -> T {
     SURFACE.with_borrow(|slot| f(slot.as_ref()))
+}
+
+/// Whether the page has been taken over.
+pub fn is_taken_over() -> bool {
+    TAKEOVER.with_borrow(Option::is_some)
+}
+
+/// Replaces the page with the rendered surface (D12).
+///
+/// # Errors
+/// If extraction has not finished, or the surface cannot be rendered.
+pub fn begin_takeover() -> Result<String, String> {
+    if is_taken_over() {
+        return Err("this page has already been taken over".to_owned());
+    }
+    let document = web_sys::window()
+        .and_then(|w| w.document())
+        .ok_or("no document")?;
+
+    let surface = SURFACE
+        .with_borrow(Clone::clone)
+        .ok_or("the surface is not ready yet; the DOM has not settled")?;
+    let components = surface["createSurface"]["components"]
+        .as_array()
+        .map_or(0, Vec::len);
+
+    let live = take_over(&document, &surface)?;
+    TAKEOVER.with_borrow_mut(|slot| *slot = Some(live));
+
+    // Re-extracting now would walk the surface we just rendered, so the watch loop is left
+    // holding the model of the original page -- which is the one that matters.
+    Ok(format!(
+        "took over the page: {components} components rendered"
+    ))
 }

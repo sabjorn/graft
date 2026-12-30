@@ -8,6 +8,10 @@
 //!
 //! Re-capture with `python3 scripts/capture-fixtures.py` after any emitter change.
 
+// Host-only: the schema validator and the A2UI runtime are native dev-dependencies, and this
+// whole suite exists so these checks need no browser.
+#![cfg(not(target_arch = "wasm32"))]
+
 mod catalog;
 
 use serde_json::Value;

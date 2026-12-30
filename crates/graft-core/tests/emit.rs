@@ -1,6 +1,10 @@
 //! Emitter tests: C9 (page model becomes one `createSurface`) and C10 (it validates against
 //! the upstream Basic Catalog schemas).
 
+// Host-only: the schema validator and the A2UI runtime are native dev-dependencies, and this
+// whole suite exists so these checks need no browser.
+#![cfg(not(target_arch = "wasm32"))]
+
 mod catalog;
 
 use graft_core::classify::classify;
@@ -114,9 +118,9 @@ fn c9_children_are_referenced_by_id_never_nested_inline() {
 }
 
 #[test]
-fn c9_headings_keep_their_level_even_though_the_catalog_cannot_render_it() {
-    // The Basic Catalog has no heading component: `variant` is only caption/body and `weight`
-    // is flex-grow, not font weight. The level survives in @accessibility or not at all.
+fn c9_headings_are_emphasised_with_markdown() {
+    // The catalog has no heading component, `weight` is flex-grow rather than font weight,
+    // and the runtime rejects `@accessibility`. Text's inline Markdown subset is what is left.
     let message = emit_surface(
         &model(vec![
             Block::Heading {
@@ -136,8 +140,46 @@ fn c9_headings_keep_their_level_even_though_the_catalog_cannot_render_it() {
         .filter(|c| c["component"] == "Text")
         .collect();
     assert_eq!(texts.len(), 2);
-    assert_eq!(texts[0]["@accessibility"]["label"], "Heading level 1");
-    assert_eq!(texts[1]["@accessibility"]["label"], "Heading level 5");
+    assert_eq!(texts[0]["text"], "**Big**");
+    assert_eq!(texts[1]["text"], "*Small*");
+}
+
+#[test]
+fn c9_headings_already_containing_markdown_are_left_alone() {
+    // Wrapping these would nest markers and the parser would render literal asterisks.
+    let message = emit_surface(
+        &model(vec![Block::Heading {
+            level: 1,
+            text: "Hot **deals**".into(),
+        }]),
+        "s1",
+    );
+
+    let text = components(&message)
+        .iter()
+        .find(|c| c["component"] == "Text")
+        .expect("a Text component");
+    assert_eq!(text["text"], "Hot **deals**");
+}
+
+#[test]
+fn c10_a_surface_with_a_reserved_key_is_rejected_by_the_runtime() {
+    // Guards the lesson directly: `@accessibility` is valid per the upstream ComponentCommon
+    // schema and refused by the runtime, so schema validity alone proves nothing.
+    let mut message = emit_surface(&model(vec![Block::Text { text: "hi".into() }]), "s1");
+    message["createSurface"]["components"][0]
+        .as_object_mut()
+        .expect("a component object")
+        .insert(
+            "@accessibility".to_owned(),
+            serde_json::json!({ "label": "nope" }),
+        );
+
+    let result = std::panic::catch_unwind(|| catalog::assert_runtime_accepts(&message));
+    assert!(
+        result.is_err(),
+        "the runtime should reject a reserved @ key"
+    );
 }
 
 #[test]

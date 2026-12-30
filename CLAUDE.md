@@ -103,6 +103,22 @@ Things the catalog does **not** let you do, each learned from a schema rejection
 - **Every input requires `value`**, and a literal there would be write-once, so inputs bind
   with `{"@path": "/fields/<name>"}` — which is also what populates `dataModel`.
 
+**Schema validity is necessary but not sufficient.** `a2ui-runtime` enforces rules the schemas
+do not — most sharply, it rejects any `@`-prefixed key except `@path` and `@call`, so
+`@accessibility` passes the upstream `ComponentCommon` schema and is then refused at render
+time. The symptom is a surface that validates, mounts and paints nothing, with the reason
+reaching only the `on_error` callback. `tests/catalog/mod.rs` therefore runs every surface
+through **both** the schemas and the real runtime.
+
+When a takeover renders blank, read `data-graft-render-error` on `<html>` — renderer errors are
+recorded there because content-script console output is invisible to CDP. Walk the error's
+source chain; the outer `Display` is usually just "the runtime reported an error".
+
+Two more things the renderer needs that are easy to miss: `HostBuilder::registry` must be given
+`RendererRegistry::basic()` (without it every node is "a component type with no renderer" and
+the host still reports success), and `on_outbound` is mandatory — the host refuses to build
+without one.
+
 ## WebMCP
 
 Flag-gated and known to move, so all of it lives in `crates/graft-extension/src/webmcp.rs`

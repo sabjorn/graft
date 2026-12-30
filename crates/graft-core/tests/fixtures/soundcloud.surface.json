@@ -287,18 +287,12 @@
       },
       {
         "component": "Text",
-        "text": "Discover Tracks and Playlists",
-        "@accessibility": {
-          "label": "Heading level 1"
-        },
+        "text": "**Discover Tracks and Playlists**",
         "id": "c32"
       },
       {
         "component": "Text",
-        "text": "Artists to watch out for",
-        "@accessibility": {
-          "label": "Heading level 2"
-        },
+        "text": "**Artists to watch out for**",
         "id": "c33"
       },
       {
@@ -829,10 +823,7 @@
       },
       {
         "component": "Text",
-        "text": "Curated by SoundCloud",
-        "@accessibility": {
-          "label": "Heading level 2"
-        },
+        "text": "**Curated by SoundCloud**",
         "id": "c90"
       },
       {
@@ -1363,10 +1354,7 @@
       },
       {
         "component": "Text",
-        "text": "Trending by genre",
-        "@accessibility": {
-          "label": "Heading level 2"
-        },
+        "text": "**Trending by genre**",
         "id": "c147"
       },
       {
@@ -1732,10 +1720,7 @@
       },
       {
         "component": "Text",
-        "text": "Go mobile",
-        "@accessibility": {
-          "label": "Heading level 4"
-        },
+        "text": "*Go mobile*",
         "id": "c189"
       },
       {
@@ -2152,10 +2137,7 @@
       },
       {
         "component": "Text",
-        "text": "Keep the scene alive & your vibe fresh",
-        "@accessibility": {
-          "label": "Heading level 2"
-        },
+        "text": "**Keep the scene alive & your vibe fresh**",
         "id": "c234"
       },
       {
@@ -2184,10 +2166,7 @@
       },
       {
         "component": "Text",
-        "text": "Personalized Ads",
-        "@accessibility": {
-          "label": "Heading level 3"
-        },
+        "text": "**Personalized Ads**",
         "id": "c238"
       },
       {
@@ -2271,10 +2250,7 @@
       },
       {
         "component": "Text",
-        "text": "About Your Privacy",
-        "@accessibility": {
-          "label": "Heading level 2"
-        },
+        "text": "**About Your Privacy**",
         "id": "c248"
       },
       {
@@ -2316,18 +2292,12 @@
       },
       {
         "component": "Text",
-        "text": "Manage Consent Preferences",
-        "@accessibility": {
-          "label": "Heading level 3"
-        },
+        "text": "**Manage Consent Preferences**",
         "id": "c253"
       },
       {
         "component": "Text",
-        "text": "Strictly Necessary Cookies",
-        "@accessibility": {
-          "label": "Heading level 4"
-        },
+        "text": "*Strictly Necessary Cookies*",
         "id": "c254"
       },
       {
@@ -2360,10 +2330,7 @@
       },
       {
         "component": "Text",
-        "text": "Functional Cookies",
-        "@accessibility": {
-          "label": "Heading level 4"
-        },
+        "text": "*Functional Cookies*",
         "id": "c259"
       },
       {
@@ -2415,10 +2382,7 @@
       },
       {
         "component": "Text",
-        "text": "Targeting Cookies",
-        "@accessibility": {
-          "label": "Heading level 4"
-        },
+        "text": "*Targeting Cookies*",
         "id": "c266"
       },
       {
@@ -2470,10 +2434,7 @@
       },
       {
         "component": "Text",
-        "text": "Performance Cookies",
-        "@accessibility": {
-          "label": "Heading level 4"
-        },
+        "text": "*Performance Cookies*",
         "id": "c273"
       },
       {
@@ -2534,10 +2495,7 @@
       },
       {
         "component": "Text",
-        "text": "Store and/or access information on a device 119 partners can use this purpose",
-        "@accessibility": {
-          "label": "Heading level 4"
-        },
+        "text": "*Store and/or access information on a device 119 partners can use this purpose*",
         "id": "c281"
       },
       {
@@ -2596,10 +2554,7 @@
       },
       {
         "component": "Text",
-        "text": "Personalised advertising and content, advertising and content measurement, audience research and services development 129 partners can use this purpose",
-        "@accessibility": {
-          "label": "Heading level 4"
-        },
+        "text": "*Personalised advertising and content, advertising and content measurement, audience research and services development 129 partners can use this purpose*",
         "id": "c289"
       },
       {
@@ -2617,10 +2572,7 @@
       },
       {
         "component": "Text",
-        "text": "Use limited data to select advertising 101 partners can use this purpose",
-        "@accessibility": {
-          "label": "Heading level 5"
-        },
+        "text": "*Use limited data to select advertising 101 partners can use this purpose*",
         "id": "c292"
       },
       {
@@ -2697,10 +2649,7 @@
       },
       {
         "component": "Text",
-        "text": "Create profiles for personalised advertising 96 partners can use this purpose",
-        "@accessibility": {
-          "label": "Heading level 5"
-        },
+        "text": "*Create profiles for personalised advertising 96 partners can use this purpose*",
         "id": "c302"
       },
       {
@@ -2752,10 +2701,7 @@
       },
       {
         "component": "Text",
-        "text": "Use profiles to select personalised advertising 95 partners can use this purpose",
-        "@accessibility": {
-          "label": "Heading level 5"
-        },
+        "text": "*Use profiles to select personalised advertising 95 partners can use this purpose*",
         "id": "c309"
       },
       {
@@ -2807,10 +2753,7 @@
       },
       {
         "component": "Text",
-        "text": "Create profiles to personalise content 33 partners can use this purpose",
-        "@accessibility": {
-          "label": "Heading level 5"
-        },
+        "text": "*Create profiles to personalise content 33 partners can use this purpose*",
         "id": "c316"
       },
       {
@@ -2862,10 +2805,7 @@
       },
       {
         "component": "Text",
-        "text": "Use profiles to select personalised content 31 partners can use this purpose",
-        "@accessibility": {
-          "label": "Heading level 5"
-        },
+        "text": "*Use profiles to select personalised content 31 partners can use this purpose*",
         "id": "c323"
       },
       {
@@ -2927,10 +2867,7 @@
       },
       {
         "component": "Text",
-        "text": "Measure advertising performance 123 partners can use this purpose",
-        "@accessibility": {
-          "label": "Heading level 5"
-        },
+        "text": "*Measure advertising performance 123 partners can use this purpose*",
         "id": "c331"
       },
       {
@@ -3020,10 +2957,7 @@
       },
       {
         "component": "Text",
-        "text": "Measure content performance 52 partners can use this purpose",
-        "@accessibility": {
-          "label": "Heading level 5"
-        },
+        "text": "*Measure content performance 52 partners can use this purpose*",
         "id": "c342"
       },
       {
@@ -3113,10 +3047,7 @@
       },
       {
         "component": "Text",
-        "text": "Understand audiences through statistics or combinations of data from different sources 87 partners can use this purpose",
-        "@accessibility": {
-          "label": "Heading level 5"
-        },
+        "text": "*Understand audiences through statistics or combinations of data from different sources 87 partners can use this purpose*",
         "id": "c353"
       },
       {
@@ -3206,10 +3137,7 @@
       },
       {
         "component": "Text",
-        "text": "Develop and improve services 105 partners can use this purpose",
-        "@accessibility": {
-          "label": "Heading level 5"
-        },
+        "text": "*Develop and improve services 105 partners can use this purpose*",
         "id": "c364"
       },
       {
@@ -3299,10 +3227,7 @@
       },
       {
         "component": "Text",
-        "text": "Use limited data to select content 21 partners can use this purpose",
-        "@accessibility": {
-          "label": "Heading level 5"
-        },
+        "text": "*Use limited data to select content 21 partners can use this purpose*",
         "id": "c375"
       },
       {
@@ -3421,10 +3346,7 @@
       },
       {
         "component": "Text",
-        "text": "Use precise geolocation data 51 partners can use this special feature",
-        "@accessibility": {
-          "label": "Heading level 4"
-        },
+        "text": "*Use precise geolocation data 51 partners can use this special feature*",
         "id": "c389"
       },
       {
@@ -3465,10 +3387,7 @@
       },
       {
         "component": "Text",
-        "text": "Identify devices based on information actively requested 16 partners can use this special feature",
-        "@accessibility": {
-          "label": "Heading level 4"
-        },
+        "text": "*Identify devices based on information actively requested 16 partners can use this special feature*",
         "id": "c395"
       },
       {
@@ -3509,10 +3428,7 @@
       },
       {
         "component": "Text",
-        "text": "Ensure security, prevent and detect fraud, and fix errors 100 partners can use this special purpose",
-        "@accessibility": {
-          "label": "Heading level 4"
-        },
+        "text": "*Ensure security, prevent and detect fraud, and fix errors 100 partners can use this special purpose*",
         "id": "c401"
       },
       {
@@ -3563,10 +3479,7 @@
       },
       {
         "component": "Text",
-        "text": "Deliver and present advertising and content 92 partners can use this special purpose",
-        "@accessibility": {
-          "label": "Heading level 4"
-        },
+        "text": "*Deliver and present advertising and content 92 partners can use this special purpose*",
         "id": "c408"
       },
       {
@@ -3617,10 +3530,7 @@
       },
       {
         "component": "Text",
-        "text": "Match and combine data from other data sources 88 partners can use this feature",
-        "@accessibility": {
-          "label": "Heading level 4"
-        },
+        "text": "*Match and combine data from other data sources 88 partners can use this feature*",
         "id": "c415"
       },
       {
@@ -3701,10 +3611,7 @@
       },
       {
         "component": "Text",
-        "text": "Link different devices 86 partners can use this feature",
-        "@accessibility": {
-          "label": "Heading level 4"
-        },
+        "text": "*Link different devices 86 partners can use this feature*",
         "id": "c425"
       },
       {
@@ -3785,10 +3692,7 @@
       },
       {
         "component": "Text",
-        "text": "Identify devices based on information transmitted automatically 90 partners can use this feature",
-        "@accessibility": {
-          "label": "Heading level 4"
-        },
+        "text": "*Identify devices based on information transmitted automatically 90 partners can use this feature*",
         "id": "c435"
       },
       {
@@ -3878,10 +3782,7 @@
       },
       {
         "component": "Text",
-        "text": "Save and communicate privacy choices 80 partners can use this special purpose",
-        "@accessibility": {
-          "label": "Heading level 4"
-        },
+        "text": "*Save and communicate privacy choices 80 partners can use this special purpose*",
         "id": "c446"
       },
       {
@@ -4007,10 +3908,7 @@
       },
       {
         "component": "Text",
-        "text": "Cookie List",
-        "@accessibility": {
-          "label": "Heading level 3"
-        },
+        "text": "**Cookie List**",
         "id": "c456"
       },
       {
@@ -4297,41 +4195,10 @@
         "id": "c493"
       },
       {
-        "component": "Text",
-        "text": "graft: leptos alive, clicks: 0",
-        "id": "c494"
-      },
-      {
-        "component": "Text",
-        "text": "click",
-        "id": "c495"
-      },
-      {
-        "component": "Button",
-        "child": "c495",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "click"
-            }
-          }
-        },
-        "id": "c496"
-      },
-      {
-        "component": "Column",
-        "children": [
-          "c494",
-          "c496"
-        ],
-        "id": "c497"
-      },
-      {
         "component": "Image",
         "url": "//ams-pageview-public.s3.amazonaws.com/1x1-pixel.png?id=237ecab448e7",
         "description": ".",
-        "id": "c498"
+        "id": "c494"
       },
       {
         "id": "root",
@@ -4363,8 +4230,7 @@
           "c491",
           "c492",
           "c493",
-          "c497",
-          "c498"
+          "c494"
         ]
       }
     ],

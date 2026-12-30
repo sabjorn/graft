@@ -99,9 +99,6 @@
       {
         "component": "Text",
         "text": "GET \u2192 /r/rust/search/?q=",
-        "@accessibility": {
-          "label": "Form submission target"
-        },
         "id": "c13"
       },
       {
@@ -227,10 +224,7 @@
       },
       {
         "component": "Text",
-        "text": "r/rust",
-        "@accessibility": {
-          "label": "Heading level 1"
-        },
+        "text": "**r/rust**",
         "id": "c29"
       },
       {
@@ -535,10 +529,7 @@
       },
       {
         "component": "Text",
-        "text": "Community highlights",
-        "@accessibility": {
-          "label": "Heading level 3"
-        },
+        "text": "**Community highlights**",
         "id": "c63"
       },
       {
@@ -629,10 +620,7 @@
       },
       {
         "component": "Text",
-        "text": "Feed",
-        "@accessibility": {
-          "label": "Heading level 1"
-        },
+        "text": "**Feed**",
         "id": "c73"
       },
       {
@@ -655,7 +643,7 @@
       },
       {
         "component": "Text",
-        "text": "1.2K",
+        "text": "727",
         "id": "c76"
       },
       {
@@ -678,7 +666,7 @@
       },
       {
         "component": "Text",
-        "text": "369 Go to comments",
+        "text": "141 Go to comments",
         "id": "c79"
       },
       {
@@ -689,7 +677,7 @@
           "event": {
             "name": "navigate",
             "context": {
-              "href": "/r/rust/comments/1ya27yk/vibecoding_rust_slop_at_work_is_killing_my/"
+              "href": "/r/rust/comments/1ya1ykc/github_language_trends_november_rust_all_time/"
             }
           }
         },
@@ -715,7 +703,7 @@
       },
       {
         "component": "Text",
-        "text": "Vibe-coding Rust slop at work is killing my motivation",
+        "text": "GitHub Language Trends - November: Rust all time high at position 3",
         "id": "c83"
       },
       {
@@ -726,7 +714,7 @@
           "event": {
             "name": "navigate",
             "context": {
-              "href": "https://www.reddit.com/r/rust/comments/1ya27yk/vibecoding_rust_slop_at_work_is_killing_my/"
+              "href": "https://www.reddit.com/r/rust/comments/1ya1ykc/github_language_trends_november_rust_all_time/"
             }
           }
         },
@@ -734,7 +722,7 @@
       },
       {
         "component": "Text",
-        "text": "u/Old_Tax4792",
+        "text": "u/Acrobatic_Local5981",
         "id": "c85"
       },
       {
@@ -745,7 +733,7 @@
           "event": {
             "name": "navigate",
             "context": {
-              "href": "https://www.reddit.com/user/Old_Tax4792/"
+              "href": "https://www.reddit.com/user/Acrobatic_Local5981/"
             }
           }
         },
@@ -768,7 +756,7 @@
       },
       {
         "component": "Text",
-        "text": "Vibe-coding Rust slop at work is killing my motivation",
+        "text": "GitHub Language Trends - November: Rust all time high at position 3",
         "id": "c90"
       },
       {
@@ -779,7 +767,7 @@
           "event": {
             "name": "navigate",
             "context": {
-              "href": "https://www.reddit.com/r/rust/comments/1ya27yk/vibecoding_rust_slop_at_work_is_killing_my/"
+              "href": "https://www.reddit.com/r/rust/comments/1ya1ykc/github_language_trends_november_rust_all_time/"
             }
           }
         },
@@ -787,7 +775,7 @@
       },
       {
         "component": "Text",
-        "text": "My team started writing internal tooling in Rust purely because it\u2019s trendy....even though our actual product is in a completely different language. the worst part is that nobody knows rust... Not the syntax, not Cargo, not the borrow checker. They\u2019re just using LLMs to generate mountains of unreadable code, which it just works fine for that complexity of the tooling. I started learning rust pre-AI and built a few cli tools with it on my own time. Now I actively avoid touching it because of this AI slopfest... Is it only me?",
+        "text": "\ud83d\udcf8 media",
         "id": "c92"
       },
       {
@@ -798,11 +786,28 @@
           "event": {
             "name": "navigate",
             "context": {
-              "href": "/r/rust/comments/1ya27yk/vibecoding_rust_slop_at_work_is_killing_my/"
+              "href": "/r/rust/?f=flair_name%3A%22%F0%9F%93%B8%20media%22"
             }
           }
         },
         "id": "c93"
+      },
+      {
+        "component": "Image",
+        "url": "https://preview.redd.it/github-language-trends-november-rust-all-time-high-at-v0-arxidh22yx4i1.png?width=640&crop=smart&auto=webp&s=ce07696943618507d65ec5994a03e6ffa2ed4799",
+        "id": "c94"
+      },
+      {
+        "component": "Image",
+        "url": "https://preview.redd.it/github-language-trends-november-rust-all-time-high-at-v0-arxidh22yx4i1.png?width=640&crop=smart&auto=webp&s=ce07696943618507d65ec5994a03e6ffa2ed4799",
+        "description": "r/rust - GitHub Language Trends - November: Rust all time high at position 3",
+        "id": "c95"
+      },
+      {
+        "component": "Image",
+        "url": "https://i.redd.it/arxidh22yx4i1.png",
+        "description": "r/rust - GitHub Language Trends - November: Rust all time high at position 3",
+        "id": "c96"
       },
       {
         "component": "Column",
@@ -818,36 +823,16 @@
           "c88",
           "c89",
           "c91",
-          "c93"
+          "c93",
+          "c94",
+          "c95",
+          "c96"
         ],
-        "id": "c94"
-      },
-      {
-        "component": "Text",
-        "text": "Upvote",
-        "id": "c95"
-      },
-      {
-        "component": "Button",
-        "child": "c95",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "Upvote"
-            }
-          }
-        },
-        "id": "c96"
-      },
-      {
-        "component": "Text",
-        "text": "65",
         "id": "c97"
       },
       {
         "component": "Text",
-        "text": "Downvote",
+        "text": "Upvote",
         "id": "c98"
       },
       {
@@ -857,7 +842,7 @@
           "event": {
             "name": "activate",
             "context": {
-              "label": "Downvote"
+              "label": "Upvote"
             }
           }
         },
@@ -865,18 +850,17 @@
       },
       {
         "component": "Text",
-        "text": "28 Go to comments",
+        "text": "Downvote",
         "id": "c100"
       },
       {
         "component": "Button",
         "child": "c100",
-        "variant": "borderless",
         "action": {
           "event": {
-            "name": "navigate",
+            "name": "activate",
             "context": {
-              "href": "/r/rust/comments/1yxacb7/cool_enum_size_optimisation/"
+              "label": "Downvote"
             }
           }
         },
@@ -884,12 +868,31 @@
       },
       {
         "component": "Text",
-        "text": "Share",
+        "text": "0 Go to comments",
         "id": "c102"
       },
       {
         "component": "Button",
         "child": "c102",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "/user/shopify/comments/1yczxi4/kick_your_business_into_high_gear_by_starting_for/?p=1&impressionid=5748056901690605529&campaignId=2440953342020400359&action_bar_refresh_eligible=1"
+            }
+          }
+        },
+        "id": "c103"
+      },
+      {
+        "component": "Text",
+        "text": "Share",
+        "id": "c104"
+      },
+      {
+        "component": "Button",
+        "child": "c104",
         "action": {
           "event": {
             "name": "activate",
@@ -898,30 +901,11 @@
             }
           }
         },
-        "id": "c103"
-      },
-      {
-        "component": "Text",
-        "text": "Cool enum size optimisation",
-        "id": "c104"
-      },
-      {
-        "component": "Button",
-        "child": "c104",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "https://www.reddit.com/r/rust/comments/1yxacb7/cool_enum_size_optimisation/"
-            }
-          }
-        },
         "id": "c105"
       },
       {
         "component": "Text",
-        "text": "u/InternationalFee3911",
+        "text": "u/shopify",
         "id": "c106"
       },
       {
@@ -932,7 +916,7 @@
           "event": {
             "name": "navigate",
             "context": {
-              "href": "https://www.reddit.com/user/InternationalFee3911/"
+              "href": "/user/shopify/"
             }
           }
         },
@@ -940,41 +924,41 @@
       },
       {
         "component": "Text",
-        "text": "4 hr. ago",
+        "text": "\u2022",
         "id": "c108"
       },
       {
         "component": "Text",
-        "text": "Award this post",
+        "text": "Ad",
         "id": "c109"
       },
       {
-        "component": "Text",
-        "text": "Report",
-        "id": "c110"
-      },
-      {
-        "component": "Text",
-        "text": "Cool enum size optimisation",
-        "id": "c111"
-      },
-      {
         "component": "Button",
-        "child": "c111",
+        "child": "c109",
         "variant": "borderless",
         "action": {
           "event": {
             "name": "navigate",
             "context": {
-              "href": "https://www.reddit.com/r/rust/comments/1yxacb7/cool_enum_size_optimisation/"
+              "href": "/user/shopify/"
             }
           }
         },
+        "id": "c110"
+      },
+      {
+        "component": "Text",
+        "text": "Report",
+        "id": "c111"
+      },
+      {
+        "component": "Text",
+        "text": "About this ad",
         "id": "c112"
       },
       {
         "component": "Text",
-        "text": "\ud83e\udde0 educational",
+        "text": "Tired of ads?",
         "id": "c113"
       },
       {
@@ -985,58 +969,31 @@
           "event": {
             "name": "navigate",
             "context": {
-              "href": "/r/rust/?f=flair_name%3A%22%F0%9F%A7%A0%20educational%22"
+              "href": "/premium?referrerId=ad_overflow"
             }
           }
         },
         "id": "c114"
       },
       {
-        "component": "Text",
-        "text": "Just discovered something. It was unclear at least to me. Since is non-null, it has exactly one niche. So the 1 enum is as big as (usually 16 bytes.) But the 2 needs to store a discriminant \u2013 on my PC another whopping 8 bytes: &str st &str nd enum E16 { Literal(&'static str), A, } enum E24 { Literal(&'static str), A, B, } Whereas if I split it out, I get all my variants for still 16 bytes: enum E16 { Literal(&'static str), Other(Other), } enum Other { A, B, C, D, // no matter how many } I find this huge! And since it is so trivially possible, should the compiler maybe do this transparently, in those cases where it gives a benefit? I.e. let me write as above without any outward change. But it would internally be represented the 2 way, with an anonymous subtype. E24 nd",
+        "component": "Image",
+        "url": "https://preview.redd.it/oqyl7pdz1m5i1.jpeg?width=640&crop=smart&auto=webp&s=ab30041854afb94887762fdf4efe30c41ac3d75b",
         "id": "c115"
       },
       {
-        "component": "Button",
-        "child": "c115",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "/r/rust/comments/1yxacb7/cool_enum_size_optimisation/"
-            }
-          }
-        },
+        "component": "Image",
+        "url": "https://preview.redd.it/oqyl7pdz1m5i1.jpeg?width=640&crop=smart&auto=webp&s=ab30041854afb94887762fdf4efe30c41ac3d75b",
+        "description": "Kick your business into high gear by starting for free on Shopify.",
         "id": "c116"
-      },
-      {
-        "component": "Column",
-        "children": [
-          "c96",
-          "c97",
-          "c99",
-          "c101",
-          "c103",
-          "c105",
-          "c107",
-          "c108",
-          "c109",
-          "c110",
-          "c112",
-          "c114",
-          "c116"
-        ],
-        "id": "c117"
       },
       {
         "component": "Text",
         "text": "Upvote",
-        "id": "c118"
+        "id": "c117"
       },
       {
         "component": "Button",
-        "child": "c118",
+        "child": "c117",
         "action": {
           "event": {
             "name": "activate",
@@ -1045,6 +1002,11 @@
             }
           }
         },
+        "id": "c118"
+      },
+      {
+        "component": "Text",
+        "text": "65",
         "id": "c119"
       },
       {
@@ -1067,7 +1029,7 @@
       },
       {
         "component": "Text",
-        "text": "0 Go to comments",
+        "text": "29 Go to comments",
         "id": "c122"
       },
       {
@@ -1078,7 +1040,7 @@
           "event": {
             "name": "navigate",
             "context": {
-              "href": "/user/OpenAI/comments/1yb6csj/chatgpt_for_teens_see_how_four_friends_used_ai_to/?p=1&impressionid=6229903686991132780&campaignId=2577320671269495884&action_bar_refresh_eligible=1"
+              "href": "/r/rust/comments/1yxacb7/cool_enum_size_optimisation/"
             }
           }
         },
@@ -1104,7 +1066,7 @@
       },
       {
         "component": "Text",
-        "text": "u/OpenAI",
+        "text": "Cool enum size optimisation",
         "id": "c126"
       },
       {
@@ -1115,7 +1077,7 @@
           "event": {
             "name": "navigate",
             "context": {
-              "href": "/user/OpenAI/"
+              "href": "https://www.reddit.com/r/rust/comments/1yxacb7/cool_enum_size_optimisation/"
             }
           }
         },
@@ -1123,41 +1085,41 @@
       },
       {
         "component": "Text",
-        "text": "\u2022",
+        "text": "u/InternationalFee3911",
         "id": "c128"
       },
       {
-        "component": "Text",
-        "text": "Ad",
-        "id": "c129"
-      },
-      {
         "component": "Button",
-        "child": "c129",
+        "child": "c128",
         "variant": "borderless",
         "action": {
           "event": {
             "name": "navigate",
             "context": {
-              "href": "/user/OpenAI/"
+              "href": "https://www.reddit.com/user/InternationalFee3911/"
             }
           }
         },
+        "id": "c129"
+      },
+      {
+        "component": "Text",
+        "text": "5 hr. ago",
         "id": "c130"
       },
       {
         "component": "Text",
-        "text": "Report",
+        "text": "Award this post",
         "id": "c131"
       },
       {
         "component": "Text",
-        "text": "About this ad",
+        "text": "Report",
         "id": "c132"
       },
       {
         "component": "Text",
-        "text": "Tired of ads?",
+        "text": "Cool enum size optimisation",
         "id": "c133"
       },
       {
@@ -1168,7 +1130,7 @@
           "event": {
             "name": "navigate",
             "context": {
-              "href": "/premium?referrerId=ad_overflow"
+              "href": "https://www.reddit.com/r/rust/comments/1yxacb7/cool_enum_size_optimisation/"
             }
           }
         },
@@ -1176,33 +1138,69 @@
       },
       {
         "component": "Text",
-        "text": "0:00",
+        "text": "\ud83e\udde0 educational",
         "id": "c135"
       },
       {
-        "component": "Text",
-        "text": "0:00",
+        "component": "Button",
+        "child": "c135",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "/r/rust/?f=flair_name%3A%22%F0%9F%A7%A0%20educational%22"
+            }
+          }
+        },
         "id": "c136"
       },
       {
         "component": "Text",
-        "text": "/ 0:30",
+        "text": "Just discovered something. It was unclear at least to me. Since is non-null, it has exactly one niche. So the 1 enum is as big as (usually 16 bytes.) But the 2 needs to store a discriminant \u2013 on my PC another whopping 8 bytes: &str st &str nd enum E16 { Literal(&'static str), A, } enum E24 { Literal(&'static str), A, B, } Whereas if I split it out, I get all my variants for still 16 bytes: enum E16 { Literal(&'static str), Other(Other), } enum Other { A, B, C, D, // no matter how many } I find this huge! And since it is so trivially possible, should the compiler maybe do this transparently, in those cases where it gives a benefit? I.e. let me write as above without any outward change. But it would internally be represented the 2 way, with an anonymous subtype. E24 nd",
         "id": "c137"
       },
       {
-        "component": "Image",
-        "url": "https://external-preview.redd.it/MWk0dGNoeGR2NjVpMaUcT9egOkHt41U6fOVeP1g7WgKKoc9HnCLR8XlrMNh6.png?width=640&crop=smart&format=pjpg&auto=webp&s=af722779ea012a41b5bf73b04ab6fd9c4944a7a7",
-        "description": "media poster",
+        "component": "Button",
+        "child": "c137",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "/r/rust/comments/1yxacb7/cool_enum_size_optimisation/"
+            }
+          }
+        },
         "id": "c138"
+      },
+      {
+        "component": "Column",
+        "children": [
+          "c118",
+          "c119",
+          "c121",
+          "c123",
+          "c125",
+          "c127",
+          "c129",
+          "c130",
+          "c131",
+          "c132",
+          "c134",
+          "c136",
+          "c138"
+        ],
+        "id": "c139"
       },
       {
         "component": "Text",
         "text": "Upvote",
-        "id": "c139"
+        "id": "c140"
       },
       {
         "component": "Button",
-        "child": "c139",
+        "child": "c140",
         "action": {
           "event": {
             "name": "activate",
@@ -1211,1841 +1209,39 @@
             }
           }
         },
-        "id": "c140"
-      },
-      {
-        "component": "Text",
-        "text": "0",
         "id": "c141"
       },
       {
         "component": "Text",
-        "text": "Downvote",
+        "text": "0",
         "id": "c142"
       },
       {
-        "component": "Button",
-        "child": "c142",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "Downvote"
-            }
-          }
-        },
+        "component": "Text",
+        "text": "Downvote",
         "id": "c143"
       },
       {
-        "component": "Text",
-        "text": "0 Go to comments",
+        "component": "Button",
+        "child": "c143",
+        "action": {
+          "event": {
+            "name": "activate",
+            "context": {
+              "label": "Downvote"
+            }
+          }
+        },
         "id": "c144"
       },
       {
-        "component": "Button",
-        "child": "c144",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "/r/rust/comments/1yxg7hr/looking_for_code_architecture_feedback_on_my/"
-            }
-          }
-        },
+        "component": "Text",
+        "text": "0 Go to comments",
         "id": "c145"
       },
       {
-        "component": "Text",
-        "text": "Share",
-        "id": "c146"
-      },
-      {
         "component": "Button",
-        "child": "c146",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "Share"
-            }
-          }
-        },
-        "id": "c147"
-      },
-      {
-        "component": "Text",
-        "text": "Looking for code & architecture feedback on my open-source Rust (Substrate) + PyTorch Proof-of-Useful-Work network",
-        "id": "c148"
-      },
-      {
-        "component": "Button",
-        "child": "c148",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "https://www.reddit.com/r/rust/comments/1yxg7hr/looking_for_code_architecture_feedback_on_my/"
-            }
-          }
-        },
-        "id": "c149"
-      },
-      {
-        "component": "Text",
-        "text": "u/Carry_On2504",
-        "id": "c150"
-      },
-      {
-        "component": "Button",
-        "child": "c150",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "https://www.reddit.com/user/Carry_On2504/"
-            }
-          }
-        },
-        "id": "c151"
-      },
-      {
-        "component": "Text",
-        "text": "24 min. ago",
-        "id": "c152"
-      },
-      {
-        "component": "Text",
-        "text": "Award this post",
-        "id": "c153"
-      },
-      {
-        "component": "Text",
-        "text": "Report",
-        "id": "c154"
-      },
-      {
-        "component": "Text",
-        "text": "Looking for code & architecture feedback on my open-source Rust (Substrate) + PyTorch Proof-of-Useful-Work network",
-        "id": "c155"
-      },
-      {
-        "component": "Button",
-        "child": "c155",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "https://www.reddit.com/r/rust/comments/1yxg7hr/looking_for_code_architecture_feedback_on_my/"
-            }
-          }
-        },
-        "id": "c156"
-      },
-      {
-        "component": "Text",
-        "text": "\ud83d\udee0\ufe0f project",
-        "id": "c157"
-      },
-      {
-        "component": "Button",
-        "child": "c157",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "/r/rust/?f=flair_name%3A%22%F0%9F%9B%A0%EF%B8%8F%20project%22"
-            }
-          }
-        },
-        "id": "c158"
-      },
-      {
-        "component": "Text",
-        "text": "Hey everyone, I\u2019ve been building an open-source distributed compute project called bitAI Chain for some time now (Rust / Substrate FRAME pallet + Python / PyTorch GPU worker), and I\u2019d really appreciate honest, critical feedback from experienced Rust/Python developers on the codebase and architecture. What it does technically: \u2022 Custom Substrate FRAME Pallet (pallets/bitai-pouw/src/lib.rs): Manages a Commit-Reveal Proof-of-Useful-Work loop where GPU nodes train real Hugging Face .safetensors models (and LoRA adapters) on .parquet / .jsonl datasets, while independent GPU verifiers check 64-element gradient & canary proofs via cosine similarity (>= 0.995). \u2022 Session Rotation & Safe Quorum (runtime/src/lib.rs): Implements a deterministic partial Fisher-Yates shuffle (seeded from a finalized historical block hash session_start - 5 + verified round proof entropy) with quorum hysteresis (4 to enter, < 3 to exit) and FallbackAuthority safety below quorum. \u2022 Python/PyTorch Worker (miner-client/miner.py): Enforces strict zero-pickle security (blocking .pt, .pth, .bin, .pkl), use_safetensors=True, X25519 SealedBox submitter-only weight encryption, and post-round CUDA/RAM cleanup. Specific areas I\u2019d love feedback on: Substrate Pallet & Runtime (pallets/bitai-pouw/src/lib.rs, runtime/src/lib.rs): Are there any subtle weight-accounting traps, storage bloat risks, or session-handover edge cases I missed? Python Worker & Security (miner-client/miner.py): Any edge cases in .parquet / LoRA .safetensors validation or deterministic cross-GPU rounding? Architecture Clarity (ARCHITECTURE.md): Is the technical documentation clear enough for new contributors to jump in? Repository link: https://github.com/Bored-dot/bitai-chain Any constructive criticism or PR suggestions are welcome!",
-        "id": "c159"
-      },
-      {
-        "component": "Button",
-        "child": "c159",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "/r/rust/comments/1yxg7hr/looking_for_code_architecture_feedback_on_my/"
-            }
-          }
-        },
-        "id": "c160"
-      },
-      {
-        "component": "Column",
-        "children": [
-          "c140",
-          "c141",
-          "c143",
-          "c145",
-          "c147",
-          "c149",
-          "c151",
-          "c152",
-          "c153",
-          "c154",
-          "c156",
-          "c158",
-          "c160"
-        ],
-        "id": "c161"
-      },
-      {
-        "component": "Text",
-        "text": "Upvote",
-        "id": "c162"
-      },
-      {
-        "component": "Button",
-        "child": "c162",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "Upvote"
-            }
-          }
-        },
-        "id": "c163"
-      },
-      {
-        "component": "Text",
-        "text": "1",
-        "id": "c164"
-      },
-      {
-        "component": "Text",
-        "text": "Downvote",
-        "id": "c165"
-      },
-      {
-        "component": "Button",
-        "child": "c165",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "Downvote"
-            }
-          }
-        },
-        "id": "c166"
-      },
-      {
-        "component": "Text",
-        "text": "0 Go to comments",
-        "id": "c167"
-      },
-      {
-        "component": "Button",
-        "child": "c167",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "/r/rust/comments/1yxgoc1/i_built_amplura_for_windows_a_15_mb_opensource/"
-            }
-          }
-        },
-        "id": "c168"
-      },
-      {
-        "component": "Text",
-        "text": "Share",
-        "id": "c169"
-      },
-      {
-        "component": "Button",
-        "child": "c169",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "Share"
-            }
-          }
-        },
-        "id": "c170"
-      },
-      {
-        "component": "Text",
-        "text": "I built Amplura for Windows \u2014 a 1.5 MB open-source Rust app for per-app volume, routing, 10-band EQ, 3D Sound & earbud controls (no installer, no driver)",
-        "id": "c171"
-      },
-      {
-        "component": "Button",
-        "child": "c171",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "https://www.reddit.com/r/rust/comments/1yxgoc1/i_built_amplura_for_windows_a_15_mb_opensource/"
-            }
-          }
-        },
-        "id": "c172"
-      },
-      {
-        "component": "Text",
-        "text": "u/Available-Gap-5504",
-        "id": "c173"
-      },
-      {
-        "component": "Button",
-        "child": "c173",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "https://www.reddit.com/user/Available-Gap-5504/"
-            }
-          }
-        },
-        "id": "c174"
-      },
-      {
-        "component": "Text",
-        "text": "6 min. ago",
-        "id": "c175"
-      },
-      {
-        "component": "Text",
-        "text": "Award this post",
-        "id": "c176"
-      },
-      {
-        "component": "Text",
-        "text": "Report",
-        "id": "c177"
-      },
-      {
-        "component": "Text",
-        "text": "I built Amplura for Windows \u2014 a 1.5 MB open-source Rust app for per-app volume, routing, 10-band EQ, 3D Sound & earbud controls (no installer, no driver)",
-        "id": "c178"
-      },
-      {
-        "component": "Button",
-        "child": "c178",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "https://www.reddit.com/r/rust/comments/1yxgoc1/i_built_amplura_for_windows_a_15_mb_opensource/"
-            }
-          }
-        },
-        "id": "c179"
-      },
-      {
-        "component": "Text",
-        "text": "\ud83d\udee0\ufe0f project",
-        "id": "c180"
-      },
-      {
-        "component": "Button",
-        "child": "c180",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "/r/rust/?f=flair_name%3A%22%F0%9F%9B%A0%EF%B8%8F%20project%22"
-            }
-          }
-        },
-        "id": "c181"
-      },
-      {
-        "component": "Text",
-        "text": "https://saurabh1616.github.io/Amplura-Windows/",
-        "id": "c182"
-      },
-      {
-        "component": "Button",
-        "child": "c182",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "https://saurabh1616.github.io/Amplura-Windows/"
-            }
-          }
-        },
-        "id": "c183"
-      },
-      {
-        "component": "Text",
-        "text": "(() => { SML.load([\"BMlnvMqNfR\",\"C1rflBuSo3\",\"CLk49O2LRo\",\"CXchSRezua\",\"DGPisoaFEk\"], 'en-US/', 'auto'); })();",
-        "id": "c184"
-      },
-      {
-        "component": "Button",
-        "child": "c184",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "https://saurabh1616.github.io/Amplura-Windows/"
-            }
-          }
-        },
-        "id": "c185"
-      },
-      {
-        "component": "Column",
-        "children": [
-          "c163",
-          "c164",
-          "c166",
-          "c168",
-          "c170",
-          "c172",
-          "c174",
-          "c175",
-          "c176",
-          "c177",
-          "c179",
-          "c181",
-          "c183",
-          "c185"
-        ],
-        "id": "c186"
-      },
-      {
-        "component": "Text",
-        "text": "Upvote",
-        "id": "c187"
-      },
-      {
-        "component": "Button",
-        "child": "c187",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "Upvote"
-            }
-          }
-        },
-        "id": "c188"
-      },
-      {
-        "component": "Text",
-        "text": "739",
-        "id": "c189"
-      },
-      {
-        "component": "Text",
-        "text": "Downvote",
-        "id": "c190"
-      },
-      {
-        "component": "Button",
-        "child": "c190",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "Downvote"
-            }
-          }
-        },
-        "id": "c191"
-      },
-      {
-        "component": "Text",
-        "text": "291 Go to comments",
-        "id": "c192"
-      },
-      {
-        "component": "Button",
-        "child": "c192",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "/r/rust/comments/1yv0c64/blood_and_rattle_are_the_best_things_to_happen_to/"
-            }
-          }
-        },
-        "id": "c193"
-      },
-      {
-        "component": "Text",
-        "text": "Share",
-        "id": "c194"
-      },
-      {
-        "component": "Button",
-        "child": "c194",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "Share"
-            }
-          }
-        },
-        "id": "c195"
-      },
-      {
-        "component": "Text",
-        "text": "Blood and Rattle are the best things to happen to Rust this month.",
-        "id": "c196"
-      },
-      {
-        "component": "Button",
-        "child": "c196",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "https://www.reddit.com/r/rust/comments/1yv0c64/blood_and_rattle_are_the_best_things_to_happen_to/"
-            }
-          }
-        },
-        "id": "c197"
-      },
-      {
-        "component": "Text",
-        "text": "u/TheAtlasMonkey",
-        "id": "c198"
-      },
-      {
-        "component": "Button",
-        "child": "c198",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "https://www.reddit.com/user/TheAtlasMonkey/"
-            }
-          }
-        },
-        "id": "c199"
-      },
-      {
-        "component": "Text",
-        "text": "3 days ago",
-        "id": "c200"
-      },
-      {
-        "component": "Text",
-        "text": "Award this post",
-        "id": "c201"
-      },
-      {
-        "component": "Text",
-        "text": "Report",
-        "id": "c202"
-      },
-      {
-        "component": "Text",
-        "text": "Blood and Rattle are the best things to happen to Rust this month.",
-        "id": "c203"
-      },
-      {
-        "component": "Button",
-        "child": "c203",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "https://www.reddit.com/r/rust/comments/1yv0c64/blood_and_rattle_are_the_best_things_to_happen_to/"
-            }
-          }
-        },
-        "id": "c204"
-      },
-      {
-        "component": "Text",
-        "text": "The AI bros moved there like flies.. rewriting their old rewrite and benchmarking the void. I'm the maintainer of the state machines ruby gem, then i wrote the crate when i was learning rust. Every feature i have there, i use it in one of my project or someone does. When it break , my app stop compiling. Today i received an email from someone asking me if i'm willing to adopt his port o the FSM pattern to the org . His reason : the blood version is 54x faster than rust... let that sink... code that flip in 10ns got a speed up of 5400% :D ... I wish he opened a PR telling me for some double allocation or something i can improve code.",
-        "id": "c205"
-      },
-      {
-        "component": "Button",
-        "child": "c205",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "/r/rust/comments/1yv0c64/blood_and_rattle_are_the_best_things_to_happen_to/"
-            }
-          }
-        },
-        "id": "c206"
-      },
-      {
-        "component": "Column",
-        "children": [
-          "c188",
-          "c189",
-          "c191",
-          "c193",
-          "c195",
-          "c197",
-          "c199",
-          "c200",
-          "c201",
-          "c202",
-          "c204",
-          "c206"
-        ],
-        "id": "c207"
-      },
-      {
-        "component": "Text",
-        "text": "Upvote",
-        "id": "c208"
-      },
-      {
-        "component": "Button",
-        "child": "c208",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "Upvote"
-            }
-          }
-        },
-        "id": "c209"
-      },
-      {
-        "component": "Text",
-        "text": "12",
-        "id": "c210"
-      },
-      {
-        "component": "Text",
-        "text": "Downvote",
-        "id": "c211"
-      },
-      {
-        "component": "Button",
-        "child": "c211",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "Downvote"
-            }
-          }
-        },
-        "id": "c212"
-      },
-      {
-        "component": "Text",
-        "text": "2 Go to comments",
-        "id": "c213"
-      },
-      {
-        "component": "Button",
-        "child": "c213",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "/r/rust/comments/1yww0u6/symbolic_calculator_in_rust_using_egglog/"
-            }
-          }
-        },
-        "id": "c214"
-      },
-      {
-        "component": "Text",
-        "text": "Share",
-        "id": "c215"
-      },
-      {
-        "component": "Button",
-        "child": "c215",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "Share"
-            }
-          }
-        },
-        "id": "c216"
-      },
-      {
-        "component": "Text",
-        "text": "Symbolic calculator in Rust using egglog",
-        "id": "c217"
-      },
-      {
-        "component": "Button",
-        "child": "c217",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "https://www.reddit.com/r/rust/comments/1yww0u6/symbolic_calculator_in_rust_using_egglog/"
-            }
-          }
-        },
-        "id": "c218"
-      },
-      {
-        "component": "Text",
-        "text": "u/Diggsey",
-        "id": "c219"
-      },
-      {
-        "component": "Button",
-        "child": "c219",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "https://www.reddit.com/user/Diggsey/"
-            }
-          }
-        },
-        "id": "c220"
-      },
-      {
-        "component": "Text",
-        "text": "18 hr. ago",
-        "id": "c221"
-      },
-      {
-        "component": "Text",
-        "text": "Award this post",
-        "id": "c222"
-      },
-      {
-        "component": "Text",
-        "text": "Report",
-        "id": "c223"
-      },
-      {
-        "component": "Text",
-        "text": "Symbolic calculator in Rust using egglog",
-        "id": "c224"
-      },
-      {
-        "component": "Button",
-        "child": "c224",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "https://www.reddit.com/r/rust/comments/1yww0u6/symbolic_calculator_in_rust_using_egglog/"
-            }
-          }
-        },
-        "id": "c225"
-      },
-      {
-        "component": "Text",
-        "text": "https://diggsey.github.io/blog/posts/how-do-you-know-its-zero/",
-        "id": "c226"
-      },
-      {
-        "component": "Button",
-        "child": "c226",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "https://diggsey.github.io/blog/posts/how-do-you-know-its-zero/"
-            }
-          }
-        },
-        "id": "c227"
-      },
-      {
-        "component": "Column",
-        "children": [
-          "c209",
-          "c210",
-          "c212",
-          "c214",
-          "c216",
-          "c218",
-          "c220",
-          "c221",
-          "c222",
-          "c223",
-          "c225",
-          "c227"
-        ],
-        "id": "c228"
-      },
-      {
-        "component": "Text",
-        "text": "Upvote",
-        "id": "c229"
-      },
-      {
-        "component": "Button",
-        "child": "c229",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "Upvote"
-            }
-          }
-        },
-        "id": "c230"
-      },
-      {
-        "component": "Text",
-        "text": "Downvote",
-        "id": "c231"
-      },
-      {
-        "component": "Button",
-        "child": "c231",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "Downvote"
-            }
-          }
-        },
-        "id": "c232"
-      },
-      {
-        "component": "Text",
-        "text": "0 Go to comments",
-        "id": "c233"
-      },
-      {
-        "component": "Button",
-        "child": "c233",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "/user/NovoNordiskCanada/comments/1wn7wpw/be_your_own_cheerleader_its_up_to_you_download/?p=1&impressionid=6451089788169656932&campaignId=2638094556588802484&action_bar_refresh_eligible=1"
-            }
-          }
-        },
-        "id": "c234"
-      },
-      {
-        "component": "Text",
-        "text": "Share",
-        "id": "c235"
-      },
-      {
-        "component": "Button",
-        "child": "c235",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "Share"
-            }
-          }
-        },
-        "id": "c236"
-      },
-      {
-        "component": "Text",
-        "text": "u/NovoNordiskCanada",
-        "id": "c237"
-      },
-      {
-        "component": "Button",
-        "child": "c237",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "/user/NovoNordiskCanada/"
-            }
-          }
-        },
-        "id": "c238"
-      },
-      {
-        "component": "Text",
-        "text": "\u2022",
-        "id": "c239"
-      },
-      {
-        "component": "Text",
-        "text": "Ad",
-        "id": "c240"
-      },
-      {
-        "component": "Button",
-        "child": "c240",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "/user/NovoNordiskCanada/"
-            }
-          }
-        },
-        "id": "c241"
-      },
-      {
-        "component": "Text",
-        "text": "Report",
-        "id": "c242"
-      },
-      {
-        "component": "Text",
-        "text": "About this ad",
-        "id": "c243"
-      },
-      {
-        "component": "Text",
-        "text": "Tired of ads?",
-        "id": "c244"
-      },
-      {
-        "component": "Button",
-        "child": "c244",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "/premium?referrerId=ad_overflow"
-            }
-          }
-        },
-        "id": "c245"
-      },
-      {
-        "component": "Text",
-        "text": "0:00",
-        "id": "c246"
-      },
-      {
-        "component": "Text",
-        "text": "0:00",
-        "id": "c247"
-      },
-      {
-        "component": "Text",
-        "text": "/ 0:00",
-        "id": "c248"
-      },
-      {
-        "component": "Image",
-        "url": "https://external-preview.redd.it/Y2t6bWxtcWVkMnJoMTiLflIXHuEeHajyNOF6E6HsPKAxxLHx164GiM-EYy4O.jpeg?width=640&crop=smart&format=pjpg&auto=webp&s=2dc019de44ec14cccd31a6f39328879fa1a04f17",
-        "description": "media poster",
-        "id": "c249"
-      },
-      {
-        "component": "Text",
-        "text": "Upvote",
-        "id": "c250"
-      },
-      {
-        "component": "Button",
-        "child": "c250",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "Upvote"
-            }
-          }
-        },
-        "id": "c251"
-      },
-      {
-        "component": "Text",
-        "text": "727",
-        "id": "c252"
-      },
-      {
-        "component": "Text",
-        "text": "Downvote",
-        "id": "c253"
-      },
-      {
-        "component": "Button",
-        "child": "c253",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "Downvote"
-            }
-          }
-        },
-        "id": "c254"
-      },
-      {
-        "component": "Text",
-        "text": "141 Go to comments",
-        "id": "c255"
-      },
-      {
-        "component": "Button",
-        "child": "c255",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "/r/rust/comments/1ya1ykc/github_language_trends_november_rust_all_time/"
-            }
-          }
-        },
-        "id": "c256"
-      },
-      {
-        "component": "Text",
-        "text": "Share",
-        "id": "c257"
-      },
-      {
-        "component": "Button",
-        "child": "c257",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "Share"
-            }
-          }
-        },
-        "id": "c258"
-      },
-      {
-        "component": "Text",
-        "text": "GitHub Language Trends - November: Rust all time high at position 3",
-        "id": "c259"
-      },
-      {
-        "component": "Button",
-        "child": "c259",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "https://www.reddit.com/r/rust/comments/1ya1ykc/github_language_trends_november_rust_all_time/"
-            }
-          }
-        },
-        "id": "c260"
-      },
-      {
-        "component": "Text",
-        "text": "u/Acrobatic_Local5981",
-        "id": "c261"
-      },
-      {
-        "component": "Button",
-        "child": "c261",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "https://www.reddit.com/user/Acrobatic_Local5981/"
-            }
-          }
-        },
-        "id": "c262"
-      },
-      {
-        "component": "Text",
-        "text": "1 mo. ago",
-        "id": "c263"
-      },
-      {
-        "component": "Text",
-        "text": "Award this post",
-        "id": "c264"
-      },
-      {
-        "component": "Text",
-        "text": "Report",
-        "id": "c265"
-      },
-      {
-        "component": "Text",
-        "text": "GitHub Language Trends - November: Rust all time high at position 3",
-        "id": "c266"
-      },
-      {
-        "component": "Button",
-        "child": "c266",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "https://www.reddit.com/r/rust/comments/1ya1ykc/github_language_trends_november_rust_all_time/"
-            }
-          }
-        },
-        "id": "c267"
-      },
-      {
-        "component": "Text",
-        "text": "\ud83d\udcf8 media",
-        "id": "c268"
-      },
-      {
-        "component": "Button",
-        "child": "c268",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "/r/rust/?f=flair_name%3A%22%F0%9F%93%B8%20media%22"
-            }
-          }
-        },
-        "id": "c269"
-      },
-      {
-        "component": "Image",
-        "url": "https://preview.redd.it/github-language-trends-november-rust-all-time-high-at-v0-arxidh22yx4i1.png?width=640&crop=smart&auto=webp&s=ce07696943618507d65ec5994a03e6ffa2ed4799",
-        "id": "c270"
-      },
-      {
-        "component": "Image",
-        "url": "https://preview.redd.it/github-language-trends-november-rust-all-time-high-at-v0-arxidh22yx4i1.png?width=640&crop=smart&auto=webp&s=ce07696943618507d65ec5994a03e6ffa2ed4799",
-        "description": "r/rust - GitHub Language Trends - November: Rust all time high at position 3",
-        "id": "c271"
-      },
-      {
-        "component": "Image",
-        "url": "https://i.redd.it/arxidh22yx4i1.png",
-        "description": "r/rust - GitHub Language Trends - November: Rust all time high at position 3",
-        "id": "c272"
-      },
-      {
-        "component": "Column",
-        "children": [
-          "c251",
-          "c252",
-          "c254",
-          "c256",
-          "c258",
-          "c260",
-          "c262",
-          "c263",
-          "c264",
-          "c265",
-          "c267",
-          "c269",
-          "c270",
-          "c271",
-          "c272"
-        ],
-        "id": "c273"
-      },
-      {
-        "component": "Text",
-        "text": "Upvote",
-        "id": "c274"
-      },
-      {
-        "component": "Button",
-        "child": "c274",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "Upvote"
-            }
-          }
-        },
-        "id": "c275"
-      },
-      {
-        "component": "Text",
-        "text": "55",
-        "id": "c276"
-      },
-      {
-        "component": "Text",
-        "text": "Downvote",
-        "id": "c277"
-      },
-      {
-        "component": "Button",
-        "child": "c277",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "Downvote"
-            }
-          }
-        },
-        "id": "c278"
-      },
-      {
-        "component": "Text",
-        "text": "28 Go to comments",
-        "id": "c279"
-      },
-      {
-        "component": "Button",
-        "child": "c279",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "/r/rust/comments/1ywf8ww/why_is_crabtime_used_so_little/"
-            }
-          }
-        },
-        "id": "c280"
-      },
-      {
-        "component": "Text",
-        "text": "Share",
-        "id": "c281"
-      },
-      {
-        "component": "Button",
-        "child": "c281",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "Share"
-            }
-          }
-        },
-        "id": "c282"
-      },
-      {
-        "component": "Text",
-        "text": "Why is Crabtime used so little?",
-        "id": "c283"
-      },
-      {
-        "component": "Button",
-        "child": "c283",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "https://www.reddit.com/r/rust/comments/1ywf8ww/why_is_crabtime_used_so_little/"
-            }
-          }
-        },
-        "id": "c284"
-      },
-      {
-        "component": "Text",
-        "text": "u/InternationalFee3911",
-        "id": "c285"
-      },
-      {
-        "component": "Button",
-        "child": "c285",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "https://www.reddit.com/user/InternationalFee3911/"
-            }
-          }
-        },
-        "id": "c286"
-      },
-      {
-        "component": "Text",
-        "text": "1 day ago",
-        "id": "c287"
-      },
-      {
-        "component": "Text",
-        "text": "Award this post",
-        "id": "c288"
-      },
-      {
-        "component": "Text",
-        "text": "Report",
-        "id": "c289"
-      },
-      {
-        "component": "Text",
-        "text": "Why is Crabtime used so little?",
-        "id": "c290"
-      },
-      {
-        "component": "Button",
-        "child": "c290",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "https://www.reddit.com/r/rust/comments/1ywf8ww/why_is_crabtime_used_so_little/"
-            }
-          }
-        },
-        "id": "c291"
-      },
-      {
-        "component": "Text",
-        "text": "\ud83d\ude4b seeking help & advice",
-        "id": "c292"
-      },
-      {
-        "component": "Button",
-        "child": "c292",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "/r/rust/?f=flair_name%3A%22%F0%9F%99%8B%20seeking%20help%20%26%20advice%22"
-            }
-          }
-        },
-        "id": "c293"
-      },
-      {
-        "component": "Text",
-        "text": "From perusing the , hits the sweet spot between the burden of a proc macro and the limitations of macro_rules. Do people not like the concept, or is it too buggy or lacking? doc crabtime I hope it\u2019s not abandonware, as there hasn\u2019t been a release in a year. 3 PRs over a year old, and several old issues reporting bugs is a shame!",
-        "id": "c294"
-      },
-      {
-        "component": "Button",
-        "child": "c294",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "/r/rust/comments/1ywf8ww/why_is_crabtime_used_so_little/"
-            }
-          }
-        },
-        "id": "c295"
-      },
-      {
-        "component": "Column",
-        "children": [
-          "c275",
-          "c276",
-          "c278",
-          "c280",
-          "c282",
-          "c284",
-          "c286",
-          "c287",
-          "c288",
-          "c289",
-          "c291",
-          "c293",
-          "c295"
-        ],
-        "id": "c296"
-      },
-      {
-        "component": "Text",
-        "text": "Upvote",
-        "id": "c297"
-      },
-      {
-        "component": "Button",
-        "child": "c297",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "Upvote"
-            }
-          }
-        },
-        "id": "c298"
-      },
-      {
-        "component": "Text",
-        "text": "657",
-        "id": "c299"
-      },
-      {
-        "component": "Text",
-        "text": "Downvote",
-        "id": "c300"
-      },
-      {
-        "component": "Button",
-        "child": "c300",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "Downvote"
-            }
-          }
-        },
-        "id": "c301"
-      },
-      {
-        "component": "Text",
-        "text": "110 Go to comments",
-        "id": "c302"
-      },
-      {
-        "component": "Button",
-        "child": "c302",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "/r/rust/comments/1ysmk19/announcing_rust_11010_rust_blog/"
-            }
-          }
-        },
-        "id": "c303"
-      },
-      {
-        "component": "Text",
-        "text": "Share",
-        "id": "c304"
-      },
-      {
-        "component": "Button",
-        "child": "c304",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "Share"
-            }
-          }
-        },
-        "id": "c305"
-      },
-      {
-        "component": "Text",
-        "text": "Announcing Rust 1.101.0 | Rust Blog",
-        "id": "c306"
-      },
-      {
-        "component": "Button",
-        "child": "c306",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "https://www.reddit.com/r/rust/comments/1ysmk19/announcing_rust_11010_rust_blog/"
-            }
-          }
-        },
-        "id": "c307"
-      },
-      {
-        "component": "Text",
-        "text": "u/epage",
-        "id": "c308"
-      },
-      {
-        "component": "Button",
-        "child": "c308",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "https://www.reddit.com/user/epage/"
-            }
-          }
-        },
-        "id": "c309"
-      },
-      {
-        "component": "Text",
-        "text": "6 days ago",
-        "id": "c310"
-      },
-      {
-        "component": "Text",
-        "text": "Award this post",
-        "id": "c311"
-      },
-      {
-        "component": "Text",
-        "text": "Report",
-        "id": "c312"
-      },
-      {
-        "component": "Text",
-        "text": "Announcing Rust 1.101.0 | Rust Blog",
-        "id": "c313"
-      },
-      {
-        "component": "Button",
-        "child": "c313",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "https://www.reddit.com/r/rust/comments/1ysmk19/announcing_rust_11010_rust_blog/"
-            }
-          }
-        },
-        "id": "c314"
-      },
-      {
-        "component": "Text",
-        "text": "\ud83d\uddde\ufe0f news",
-        "id": "c315"
-      },
-      {
-        "component": "Button",
-        "child": "c315",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "/r/rust/?f=flair_name%3A%22%F0%9F%97%9E%EF%B8%8F%20news%22"
-            }
-          }
-        },
-        "id": "c316"
-      },
-      {
-        "component": "Text",
-        "text": "https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/",
-        "id": "c317"
-      },
-      {
-        "component": "Button",
-        "child": "c317",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/"
-            }
-          }
-        },
-        "id": "c318"
-      },
-      {
-        "component": "Text",
-        "text": "(() => { SML.load([\"BMlnvMqNfR\",\"C1rflBuSo3\",\"CLk49O2LRo\",\"CXchSRezua\",\"DGPisoaFEk\"], 'en-US/', 'auto'); })();",
-        "id": "c319"
-      },
-      {
-        "component": "Button",
-        "child": "c319",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/"
-            }
-          }
-        },
-        "id": "c320"
-      },
-      {
-        "component": "Column",
-        "children": [
-          "c298",
-          "c299",
-          "c301",
-          "c303",
-          "c305",
-          "c307",
-          "c309",
-          "c310",
-          "c311",
-          "c312",
-          "c314",
-          "c316",
-          "c318",
-          "c320"
-        ],
-        "id": "c321"
-      },
-      {
-        "component": "Text",
-        "text": "Upvote",
-        "id": "c322"
-      },
-      {
-        "component": "Button",
-        "child": "c322",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "Upvote"
-            }
-          }
-        },
-        "id": "c323"
-      },
-      {
-        "component": "Text",
-        "text": "9",
-        "id": "c324"
-      },
-      {
-        "component": "Text",
-        "text": "Downvote",
-        "id": "c325"
-      },
-      {
-        "component": "Button",
-        "child": "c325",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "Downvote"
-            }
-          }
-        },
-        "id": "c326"
-      },
-      {
-        "component": "Text",
-        "text": "22 Go to comments",
-        "id": "c327"
-      },
-      {
-        "component": "Button",
-        "child": "c327",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "/r/rust/comments/1ywmnch/the_state_of_rust_in_2026_what_changed_whats_next/"
-            }
-          }
-        },
-        "id": "c328"
-      },
-      {
-        "component": "Text",
-        "text": "Share",
-        "id": "c329"
-      },
-      {
-        "component": "Button",
-        "child": "c329",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "Share"
-            }
-          }
-        },
-        "id": "c330"
-      },
-      {
-        "component": "Text",
-        "text": "The State of Rust in 2026: What Changed, What\u2019s Next?",
-        "id": "c331"
-      },
-      {
-        "component": "Button",
-        "child": "c331",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "https://www.reddit.com/r/rust/comments/1ywmnch/the_state_of_rust_in_2026_what_changed_whats_next/"
-            }
-          }
-        },
-        "id": "c332"
-      },
-      {
-        "component": "Text",
-        "text": "u/ebenjamingb",
-        "id": "c333"
-      },
-      {
-        "component": "Button",
-        "child": "c333",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "https://www.reddit.com/user/ebenjamingb/"
-            }
-          }
-        },
-        "id": "c334"
-      },
-      {
-        "component": "Text",
-        "text": "1 day ago",
-        "id": "c335"
-      },
-      {
-        "component": "Text",
-        "text": "Award this post",
-        "id": "c336"
-      },
-      {
-        "component": "Text",
-        "text": "Report",
-        "id": "c337"
-      },
-      {
-        "component": "Text",
-        "text": "The State of Rust in 2026: What Changed, What\u2019s Next?",
-        "id": "c338"
-      },
-      {
-        "component": "Button",
-        "child": "c338",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "https://www.reddit.com/r/rust/comments/1ywmnch/the_state_of_rust_in_2026_what_changed_whats_next/"
-            }
-          }
-        },
-        "id": "c339"
-      },
-      {
-        "component": "Text",
-        "text": "If I had to sum up Rust's year, I'd highlight these five points and a sixth one that divides the community: Linux stopped treating Rust as an experiment. after nearly a decade of design work. Rust 1.100 stabilized the never type ( ! ) (Python, JS/TS). Rust as a tooling engine for other languages memory safety won't protect you from a malicious package. Supply chain incidents: Official Rust/C++ interoperability. the explosion of AI-generated code and crates. The AI effect (good or bad?): What do you think was the most significant thing that happened to Rust this year, and what are you looking forward to in 2027?",
-        "id": "c340"
-      },
-      {
-        "component": "Button",
-        "child": "c340",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "/r/rust/comments/1ywmnch/the_state_of_rust_in_2026_what_changed_whats_next/"
-            }
-          }
-        },
-        "id": "c341"
-      },
-      {
-        "component": "Column",
-        "children": [
-          "c323",
-          "c324",
-          "c326",
-          "c328",
-          "c330",
-          "c332",
-          "c334",
-          "c335",
-          "c336",
-          "c337",
-          "c339",
-          "c341"
-        ],
-        "id": "c342"
-      },
-      {
-        "component": "Text",
-        "text": "Upvote",
-        "id": "c343"
-      },
-      {
-        "component": "Button",
-        "child": "c343",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "Upvote"
-            }
-          }
-        },
-        "id": "c344"
-      },
-      {
-        "component": "Text",
-        "text": "0",
-        "id": "c345"
-      },
-      {
-        "component": "Text",
-        "text": "Downvote",
-        "id": "c346"
-      },
-      {
-        "component": "Button",
-        "child": "c346",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "Downvote"
-            }
-          }
-        },
-        "id": "c347"
-      },
-      {
-        "component": "Text",
-        "text": "0 Go to comments",
-        "id": "c348"
-      },
-      {
-        "component": "Button",
-        "child": "c348",
+        "child": "c145",
         "variant": "borderless",
         "action": {
           "event": {
@@ -3055,16 +1251,16 @@
             }
           }
         },
-        "id": "c349"
+        "id": "c146"
       },
       {
         "component": "Text",
         "text": "Share",
-        "id": "c350"
+        "id": "c147"
       },
       {
         "component": "Button",
-        "child": "c350",
+        "child": "c147",
         "action": {
           "event": {
             "name": "activate",
@@ -3073,16 +1269,16 @@
             }
           }
         },
-        "id": "c351"
+        "id": "c148"
       },
       {
         "component": "Text",
         "text": "Svelpix: a free, open-source image optimizer that checks the quality of every photo before it keeps the smaller copy",
-        "id": "c352"
+        "id": "c149"
       },
       {
         "component": "Button",
-        "child": "c352",
+        "child": "c149",
         "variant": "borderless",
         "action": {
           "event": {
@@ -3092,16 +1288,16 @@
             }
           }
         },
-        "id": "c353"
+        "id": "c150"
       },
       {
         "component": "Text",
         "text": "u/sn4k3PT",
-        "id": "c354"
+        "id": "c151"
       },
       {
         "component": "Button",
-        "child": "c354",
+        "child": "c151",
         "variant": "borderless",
         "action": {
           "event": {
@@ -3111,31 +1307,31 @@
             }
           }
         },
-        "id": "c355"
+        "id": "c152"
       },
       {
         "component": "Text",
-        "text": "21 min. ago",
-        "id": "c356"
+        "text": "33 min. ago",
+        "id": "c153"
       },
       {
         "component": "Text",
         "text": "Award this post",
-        "id": "c357"
+        "id": "c154"
       },
       {
         "component": "Text",
         "text": "Report",
-        "id": "c358"
+        "id": "c155"
       },
       {
         "component": "Text",
         "text": "Svelpix: a free, open-source image optimizer that checks the quality of every photo before it keeps the smaller copy",
-        "id": "c359"
+        "id": "c156"
       },
       {
         "component": "Button",
-        "child": "c359",
+        "child": "c156",
         "variant": "borderless",
         "action": {
           "event": {
@@ -3145,16 +1341,16 @@
             }
           }
         },
-        "id": "c360"
+        "id": "c157"
       },
       {
         "component": "Text",
         "text": "\ud83d\udee0\ufe0f project",
-        "id": "c361"
+        "id": "c158"
       },
       {
         "component": "Button",
-        "child": "c361",
+        "child": "c158",
         "variant": "borderless",
         "action": {
           "event": {
@@ -3164,3843 +1360,45 @@
             }
           }
         },
-        "id": "c362"
+        "id": "c159"
       },
       {
         "component": "Image",
         "url": "https://preview.redd.it/svelpix-a-free-open-source-image-optimizer-that-checks-the-v0-u1ap3ob5hqai1.png?width=640&crop=smart&auto=webp&s=c6450f4fd556161a9a548031b9a53660b08030c3",
-        "id": "c363"
+        "id": "c160"
       },
       {
         "component": "Image",
         "url": "https://preview.redd.it/svelpix-a-free-open-source-image-optimizer-that-checks-the-v0-u1ap3ob5hqai1.png?width=640&crop=smart&auto=webp&s=c6450f4fd556161a9a548031b9a53660b08030c3",
         "description": "r/rust - Svelpix: a free, open-source image optimizer that checks the quality of every photo before it keeps the smaller copy",
-        "id": "c364"
+        "id": "c161"
       },
       {
         "component": "Image",
         "url": "https://i.redd.it/u1ap3ob5hqai1.png",
         "description": "r/rust - Svelpix: a free, open-source image optimizer that checks the quality of every photo before it keeps the smaller copy",
-        "id": "c365"
+        "id": "c162"
       },
       {
         "component": "Column",
         "children": [
-          "c344",
-          "c345",
-          "c347",
-          "c349",
-          "c351",
-          "c353",
-          "c355",
-          "c356",
-          "c357",
-          "c358",
-          "c360",
-          "c362",
-          "c363",
-          "c364",
-          "c365"
+          "c141",
+          "c142",
+          "c144",
+          "c146",
+          "c148",
+          "c150",
+          "c152",
+          "c153",
+          "c154",
+          "c155",
+          "c157",
+          "c159",
+          "c160",
+          "c161",
+          "c162"
         ],
-        "id": "c366"
-      },
-      {
-        "component": "Text",
-        "text": "Upvote",
-        "id": "c367"
-      },
-      {
-        "component": "Button",
-        "child": "c367",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "Upvote"
-            }
-          }
-        },
-        "id": "c368"
-      },
-      {
-        "component": "Text",
-        "text": "547",
-        "id": "c369"
-      },
-      {
-        "component": "Text",
-        "text": "Downvote",
-        "id": "c370"
-      },
-      {
-        "component": "Button",
-        "child": "c370",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "Downvote"
-            }
-          }
-        },
-        "id": "c371"
-      },
-      {
-        "component": "Text",
-        "text": "91 Go to comments",
-        "id": "c372"
-      },
-      {
-        "component": "Button",
-        "child": "c372",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "/r/rust/comments/1yd5ckz/official_announcement_rust_postquantum/"
-            }
-          }
-        },
-        "id": "c373"
-      },
-      {
-        "component": "Text",
-        "text": "Share",
-        "id": "c374"
-      },
-      {
-        "component": "Button",
-        "child": "c374",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "Share"
-            }
-          }
-        },
-        "id": "c375"
-      },
-      {
-        "component": "Text",
-        "text": "Official Announcement: Rust, Post-Quantum Cryptography, and You",
-        "id": "c376"
-      },
-      {
-        "component": "Button",
-        "child": "c376",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "https://www.reddit.com/r/rust/comments/1yd5ckz/official_announcement_rust_postquantum/"
-            }
-          }
-        },
-        "id": "c377"
-      },
-      {
-        "component": "Text",
-        "text": "u/noop_noob",
-        "id": "c378"
-      },
-      {
-        "component": "Button",
-        "child": "c378",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "https://www.reddit.com/user/noop_noob/"
-            }
-          }
-        },
-        "id": "c379"
-      },
-      {
-        "component": "Text",
-        "text": "26 days ago",
-        "id": "c380"
-      },
-      {
-        "component": "Text",
-        "text": "Award this post",
-        "id": "c381"
-      },
-      {
-        "component": "Text",
-        "text": "Report",
-        "id": "c382"
-      },
-      {
-        "component": "Text",
-        "text": "Official Announcement: Rust, Post-Quantum Cryptography, and You",
-        "id": "c383"
-      },
-      {
-        "component": "Button",
-        "child": "c383",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "https://www.reddit.com/r/rust/comments/1yd5ckz/official_announcement_rust_postquantum/"
-            }
-          }
-        },
-        "id": "c384"
-      },
-      {
-        "component": "Text",
-        "text": "\ud83d\uddde\ufe0f news",
-        "id": "c385"
-      },
-      {
-        "component": "Button",
-        "child": "c385",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "/r/rust/?f=flair_name%3A%22%F0%9F%97%9E%EF%B8%8F%20news%22"
-            }
-          }
-        },
-        "id": "c386"
-      },
-      {
-        "component": "Text",
-        "text": "https://rustfoundation.org/media/rust-post-quantum-cryptography-and-you/",
-        "id": "c387"
-      },
-      {
-        "component": "Button",
-        "child": "c387",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "https://rustfoundation.org/media/rust-post-quantum-cryptography-and-you/"
-            }
-          }
-        },
-        "id": "c388"
-      },
-      {
-        "component": "Text",
-        "text": "(() => { SML.load([\"BMlnvMqNfR\",\"C1rflBuSo3\",\"CLk49O2LRo\",\"CXchSRezua\",\"DGPisoaFEk\"], 'en-US/', 'auto'); })();",
-        "id": "c389"
-      },
-      {
-        "component": "Button",
-        "child": "c389",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "https://rustfoundation.org/media/rust-post-quantum-cryptography-and-you/"
-            }
-          }
-        },
-        "id": "c390"
-      },
-      {
-        "component": "Column",
-        "children": [
-          "c368",
-          "c369",
-          "c371",
-          "c373",
-          "c375",
-          "c377",
-          "c379",
-          "c380",
-          "c381",
-          "c382",
-          "c384",
-          "c386",
-          "c388",
-          "c390"
-        ],
-        "id": "c391"
-      },
-      {
-        "component": "Text",
-        "text": "Upvote",
-        "id": "c392"
-      },
-      {
-        "component": "Button",
-        "child": "c392",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "Upvote"
-            }
-          }
-        },
-        "id": "c393"
-      },
-      {
-        "component": "Text",
-        "text": "22",
-        "id": "c394"
-      },
-      {
-        "component": "Text",
-        "text": "Downvote",
-        "id": "c395"
-      },
-      {
-        "component": "Button",
-        "child": "c395",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "Downvote"
-            }
-          }
-        },
-        "id": "c396"
-      },
-      {
-        "component": "Text",
-        "text": "38 Go to comments",
-        "id": "c397"
-      },
-      {
-        "component": "Button",
-        "child": "c397",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "/r/rust/comments/1ywcs49/whats_everyone_working_on_this_week_532026/"
-            }
-          }
-        },
-        "id": "c398"
-      },
-      {
-        "component": "Text",
-        "text": "Share",
-        "id": "c399"
-      },
-      {
-        "component": "Button",
-        "child": "c399",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "Share"
-            }
-          }
-        },
-        "id": "c400"
-      },
-      {
-        "component": "Text",
-        "text": "What's everyone working on this week (53/2026)?",
-        "id": "c401"
-      },
-      {
-        "component": "Button",
-        "child": "c401",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "https://www.reddit.com/r/rust/comments/1ywcs49/whats_everyone_working_on_this_week_532026/"
-            }
-          }
-        },
-        "id": "c402"
-      },
-      {
-        "component": "Text",
-        "text": "u/llogiq",
-        "id": "c403"
-      },
-      {
-        "component": "Button",
-        "child": "c403",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "https://www.reddit.com/user/llogiq/"
-            }
-          }
-        },
-        "id": "c404"
-      },
-      {
-        "component": "Text",
-        "text": "MOD",
-        "id": "c405"
-      },
-      {
-        "component": "Text",
-        "text": "1 day ago",
-        "id": "c406"
-      },
-      {
-        "component": "Text",
-        "text": "Award this post",
-        "id": "c407"
-      },
-      {
-        "component": "Text",
-        "text": "Report",
-        "id": "c408"
-      },
-      {
-        "component": "Text",
-        "text": "What's everyone working on this week (53/2026)?",
-        "id": "c409"
-      },
-      {
-        "component": "Button",
-        "child": "c409",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "https://www.reddit.com/r/rust/comments/1ywcs49/whats_everyone_working_on_this_week_532026/"
-            }
-          }
-        },
-        "id": "c410"
-      },
-      {
-        "component": "Text",
-        "text": "\ud83d\udc1d activity megathread",
-        "id": "c411"
-      },
-      {
-        "component": "Button",
-        "child": "c411",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "/r/rust/?f=flair_name%3A%22%F0%9F%90%9D%20activity%20megathread%22"
-            }
-          }
-        },
-        "id": "c412"
-      },
-      {
-        "component": "Text",
-        "text": "New week, new Rust! What are you folks up to? Answer here or over at ! And for your project showcases, there's also \u2013 pay them a visit, too! rust-users r/madeinrust",
-        "id": "c413"
-      },
-      {
-        "component": "Button",
-        "child": "c413",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "/r/rust/comments/1ywcs49/whats_everyone_working_on_this_week_532026/"
-            }
-          }
-        },
-        "id": "c414"
-      },
-      {
-        "component": "Column",
-        "children": [
-          "c393",
-          "c394",
-          "c396",
-          "c398",
-          "c400",
-          "c402",
-          "c404",
-          "c405",
-          "c406",
-          "c407",
-          "c408",
-          "c410",
-          "c412",
-          "c414"
-        ],
-        "id": "c415"
-      },
-      {
-        "component": "Text",
-        "text": "Upvote",
-        "id": "c416"
-      },
-      {
-        "component": "Button",
-        "child": "c416",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "Upvote"
-            }
-          }
-        },
-        "id": "c417"
-      },
-      {
-        "component": "Text",
-        "text": "50",
-        "id": "c418"
-      },
-      {
-        "component": "Text",
-        "text": "Downvote",
-        "id": "c419"
-      },
-      {
-        "component": "Button",
-        "child": "c419",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "Downvote"
-            }
-          }
-        },
-        "id": "c420"
-      },
-      {
-        "component": "Text",
-        "text": "9 Go to comments",
-        "id": "c421"
-      },
-      {
-        "component": "Button",
-        "child": "c421",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "/user/ITHappyStudios/comments/1yi7f4s/get_our_complete_lowpoly_library_109_packs_76000/?p=1&impressionid=6451089788169722468&campaignId=2569929371778639727&action_bar_refresh_eligible=1"
-            }
-          }
-        },
-        "id": "c422"
-      },
-      {
-        "component": "Text",
-        "text": "Share",
-        "id": "c423"
-      },
-      {
-        "component": "Button",
-        "child": "c423",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "Share"
-            }
-          }
-        },
-        "id": "c424"
-      },
-      {
-        "component": "Text",
-        "text": "u/ITHappyStudios",
-        "id": "c425"
-      },
-      {
-        "component": "Button",
-        "child": "c425",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "/user/ITHappyStudios/"
-            }
-          }
-        },
-        "id": "c426"
-      },
-      {
-        "component": "Text",
-        "text": "\u2022",
-        "id": "c427"
-      },
-      {
-        "component": "Text",
-        "text": "Ad",
-        "id": "c428"
-      },
-      {
-        "component": "Button",
-        "child": "c428",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "/user/ITHappyStudios/"
-            }
-          }
-        },
-        "id": "c429"
-      },
-      {
-        "component": "Text",
-        "text": "Report",
-        "id": "c430"
-      },
-      {
-        "component": "Text",
-        "text": "About this ad",
-        "id": "c431"
-      },
-      {
-        "component": "Text",
-        "text": "Tired of ads?",
-        "id": "c432"
-      },
-      {
-        "component": "Button",
-        "child": "c432",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "/premium?referrerId=ad_overflow"
-            }
-          }
-        },
-        "id": "c433"
-      },
-      {
-        "component": "Text",
-        "text": "Page 1 (Current page)",
-        "id": "c434"
-      },
-      {
-        "component": "Button",
-        "child": "c434",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "Page 1 (Current page)"
-            }
-          }
-        },
-        "id": "c435"
-      },
-      {
-        "component": "Text",
-        "text": "Page 2",
-        "id": "c436"
-      },
-      {
-        "component": "Button",
-        "child": "c436",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "Page 2"
-            }
-          }
-        },
-        "id": "c437"
-      },
-      {
-        "component": "Image",
-        "url": "https://preview.redd.it/415gb21vfw6i1.jpeg?width=640&crop=smart&auto=webp&s=6d943966e60543652f0b5ac4ed3d1d10a0270e44",
-        "id": "c438"
-      },
-      {
-        "component": "Image",
-        "url": "https://preview.redd.it/415gb21vfw6i1.jpeg?width=640&crop=smart&auto=webp&s=6d943966e60543652f0b5ac4ed3d1d10a0270e44",
-        "description": "Get our complete low-poly library - 109 packs, 76,000+ assets",
-        "id": "c439"
-      },
-      {
-        "component": "Text",
-        "text": "Upvote",
-        "id": "c440"
-      },
-      {
-        "component": "Button",
-        "child": "c440",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "Upvote"
-            }
-          }
-        },
-        "id": "c441"
-      },
-      {
-        "component": "Text",
-        "text": "564",
-        "id": "c442"
-      },
-      {
-        "component": "Text",
-        "text": "Downvote",
-        "id": "c443"
-      },
-      {
-        "component": "Button",
-        "child": "c443",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "Downvote"
-            }
-          }
-        },
-        "id": "c444"
-      },
-      {
-        "component": "Text",
-        "text": "34 Go to comments",
-        "id": "c445"
-      },
-      {
-        "component": "Button",
-        "child": "c445",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "/r/rust/comments/1yrxcpi/beating_optimized_cuda_by_18_with_ordinary_rust/"
-            }
-          }
-        },
-        "id": "c446"
-      },
-      {
-        "component": "Text",
-        "text": "Share",
-        "id": "c447"
-      },
-      {
-        "component": "Button",
-        "child": "c447",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "Share"
-            }
-          }
-        },
-        "id": "c448"
-      },
-      {
-        "component": "Text",
-        "text": "Beating optimized CUDA by 18% with ordinary Rust",
-        "id": "c449"
-      },
-      {
-        "component": "Button",
-        "child": "c449",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "https://www.reddit.com/r/rust/comments/1yrxcpi/beating_optimized_cuda_by_18_with_ordinary_rust/"
-            }
-          }
-        },
-        "id": "c450"
-      },
-      {
-        "component": "Text",
-        "text": "u/LegNeato",
-        "id": "c451"
-      },
-      {
-        "component": "Button",
-        "child": "c451",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "https://www.reddit.com/user/LegNeato/"
-            }
-          }
-        },
-        "id": "c452"
-      },
-      {
-        "component": "Text",
-        "text": "7 days ago",
-        "id": "c453"
-      },
-      {
-        "component": "Text",
-        "text": "Award this post",
-        "id": "c454"
-      },
-      {
-        "component": "Image",
-        "url": "https://i.redd.it/snoovatar/snoo_assets/marketing/bravo_40.png",
-        "id": "c455"
-      },
-      {
-        "component": "Text",
-        "text": "1",
-        "id": "c456"
-      },
-      {
-        "component": "Text",
-        "text": "Report",
-        "id": "c457"
-      },
-      {
-        "component": "Text",
-        "text": "Beating optimized CUDA by 18% with ordinary Rust",
-        "id": "c458"
-      },
-      {
-        "component": "Button",
-        "child": "c458",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "https://www.reddit.com/r/rust/comments/1yrxcpi/beating_optimized_cuda_by_18_with_ordinary_rust/"
-            }
-          }
-        },
-        "id": "c459"
-      },
-      {
-        "component": "Text",
-        "text": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
-        "id": "c460"
-      },
-      {
-        "component": "Button",
-        "child": "c460",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/"
-            }
-          }
-        },
-        "id": "c461"
-      },
-      {
-        "component": "Column",
-        "children": [
-          "c441",
-          "c442",
-          "c444",
-          "c446",
-          "c448",
-          "c450",
-          "c452",
-          "c453",
-          "c454",
-          "c455",
-          "c456",
-          "c457",
-          "c459",
-          "c461"
-        ],
-        "id": "c462"
-      },
-      {
-        "component": "Text",
-        "text": "Upvote",
-        "id": "c463"
-      },
-      {
-        "component": "Button",
-        "child": "c463",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "Upvote"
-            }
-          }
-        },
-        "id": "c464"
-      },
-      {
-        "component": "Text",
-        "text": "10",
-        "id": "c465"
-      },
-      {
-        "component": "Text",
-        "text": "Downvote",
-        "id": "c466"
-      },
-      {
-        "component": "Button",
-        "child": "c466",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "Downvote"
-            }
-          }
-        },
-        "id": "c467"
-      },
-      {
-        "component": "Text",
-        "text": "14 Go to comments",
-        "id": "c468"
-      },
-      {
-        "component": "Button",
-        "child": "c468",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "/r/rust/comments/1ywcqn3/hey_rustaceans_got_a_question_ask_here_532026/"
-            }
-          }
-        },
-        "id": "c469"
-      },
-      {
-        "component": "Text",
-        "text": "Share",
-        "id": "c470"
-      },
-      {
-        "component": "Button",
-        "child": "c470",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "Share"
-            }
-          }
-        },
-        "id": "c471"
-      },
-      {
-        "component": "Text",
-        "text": "Hey Rustaceans! Got a question? Ask here (53/2026)!",
-        "id": "c472"
-      },
-      {
-        "component": "Button",
-        "child": "c472",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "https://www.reddit.com/r/rust/comments/1ywcqn3/hey_rustaceans_got_a_question_ask_here_532026/"
-            }
-          }
-        },
-        "id": "c473"
-      },
-      {
-        "component": "Text",
-        "text": "u/llogiq",
-        "id": "c474"
-      },
-      {
-        "component": "Button",
-        "child": "c474",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "https://www.reddit.com/user/llogiq/"
-            }
-          }
-        },
-        "id": "c475"
-      },
-      {
-        "component": "Text",
-        "text": "MOD",
-        "id": "c476"
-      },
-      {
-        "component": "Text",
-        "text": "1 day ago",
-        "id": "c477"
-      },
-      {
-        "component": "Text",
-        "text": "Award this post",
-        "id": "c478"
-      },
-      {
-        "component": "Text",
-        "text": "Report",
-        "id": "c479"
-      },
-      {
-        "component": "Text",
-        "text": "Hey Rustaceans! Got a question? Ask here (53/2026)!",
-        "id": "c480"
-      },
-      {
-        "component": "Button",
-        "child": "c480",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "https://www.reddit.com/r/rust/comments/1ywcqn3/hey_rustaceans_got_a_question_ask_here_532026/"
-            }
-          }
-        },
-        "id": "c481"
-      },
-      {
-        "component": "Text",
-        "text": "\ud83d\ude4b questions megathread",
-        "id": "c482"
-      },
-      {
-        "component": "Button",
-        "child": "c482",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "/r/rust/?f=flair_name%3A%22%F0%9F%99%8B%20questions%20megathread%22"
-            }
-          }
-        },
-        "id": "c483"
-      },
-      {
-        "component": "Text",
-        "text": "Mystified about strings? Borrow checker has you in a headlock? Seek help here! There are no stupid questions, only docs that haven't been written yet. Please note that if you include code examples to e.g. show a compiler error or surprising result, linking a with the code will improve your chances of getting help quickly. playground If you have a account, consider asking it there instead! StackOverflow shows up much higher in search results, so ahaving your question there also helps future Rust users (be sure to give it for maximum visibility). Note that this site is very interested in question quality. I've been asked to read a RFC I authored once. If you want your code reviewed or review other's code, there's a , too. If you need to test your code, maybe is for you. StackOverflow the \"Rust\" tag codereview stackexchange the Rust playground Here are some other venues where help may be found: is a subreddit to share your questions and epiphanies learning Rust programming. /r/learnrust The official Rust user forums: . https://users.rust-lang.org/ The unofficial Rust community Discord: https://bit.ly/rust-community Also check out with many good questions and answers. And if you believe your question to be either very complex or worthy of larger dissemination, feel free to create a text post. last week's thread Also if you want to be mentored by experienced Rustaceans, tell us the area of expertise that you seek. Finally, if you are looking for Rust jobs, the most recent thread is . here",
-        "id": "c484"
-      },
-      {
-        "component": "Button",
-        "child": "c484",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "/r/rust/comments/1ywcqn3/hey_rustaceans_got_a_question_ask_here_532026/"
-            }
-          }
-        },
-        "id": "c485"
-      },
-      {
-        "component": "Column",
-        "children": [
-          "c464",
-          "c465",
-          "c467",
-          "c469",
-          "c471",
-          "c473",
-          "c475",
-          "c476",
-          "c477",
-          "c478",
-          "c479",
-          "c481",
-          "c483",
-          "c485"
-        ],
-        "id": "c486"
-      },
-      {
-        "component": "Text",
-        "text": "Upvote",
-        "id": "c487"
-      },
-      {
-        "component": "Button",
-        "child": "c487",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "Upvote"
-            }
-          }
-        },
-        "id": "c488"
-      },
-      {
-        "component": "Text",
-        "text": "357",
-        "id": "c489"
-      },
-      {
-        "component": "Text",
-        "text": "Downvote",
-        "id": "c490"
-      },
-      {
-        "component": "Button",
-        "child": "c490",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "Downvote"
-            }
-          }
-        },
-        "id": "c491"
-      },
-      {
-        "component": "Text",
-        "text": "37 Go to comments",
-        "id": "c492"
-      },
-      {
-        "component": "Button",
-        "child": "c492",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "/r/rust/comments/1ys9rpc/smallvec_v2_release/"
-            }
-          }
-        },
-        "id": "c493"
-      },
-      {
-        "component": "Text",
-        "text": "Share",
-        "id": "c494"
-      },
-      {
-        "component": "Button",
-        "child": "c494",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "Share"
-            }
-          }
-        },
-        "id": "c495"
-      },
-      {
-        "component": "Text",
-        "text": "SmallVec V2 Release",
-        "id": "c496"
-      },
-      {
-        "component": "Button",
-        "child": "c496",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "https://www.reddit.com/r/rust/comments/1ys9rpc/smallvec_v2_release/"
-            }
-          }
-        },
-        "id": "c497"
-      },
-      {
-        "component": "Text",
-        "text": "u/Royal_Laugh7844",
-        "id": "c498"
-      },
-      {
-        "component": "Button",
-        "child": "c498",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "https://www.reddit.com/user/Royal_Laugh7844/"
-            }
-          }
-        },
-        "id": "c499"
-      },
-      {
-        "component": "Text",
-        "text": "7 days ago",
-        "id": "c500"
-      },
-      {
-        "component": "Text",
-        "text": "Award this post",
-        "id": "c501"
-      },
-      {
-        "component": "Text",
-        "text": "Report",
-        "id": "c502"
-      },
-      {
-        "component": "Text",
-        "text": "SmallVec V2 Release",
-        "id": "c503"
-      },
-      {
-        "component": "Button",
-        "child": "c503",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "https://www.reddit.com/r/rust/comments/1ys9rpc/smallvec_v2_release/"
-            }
-          }
-        },
-        "id": "c504"
-      },
-      {
-        "component": "Text",
-        "text": "\ud83d\udee0\ufe0f project",
-        "id": "c505"
-      },
-      {
-        "component": "Button",
-        "child": "c505",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "/r/rust/?f=flair_name%3A%22%F0%9F%9B%A0%EF%B8%8F%20project%22"
-            }
-          }
-        },
-        "id": "c506"
-      },
-      {
-        "component": "Text",
-        "text": "https://smallvec.rs/blog/SmallVec-V2-Release",
-        "id": "c507"
-      },
-      {
-        "component": "Button",
-        "child": "c507",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "https://smallvec.rs/blog/SmallVec-V2-Release"
-            }
-          }
-        },
-        "id": "c508"
-      },
-      {
-        "component": "Column",
-        "children": [
-          "c488",
-          "c489",
-          "c491",
-          "c493",
-          "c495",
-          "c497",
-          "c499",
-          "c500",
-          "c501",
-          "c502",
-          "c504",
-          "c506",
-          "c508"
-        ],
-        "id": "c509"
-      },
-      {
-        "component": "Text",
-        "text": "Upvote",
-        "id": "c510"
-      },
-      {
-        "component": "Button",
-        "child": "c510",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "Upvote"
-            }
-          }
-        },
-        "id": "c511"
-      },
-      {
-        "component": "Text",
-        "text": "36",
-        "id": "c512"
-      },
-      {
-        "component": "Text",
-        "text": "Downvote",
-        "id": "c513"
-      },
-      {
-        "component": "Button",
-        "child": "c513",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "Downvote"
-            }
-          }
-        },
-        "id": "c514"
-      },
-      {
-        "component": "Text",
-        "text": "0 Go to comments",
-        "id": "c515"
-      },
-      {
-        "component": "Button",
-        "child": "c515",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "/r/rust/comments/1yvfqj9/rustanalyzer_changelog_360/"
-            }
-          }
-        },
-        "id": "c516"
-      },
-      {
-        "component": "Text",
-        "text": "Share",
-        "id": "c517"
-      },
-      {
-        "component": "Button",
-        "child": "c517",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "Share"
-            }
-          }
-        },
-        "id": "c518"
-      },
-      {
-        "component": "Text",
-        "text": "rust-analyzer changelog #360",
-        "id": "c519"
-      },
-      {
-        "component": "Button",
-        "child": "c519",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "https://www.reddit.com/r/rust/comments/1yvfqj9/rustanalyzer_changelog_360/"
-            }
-          }
-        },
-        "id": "c520"
-      },
-      {
-        "component": "Text",
-        "text": "u/WellMakeItSomehow",
-        "id": "c521"
-      },
-      {
-        "component": "Button",
-        "child": "c521",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "https://www.reddit.com/user/WellMakeItSomehow/"
-            }
-          }
-        },
-        "id": "c522"
-      },
-      {
-        "component": "Text",
-        "text": "2 days ago",
-        "id": "c523"
-      },
-      {
-        "component": "Text",
-        "text": "Award this post",
-        "id": "c524"
-      },
-      {
-        "component": "Text",
-        "text": "Report",
-        "id": "c525"
-      },
-      {
-        "component": "Text",
-        "text": "rust-analyzer changelog #360",
-        "id": "c526"
-      },
-      {
-        "component": "Button",
-        "child": "c526",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "https://www.reddit.com/r/rust/comments/1yvfqj9/rustanalyzer_changelog_360/"
-            }
-          }
-        },
-        "id": "c527"
-      },
-      {
-        "component": "Text",
-        "text": "\ud83d\uddde\ufe0f news",
-        "id": "c528"
-      },
-      {
-        "component": "Button",
-        "child": "c528",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "/r/rust/?f=flair_name%3A%22%F0%9F%97%9E%EF%B8%8F%20news%22"
-            }
-          }
-        },
-        "id": "c529"
-      },
-      {
-        "component": "Text",
-        "text": "https://rust-analyzer.github.io/thisweek/2026/12/28/changelog-360.html",
-        "id": "c530"
-      },
-      {
-        "component": "Button",
-        "child": "c530",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "https://rust-analyzer.github.io/thisweek/2026/12/28/changelog-360.html"
-            }
-          }
-        },
-        "id": "c531"
-      },
-      {
-        "component": "Column",
-        "children": [
-          "c511",
-          "c512",
-          "c514",
-          "c516",
-          "c518",
-          "c520",
-          "c522",
-          "c523",
-          "c524",
-          "c525",
-          "c527",
-          "c529",
-          "c531"
-        ],
-        "id": "c532"
-      },
-      {
-        "component": "Text",
-        "text": "Upvote",
-        "id": "c533"
-      },
-      {
-        "component": "Button",
-        "child": "c533",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "Upvote"
-            }
-          }
-        },
-        "id": "c534"
-      },
-      {
-        "component": "Text",
-        "text": "488",
-        "id": "c535"
-      },
-      {
-        "component": "Text",
-        "text": "Downvote",
-        "id": "c536"
-      },
-      {
-        "component": "Button",
-        "child": "c536",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "Downvote"
-            }
-          }
-        },
-        "id": "c537"
-      },
-      {
-        "component": "Text",
-        "text": "27 Go to comments",
-        "id": "c538"
-      },
-      {
-        "component": "Button",
-        "child": "c538",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "/r/rust/comments/1yd3e6o/new_trait_solver_is_now_enabled_by_default_on/"
-            }
-          }
-        },
-        "id": "c539"
-      },
-      {
-        "component": "Text",
-        "text": "Share",
-        "id": "c540"
-      },
-      {
-        "component": "Button",
-        "child": "c540",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "Share"
-            }
-          }
-        },
-        "id": "c541"
-      },
-      {
-        "component": "Text",
-        "text": "New trait solver is now enabled by default on nightly!",
-        "id": "c542"
-      },
-      {
-        "component": "Button",
-        "child": "c542",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "https://www.reddit.com/r/rust/comments/1yd3e6o/new_trait_solver_is_now_enabled_by_default_on/"
-            }
-          }
-        },
-        "id": "c543"
-      },
-      {
-        "component": "Text",
-        "text": "u/tdslll",
-        "id": "c544"
-      },
-      {
-        "component": "Button",
-        "child": "c544",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "https://www.reddit.com/user/tdslll/"
-            }
-          }
-        },
-        "id": "c545"
-      },
-      {
-        "component": "Text",
-        "text": "26 days ago",
-        "id": "c546"
-      },
-      {
-        "component": "Text",
-        "text": "Award this post",
-        "id": "c547"
-      },
-      {
-        "component": "Text",
-        "text": "Report",
-        "id": "c548"
-      },
-      {
-        "component": "Text",
-        "text": "New trait solver is now enabled by default on nightly!",
-        "id": "c549"
-      },
-      {
-        "component": "Button",
-        "child": "c549",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "https://www.reddit.com/r/rust/comments/1yd3e6o/new_trait_solver_is_now_enabled_by_default_on/"
-            }
-          }
-        },
-        "id": "c550"
-      },
-      {
-        "component": "Text",
-        "text": "\ud83d\uddde\ufe0f news",
-        "id": "c551"
-      },
-      {
-        "component": "Button",
-        "child": "c551",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "/r/rust/?f=flair_name%3A%22%F0%9F%97%9E%EF%B8%8F%20news%22"
-            }
-          }
-        },
-        "id": "c552"
-      },
-      {
-        "component": "Text",
-        "text": "https://github.com/rust-lang/rust/pull/164209",
-        "id": "c553"
-      },
-      {
-        "component": "Button",
-        "child": "c553",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "https://github.com/rust-lang/rust/pull/164209"
-            }
-          }
-        },
-        "id": "c554"
-      },
-      {
-        "component": "Text",
-        "text": "(() => { SML.load([\"BMlnvMqNfR\",\"C1rflBuSo3\",\"CLk49O2LRo\",\"CXchSRezua\",\"DGPisoaFEk\"], 'en-US/', 'auto'); })();",
-        "id": "c555"
-      },
-      {
-        "component": "Button",
-        "child": "c555",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "https://github.com/rust-lang/rust/pull/164209"
-            }
-          }
-        },
-        "id": "c556"
-      },
-      {
-        "component": "Column",
-        "children": [
-          "c534",
-          "c535",
-          "c537",
-          "c539",
-          "c541",
-          "c543",
-          "c545",
-          "c546",
-          "c547",
-          "c548",
-          "c550",
-          "c552",
-          "c554",
-          "c556"
-        ],
-        "id": "c557"
-      },
-      {
-        "component": "Text",
-        "text": "Upvote",
-        "id": "c558"
-      },
-      {
-        "component": "Button",
-        "child": "c558",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "Upvote"
-            }
-          }
-        },
-        "id": "c559"
-      },
-      {
-        "component": "Text",
-        "text": "55",
-        "id": "c560"
-      },
-      {
-        "component": "Text",
-        "text": "Downvote",
-        "id": "c561"
-      },
-      {
-        "component": "Button",
-        "child": "c561",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "Downvote"
-            }
-          }
-        },
-        "id": "c562"
-      },
-      {
-        "component": "Text",
-        "text": "23 Go to comments",
-        "id": "c563"
-      },
-      {
-        "component": "Button",
-        "child": "c563",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "/r/rust/comments/1yqq2zn/is_there_any_book_to_learn_rust_and_system/"
-            }
-          }
-        },
-        "id": "c564"
-      },
-      {
-        "component": "Text",
-        "text": "Share",
-        "id": "c565"
-      },
-      {
-        "component": "Button",
-        "child": "c565",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "Share"
-            }
-          }
-        },
-        "id": "c566"
-      },
-      {
-        "component": "Text",
-        "text": "Is there any book to learn rust and system programming simultaneously?",
-        "id": "c567"
-      },
-      {
-        "component": "Button",
-        "child": "c567",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "https://www.reddit.com/r/rust/comments/1yqq2zn/is_there_any_book_to_learn_rust_and_system/"
-            }
-          }
-        },
-        "id": "c568"
-      },
-      {
-        "component": "Text",
-        "text": "u/Waste-Parsley374",
-        "id": "c569"
-      },
-      {
-        "component": "Button",
-        "child": "c569",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "https://www.reddit.com/user/Waste-Parsley374/"
-            }
-          }
-        },
-        "id": "c570"
-      },
-      {
-        "component": "Text",
-        "text": "9 days ago",
-        "id": "c571"
-      },
-      {
-        "component": "Text",
-        "text": "Award this post",
-        "id": "c572"
-      },
-      {
-        "component": "Text",
-        "text": "Report",
-        "id": "c573"
-      },
-      {
-        "component": "Text",
-        "text": "Is there any book to learn rust and system programming simultaneously?",
-        "id": "c574"
-      },
-      {
-        "component": "Button",
-        "child": "c574",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "https://www.reddit.com/r/rust/comments/1yqq2zn/is_there_any_book_to_learn_rust_and_system/"
-            }
-          }
-        },
-        "id": "c575"
-      },
-      {
-        "component": "Text",
-        "text": "I have basic programming experiences (typical full stack stuff) and want to learn both system programming and rust, but I know neither. I think it's too boring to learn rust by doing a random uninteresting project, and I also don't like to write C or C++, so I don't want to follow a system programming book based on C or C++. I've seen tutorials online where people teach how to use rust to make low level stuff, but they seem rather brief and not as easy to follow as books. Is there any good book that teaches both rust and system programming simultaneously? Or do I have to start from simple boring rust projects?",
-        "id": "c576"
-      },
-      {
-        "component": "Button",
-        "child": "c576",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "/r/rust/comments/1yqq2zn/is_there_any_book_to_learn_rust_and_system/"
-            }
-          }
-        },
-        "id": "c577"
-      },
-      {
-        "component": "Column",
-        "children": [
-          "c559",
-          "c560",
-          "c562",
-          "c564",
-          "c566",
-          "c568",
-          "c570",
-          "c571",
-          "c572",
-          "c573",
-          "c575",
-          "c577"
-        ],
-        "id": "c578"
-      },
-      {
-        "component": "Text",
-        "text": "Upvote",
-        "id": "c579"
-      },
-      {
-        "component": "Button",
-        "child": "c579",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "Upvote"
-            }
-          }
-        },
-        "id": "c580"
-      },
-      {
-        "component": "Text",
-        "text": "236",
-        "id": "c581"
-      },
-      {
-        "component": "Text",
-        "text": "Downvote",
-        "id": "c582"
-      },
-      {
-        "component": "Button",
-        "child": "c582",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "Downvote"
-            }
-          }
-        },
-        "id": "c583"
-      },
-      {
-        "component": "Text",
-        "text": "104 Go to comments",
-        "id": "c584"
-      },
-      {
-        "component": "Button",
-        "child": "c584",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "/r/rust/comments/1ysj9vl/why_does_every_web_framework_have_to_have_a_fancy/"
-            }
-          }
-        },
-        "id": "c585"
-      },
-      {
-        "component": "Text",
-        "text": "Share",
-        "id": "c586"
-      },
-      {
-        "component": "Button",
-        "child": "c586",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "Share"
-            }
-          }
-        },
-        "id": "c587"
-      },
-      {
-        "component": "Text",
-        "text": "Why does every web framework have to have a fancy macro instead of vanilla rust api?",
-        "id": "c588"
-      },
-      {
-        "component": "Button",
-        "child": "c588",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "https://www.reddit.com/r/rust/comments/1ysj9vl/why_does_every_web_framework_have_to_have_a_fancy/"
-            }
-          }
-        },
-        "id": "c589"
-      },
-      {
-        "component": "Text",
-        "text": "u/jan_tatesa",
-        "id": "c590"
-      },
-      {
-        "component": "Button",
-        "child": "c590",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "https://www.reddit.com/user/jan_tatesa/"
-            }
-          }
-        },
-        "id": "c591"
-      },
-      {
-        "component": "Text",
-        "text": "6 days ago",
-        "id": "c592"
-      },
-      {
-        "component": "Text",
-        "text": "Award this post",
-        "id": "c593"
-      },
-      {
-        "component": "Text",
-        "text": "Report",
-        "id": "c594"
-      },
-      {
-        "component": "Text",
-        "text": "Why does every web framework have to have a fancy macro instead of vanilla rust api?",
-        "id": "c595"
-      },
-      {
-        "component": "Button",
-        "child": "c595",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "https://www.reddit.com/r/rust/comments/1ysj9vl/why_does_every_web_framework_have_to_have_a_fancy/"
-            }
-          }
-        },
-        "id": "c596"
-      },
-      {
-        "component": "Text",
-        "text": "\ud83c\udf99\ufe0f discussion",
-        "id": "c597"
-      },
-      {
-        "component": "Button",
-        "child": "c597",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "/r/rust/?f=flair_name%3A%22%F0%9F%8E%99%EF%B8%8F%20discussion%22"
-            }
-          }
-        },
-        "id": "c598"
-      },
-      {
-        "component": "Text",
-        "text": "Got commisioned to write a mobile app (can you believe that happened in 2026?) and I can't pick a library to write in. Am I the only one who prefers to do button(\"foo\").on_click(|| do_something) instead of whatever! { <button> \"foo\", on_click: || do_something </button>} The latter doesn't work with rustfmt, rust-analyzer support is limited, syntax highlighting is often borked and isn't as flexible in terms of control flow as normal rust expressions are. With rust expressions you can separatete them into functions variables, do whatever you want whereas with the macro you're limited to the control flow the macro allows. Additionally you have to get used to new syntax. This applies to function-like macros in general - the only kind of macros i like is vec!-ish or format!-ish or other macros which take a list of expressions and not some soup of characters The only gui frameworks I know of that use vanilla rust is iced and egui neither of which has full support for both android and ios. I guess I am using bevy even though it's a game engine not a ui framework which might cause a bit of overhead",
-        "id": "c599"
-      },
-      {
-        "component": "Button",
-        "child": "c599",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "/r/rust/comments/1ysj9vl/why_does_every_web_framework_have_to_have_a_fancy/"
-            }
-          }
-        },
-        "id": "c600"
-      },
-      {
-        "component": "Column",
-        "children": [
-          "c580",
-          "c581",
-          "c583",
-          "c585",
-          "c587",
-          "c589",
-          "c591",
-          "c592",
-          "c593",
-          "c594",
-          "c596",
-          "c598",
-          "c600"
-        ],
-        "id": "c601"
-      },
-      {
-        "component": "Text",
-        "text": "Upvote",
-        "id": "c602"
-      },
-      {
-        "component": "Button",
-        "child": "c602",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "Upvote"
-            }
-          }
-        },
-        "id": "c603"
-      },
-      {
-        "component": "Text",
-        "text": "32",
-        "id": "c604"
-      },
-      {
-        "component": "Text",
-        "text": "Downvote",
-        "id": "c605"
-      },
-      {
-        "component": "Button",
-        "child": "c605",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "Downvote"
-            }
-          }
-        },
-        "id": "c606"
-      },
-      {
-        "component": "Text",
-        "text": "7 Go to comments",
-        "id": "c607"
-      },
-      {
-        "component": "Button",
-        "child": "c607",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "/r/rust/comments/1yqdl25/my_undergraduate_thesis_side_project_reached_1/"
-            }
-          }
-        },
-        "id": "c608"
-      },
-      {
-        "component": "Text",
-        "text": "Share",
-        "id": "c609"
-      },
-      {
-        "component": "Button",
-        "child": "c609",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "Share"
-            }
-          }
-        },
-        "id": "c610"
-      },
-      {
-        "component": "Text",
-        "text": "My undergraduate thesis side project reached 1 million downloads in 10 months (AMA)",
-        "id": "c611"
-      },
-      {
-        "component": "Button",
-        "child": "c611",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "https://www.reddit.com/r/rust/comments/1yqdl25/my_undergraduate_thesis_side_project_reached_1/"
-            }
-          }
-        },
-        "id": "c612"
-      },
-      {
-        "component": "Text",
-        "text": "u/thehouseisonfire1",
-        "id": "c613"
-      },
-      {
-        "component": "Button",
-        "child": "c613",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "https://www.reddit.com/user/thehouseisonfire1/"
-            }
-          }
-        },
-        "id": "c614"
-      },
-      {
-        "component": "Text",
-        "text": "9 days ago",
-        "id": "c615"
-      },
-      {
-        "component": "Text",
-        "text": "Award this post",
-        "id": "c616"
-      },
-      {
-        "component": "Text",
-        "text": "Report",
-        "id": "c617"
-      },
-      {
-        "component": "Text",
-        "text": "My undergraduate thesis side project reached 1 million downloads in 10 months (AMA)",
-        "id": "c618"
-      },
-      {
-        "component": "Button",
-        "child": "c618",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "https://www.reddit.com/r/rust/comments/1yqdl25/my_undergraduate_thesis_side_project_reached_1/"
-            }
-          }
-        },
-        "id": "c619"
-      },
-      {
-        "component": "Text",
-        "text": "Hello, I'm the developer of , a continuation fork of . I started the project for my undergraduate thesis, as I wanted some of the more niche aspects of the MQTT v5 client to be more protocol-compliant. I kept making improvements because upstream had a lot of open Issues and PRs, and I was slightly worried about running into issues. rumqttc-next rumqttc Ten months later, this side project that I started as an optional enhancement to my thesis is now my biggest individual accomplishment as a developer, and it's even used by major projects like and . I never thought it would receive such a positive reception, and it has been an incredibly encouraging experience. RustFS Datadog's Vector If you happen to have any questions about the project or my experience working on it, do ask away.",
-        "id": "c620"
-      },
-      {
-        "component": "Button",
-        "child": "c620",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "/r/rust/comments/1yqdl25/my_undergraduate_thesis_side_project_reached_1/"
-            }
-          }
-        },
-        "id": "c621"
-      },
-      {
-        "component": "Column",
-        "children": [
-          "c603",
-          "c604",
-          "c606",
-          "c608",
-          "c610",
-          "c612",
-          "c614",
-          "c615",
-          "c616",
-          "c617",
-          "c619",
-          "c621"
-        ],
-        "id": "c622"
-      },
-      {
-        "component": "Text",
-        "text": "Upvote",
-        "id": "c623"
-      },
-      {
-        "component": "Button",
-        "child": "c623",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "Upvote"
-            }
-          }
-        },
-        "id": "c624"
-      },
-      {
-        "component": "Text",
-        "text": "Downvote",
-        "id": "c625"
-      },
-      {
-        "component": "Button",
-        "child": "c625",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "Downvote"
-            }
-          }
-        },
-        "id": "c626"
-      },
-      {
-        "component": "Text",
-        "text": "0 Go to comments",
-        "id": "c627"
-      },
-      {
-        "component": "Button",
-        "child": "c627",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "/user/MazdaCanada/comments/1y5osyk/dont_let_the_mazda_yearend_event_pass_you_by/?p=1&impressionid=6451089788169788004&campaignId=2598449206493369359&action_bar_refresh_eligible=1"
-            }
-          }
-        },
-        "id": "c628"
-      },
-      {
-        "component": "Text",
-        "text": "Share",
-        "id": "c629"
-      },
-      {
-        "component": "Button",
-        "child": "c629",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "Share"
-            }
-          }
-        },
-        "id": "c630"
-      },
-      {
-        "component": "Text",
-        "text": "u/MazdaCanada",
-        "id": "c631"
-      },
-      {
-        "component": "Button",
-        "child": "c631",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "/user/MazdaCanada/"
-            }
-          }
-        },
-        "id": "c632"
-      },
-      {
-        "component": "Text",
-        "text": "\u2022",
-        "id": "c633"
-      },
-      {
-        "component": "Text",
-        "text": "Ad",
-        "id": "c634"
-      },
-      {
-        "component": "Button",
-        "child": "c634",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "/user/MazdaCanada/"
-            }
-          }
-        },
-        "id": "c635"
-      },
-      {
-        "component": "Text",
-        "text": "Report",
-        "id": "c636"
-      },
-      {
-        "component": "Text",
-        "text": "About this ad",
-        "id": "c637"
-      },
-      {
-        "component": "Text",
-        "text": "Tired of ads?",
-        "id": "c638"
-      },
-      {
-        "component": "Button",
-        "child": "c638",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "/premium?referrerId=ad_overflow"
-            }
-          }
-        },
-        "id": "c639"
-      },
-      {
-        "component": "Image",
-        "url": "https://preview.redd.it/q1qv1c1m3v3i1.jpeg?width=640&crop=smart&auto=webp&s=3212e2891167e34412cbde6a3913d677e02b7ed7",
-        "id": "c640"
-      },
-      {
-        "component": "Image",
-        "url": "https://preview.redd.it/q1qv1c1m3v3i1.jpeg?width=640&crop=smart&auto=webp&s=3212e2891167e34412cbde6a3913d677e02b7ed7",
-        "description": "Don't let the Mazda Year-End Event pass you by. Lease the Mazda CX-90 Mild Hybrid from 0.49% for 36 months, get a $2,000 Year-End Event Bonus and a $1,000 Bonus on any Mazda Added Protection plan. Plus, get an unlimited mileage warranty standard on all new Mazdas. Visit your local Mazda Retailer.",
-        "id": "c641"
-      },
-      {
-        "component": "Text",
-        "text": "Redditors praise Mazda CX-90 for its stylish design, engaging driving dynamics, and ride comfort.",
-        "id": "c642"
-      },
-      {
-        "component": "Text",
-        "text": "Let's hear some POSITIVE things about our CX-90! r/MazdaCX90 \u2022 upvotes 57",
-        "id": "c643"
-      },
-      {
-        "component": "Button",
-        "child": "c643",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "/r/MazdaCX90/comments/1sevpb6/lets_hear_some_positive_things_about_our_cx90/?pid=t3_1y5osyk&related_post=1&impressionid=6451089788169788004"
-            }
-          }
-        },
-        "id": "c644"
-      },
-      {
-        "component": "Text",
-        "text": "So beautiful r/MazdaCX90 \u2022 upvotes 114",
-        "id": "c645"
-      },
-      {
-        "component": "Button",
-        "child": "c645",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "/r/MazdaCX90/comments/1qprz5v/so_beautiful/?pid=t3_1y5osyk&related_post=1&impressionid=6451089788169788004"
-            }
-          }
-        },
-        "id": "c646"
-      },
-      {
-        "component": "Text",
-        "text": "My CX-90 is living its best life r/MazdaCX90 \u2022 upvotes 85",
-        "id": "c647"
-      },
-      {
-        "component": "Button",
-        "child": "c647",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "/r/MazdaCX90/comments/1m05eh7/my_cx90_is_living_its_best_life/?pid=t3_1y5osyk&related_post=1&impressionid=6451089788169788004"
-            }
-          }
-        },
-        "id": "c648"
-      },
-      {
-        "component": "Text",
-        "text": "Mazda CX90 Premium r/DubaiPetrolHeads \u2022 upvotes 273",
-        "id": "c649"
-      },
-      {
-        "component": "Button",
-        "child": "c649",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "/r/DubaiPetrolHeads/comments/1wyas9g/mazda_cx90_premium/?pid=t3_1y5osyk&related_post=1&impressionid=6451089788169788004"
-            }
-          }
-        },
-        "id": "c650"
-      },
-      {
-        "component": "Text",
-        "text": "Traded our CX-5 for a CX-90 r/mazda \u2022 upvotes 63",
-        "id": "c651"
-      },
-      {
-        "component": "Button",
-        "child": "c651",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "/r/mazda/comments/1kaydf6/traded_our_cx5_for_a_cx90/?pid=t3_1y5osyk&related_post=1&impressionid=6451089788169788004"
-            }
-          }
-        },
-        "id": "c652"
-      },
-      {
-        "component": "List",
-        "children": [
-          "c646",
-          "c648",
-          "c650",
-          "c652"
-        ],
-        "id": "c653"
-      },
-      {
-        "component": "Text",
-        "text": "About Redditor Highlights",
-        "id": "c654"
-      },
-      {
-        "component": "Button",
-        "child": "c654",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "https://support.reddithelp.com/hc/articles/37281085885076"
-            }
-          }
-        },
-        "id": "c655"
-      },
-      {
-        "component": "Text",
-        "text": "Upvote",
-        "id": "c656"
-      },
-      {
-        "component": "Button",
-        "child": "c656",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "Upvote"
-            }
-          }
-        },
-        "id": "c657"
-      },
-      {
-        "component": "Text",
-        "text": "53",
-        "id": "c658"
-      },
-      {
-        "component": "Text",
-        "text": "Downvote",
-        "id": "c659"
-      },
-      {
-        "component": "Button",
-        "child": "c659",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "Downvote"
-            }
-          }
-        },
-        "id": "c660"
-      },
-      {
-        "component": "Text",
-        "text": "2 Go to comments",
-        "id": "c661"
-      },
-      {
-        "component": "Button",
-        "child": "c661",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "/r/rust/comments/1yq8an5/program_management_in_fall_2026/"
-            }
-          }
-        },
-        "id": "c662"
-      },
-      {
-        "component": "Text",
-        "text": "Share",
-        "id": "c663"
-      },
-      {
-        "component": "Button",
-        "child": "c663",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "Share"
-            }
-          }
-        },
-        "id": "c664"
-      },
-      {
-        "component": "Text",
-        "text": "Program management in Fall 2026",
-        "id": "c665"
-      },
-      {
-        "component": "Button",
-        "child": "c665",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "https://www.reddit.com/r/rust/comments/1yq8an5/program_management_in_fall_2026/"
-            }
-          }
-        },
-        "id": "c666"
-      },
-      {
-        "component": "Text",
-        "text": "u/nxsaken",
-        "id": "c667"
-      },
-      {
-        "component": "Button",
-        "child": "c667",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "https://www.reddit.com/user/nxsaken/"
-            }
-          }
-        },
-        "id": "c668"
-      },
-      {
-        "component": "Text",
-        "text": "9 days ago",
-        "id": "c669"
-      },
-      {
-        "component": "Text",
-        "text": "Award this post",
-        "id": "c670"
-      },
-      {
-        "component": "Text",
-        "text": "Report",
-        "id": "c671"
-      },
-      {
-        "component": "Text",
-        "text": "Program management in Fall 2026",
-        "id": "c672"
-      },
-      {
-        "component": "Button",
-        "child": "c672",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "https://www.reddit.com/r/rust/comments/1yq8an5/program_management_in_fall_2026/"
-            }
-          }
-        },
-        "id": "c673"
-      },
-      {
-        "component": "Text",
-        "text": "\ud83d\udce1 official blog",
-        "id": "c674"
-      },
-      {
-        "component": "Button",
-        "child": "c674",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "/r/rust/?f=flair_name%3A%22%F0%9F%93%A1%20official%20blog%22"
-            }
-          }
-        },
-        "id": "c675"
-      },
-      {
-        "component": "Text",
-        "text": "https://blog.rust-lang.org/inside-rust/2026/12/21/program-management-2026-fall/",
-        "id": "c676"
-      },
-      {
-        "component": "Button",
-        "child": "c676",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "https://blog.rust-lang.org/inside-rust/2026/12/21/program-management-2026-fall/"
-            }
-          }
-        },
-        "id": "c677"
-      },
-      {
-        "component": "Text",
-        "text": "(() => { SML.load([\"BMlnvMqNfR\",\"C1rflBuSo3\",\"CLk49O2LRo\",\"CXchSRezua\",\"DGPisoaFEk\"], 'en-US/', 'auto'); })();",
-        "id": "c678"
-      },
-      {
-        "component": "Button",
-        "child": "c678",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "https://blog.rust-lang.org/inside-rust/2026/12/21/program-management-2026-fall/"
-            }
-          }
-        },
-        "id": "c679"
-      },
-      {
-        "component": "Column",
-        "children": [
-          "c657",
-          "c658",
-          "c660",
-          "c662",
-          "c664",
-          "c666",
-          "c668",
-          "c669",
-          "c670",
-          "c671",
-          "c673",
-          "c675",
-          "c677",
-          "c679"
-        ],
-        "id": "c680"
-      },
-      {
-        "component": "Text",
-        "text": "Upvote",
-        "id": "c681"
-      },
-      {
-        "component": "Button",
-        "child": "c681",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "Upvote"
-            }
-          }
-        },
-        "id": "c682"
-      },
-      {
-        "component": "Text",
-        "text": "27",
-        "id": "c683"
-      },
-      {
-        "component": "Text",
-        "text": "Downvote",
-        "id": "c684"
-      },
-      {
-        "component": "Button",
-        "child": "c684",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "Downvote"
-            }
-          }
-        },
-        "id": "c685"
-      },
-      {
-        "component": "Text",
-        "text": "1 Go to comments",
-        "id": "c686"
-      },
-      {
-        "component": "Button",
-        "child": "c686",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "/r/rust/comments/1yq6ii2/announcement_kellnr_requires_an_update/"
-            }
-          }
-        },
-        "id": "c687"
-      },
-      {
-        "component": "Text",
-        "text": "Share",
-        "id": "c688"
-      },
-      {
-        "component": "Button",
-        "child": "c688",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "Share"
-            }
-          }
-        },
-        "id": "c689"
-      },
-      {
-        "component": "Text",
-        "text": "Announcement: Kellnr requires an update",
-        "id": "c690"
-      },
-      {
-        "component": "Button",
-        "child": "c690",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "https://www.reddit.com/r/rust/comments/1yq6ii2/announcement_kellnr_requires_an_update/"
-            }
-          }
-        },
-        "id": "c691"
-      },
-      {
-        "component": "Text",
-        "text": "u/secanadev",
-        "id": "c692"
-      },
-      {
-        "component": "Button",
-        "child": "c692",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "https://www.reddit.com/user/secanadev/"
-            }
-          }
-        },
-        "id": "c693"
-      },
-      {
-        "component": "Text",
-        "text": "9 days ago",
-        "id": "c694"
-      },
-      {
-        "component": "Text",
-        "text": "Award this post",
-        "id": "c695"
-      },
-      {
-        "component": "Text",
-        "text": "Report",
-        "id": "c696"
-      },
-      {
-        "component": "Text",
-        "text": "Announcement: Kellnr requires an update",
-        "id": "c697"
-      },
-      {
-        "component": "Button",
-        "child": "c697",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "https://www.reddit.com/r/rust/comments/1yq6ii2/announcement_kellnr_requires_an_update/"
-            }
-          }
-        },
-        "id": "c698"
-      },
-      {
-        "component": "Text",
-        "text": "\ud83d\udee0\ufe0f project",
-        "id": "c699"
-      },
-      {
-        "component": "Button",
-        "child": "c699",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "/r/rust/?f=flair_name%3A%22%F0%9F%9B%A0%EF%B8%8F%20project%22"
-            }
-          }
-        },
-        "id": "c700"
-      },
-      {
-        "component": "Text",
-        "text": "Kellnr, the free crates registry got an update. Please update as soon as possible, to reduce API load on crates.io. If you do not update Kellnr, some funtionality will break in February. For detailed see: https://kellnr.io/blog/update-to-7-7-0-required",
-        "id": "c701"
-      },
-      {
-        "component": "Button",
-        "child": "c701",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "/r/rust/comments/1yq6ii2/announcement_kellnr_requires_an_update/"
-            }
-          }
-        },
-        "id": "c702"
-      },
-      {
-        "component": "Column",
-        "children": [
-          "c682",
-          "c683",
-          "c685",
-          "c687",
-          "c689",
-          "c691",
-          "c693",
-          "c694",
-          "c695",
-          "c696",
-          "c698",
-          "c700",
-          "c702"
-        ],
-        "id": "c703"
-      },
-      {
-        "component": "Text",
-        "text": "Upvote",
-        "id": "c704"
-      },
-      {
-        "component": "Button",
-        "child": "c704",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "Upvote"
-            }
-          }
-        },
-        "id": "c705"
-      },
-      {
-        "component": "Text",
-        "text": "29",
-        "id": "c706"
-      },
-      {
-        "component": "Text",
-        "text": "Downvote",
-        "id": "c707"
-      },
-      {
-        "component": "Button",
-        "child": "c707",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "Downvote"
-            }
-          }
-        },
-        "id": "c708"
-      },
-      {
-        "component": "Text",
-        "text": "0 Go to comments",
-        "id": "c709"
-      },
-      {
-        "component": "Button",
-        "child": "c709",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "/r/rust/comments/1yq1or1/rustanalyzer_changelog_359/"
-            }
-          }
-        },
-        "id": "c710"
-      },
-      {
-        "component": "Text",
-        "text": "Share",
-        "id": "c711"
-      },
-      {
-        "component": "Button",
-        "child": "c711",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "Share"
-            }
-          }
-        },
-        "id": "c712"
-      },
-      {
-        "component": "Text",
-        "text": "rust-analyzer changelog #359",
-        "id": "c713"
-      },
-      {
-        "component": "Button",
-        "child": "c713",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "https://www.reddit.com/r/rust/comments/1yq1or1/rustanalyzer_changelog_359/"
-            }
-          }
-        },
-        "id": "c714"
-      },
-      {
-        "component": "Text",
-        "text": "u/WellMakeItSomehow",
-        "id": "c715"
-      },
-      {
-        "component": "Button",
-        "child": "c715",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "https://www.reddit.com/user/WellMakeItSomehow/"
-            }
-          }
-        },
-        "id": "c716"
-      },
-      {
-        "component": "Text",
-        "text": "9 days ago",
-        "id": "c717"
-      },
-      {
-        "component": "Text",
-        "text": "Award this post",
-        "id": "c718"
-      },
-      {
-        "component": "Text",
-        "text": "Report",
-        "id": "c719"
-      },
-      {
-        "component": "Text",
-        "text": "rust-analyzer changelog #359",
-        "id": "c720"
-      },
-      {
-        "component": "Button",
-        "child": "c720",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "https://www.reddit.com/r/rust/comments/1yq1or1/rustanalyzer_changelog_359/"
-            }
-          }
-        },
-        "id": "c721"
-      },
-      {
-        "component": "Text",
-        "text": "\ud83d\uddde\ufe0f news",
-        "id": "c722"
-      },
-      {
-        "component": "Button",
-        "child": "c722",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "/r/rust/?f=flair_name%3A%22%F0%9F%97%9E%EF%B8%8F%20news%22"
-            }
-          }
-        },
-        "id": "c723"
-      },
-      {
-        "component": "Text",
-        "text": "https://rust-analyzer.github.io/thisweek/2026/12/21/changelog-359.html",
-        "id": "c724"
-      },
-      {
-        "component": "Button",
-        "child": "c724",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "https://rust-analyzer.github.io/thisweek/2026/12/21/changelog-359.html"
-            }
-          }
-        },
-        "id": "c725"
-      },
-      {
-        "component": "Column",
-        "children": [
-          "c705",
-          "c706",
-          "c708",
-          "c710",
-          "c712",
-          "c714",
-          "c716",
-          "c717",
-          "c718",
-          "c719",
-          "c721",
-          "c723",
-          "c725"
-        ],
-        "id": "c726"
-      },
-      {
-        "component": "Text",
-        "text": "Upvote",
-        "id": "c727"
-      },
-      {
-        "component": "Button",
-        "child": "c727",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "Upvote"
-            }
-          }
-        },
-        "id": "c728"
-      },
-      {
-        "component": "Text",
-        "text": "10",
-        "id": "c729"
-      },
-      {
-        "component": "Text",
-        "text": "Downvote",
-        "id": "c730"
-      },
-      {
-        "component": "Button",
-        "child": "c730",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "Downvote"
-            }
-          }
-        },
-        "id": "c731"
-      },
-      {
-        "component": "Text",
-        "text": "2 Go to comments",
-        "id": "c732"
-      },
-      {
-        "component": "Button",
-        "child": "c732",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "/r/rust/comments/1ypsnk4/return_and_release_of_rsmalloc_alpha31_a/"
-            }
-          }
-        },
-        "id": "c733"
-      },
-      {
-        "component": "Text",
-        "text": "Share",
-        "id": "c734"
-      },
-      {
-        "component": "Button",
-        "child": "c734",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "Share"
-            }
-          }
-        },
-        "id": "c735"
-      },
-      {
-        "component": "Text",
-        "text": "Return and Release of RSMalloc Alpha-3.1 - A general-purpose RSEQ-based allocator written in Rust",
-        "id": "c736"
-      },
-      {
-        "component": "Button",
-        "child": "c736",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "https://www.reddit.com/r/rust/comments/1ypsnk4/return_and_release_of_rsmalloc_alpha31_a/"
-            }
-          }
-        },
-        "id": "c737"
-      },
-      {
-        "component": "Text",
-        "text": "u/metehan1231324",
-        "id": "c738"
-      },
-      {
-        "component": "Button",
-        "child": "c738",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "https://www.reddit.com/user/metehan1231324/"
-            }
-          }
-        },
-        "id": "c739"
-      },
-      {
-        "component": "Text",
-        "text": "10 days ago",
-        "id": "c740"
-      },
-      {
-        "component": "Text",
-        "text": "Award this post",
-        "id": "c741"
-      },
-      {
-        "component": "Text",
-        "text": "Report",
-        "id": "c742"
-      },
-      {
-        "component": "Text",
-        "text": "Return and Release of RSMalloc Alpha-3.1 - A general-purpose RSEQ-based allocator written in Rust",
-        "id": "c743"
-      },
-      {
-        "component": "Button",
-        "child": "c743",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "https://www.reddit.com/r/rust/comments/1ypsnk4/return_and_release_of_rsmalloc_alpha31_a/"
-            }
-          }
-        },
-        "id": "c744"
-      },
-      {
-        "component": "Text",
-        "text": "\ud83d\udee0\ufe0f project",
-        "id": "c745"
-      },
-      {
-        "component": "Button",
-        "child": "c745",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "/r/rust/?f=flair_name%3A%22%F0%9F%9B%A0%EF%B8%8F%20project%22"
-            }
-          }
-        },
-        "id": "c746"
-      },
-      {
-        "component": "Text",
-        "text": "As some of you maybe know (probably not) RSMalloc was sunsetted (or more like development was paused), and now I am starting development on RSMalloc again. This a post for anyone interested in project and would like to contribute in development of RSMalloc. You can find the update notes and upcoming plans here: https://metehan120.github.io/rsmalloc/posts/rsmalloc-alpha-3-1.html If anyone interested in the source code: https://github.com/Metehan120/rsmalloc Not sure if this post will be allowed after the recent rule changes, but hopefully it will be...",
-        "id": "c747"
-      },
-      {
-        "component": "Button",
-        "child": "c747",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "/r/rust/comments/1ypsnk4/return_and_release_of_rsmalloc_alpha31_a/"
-            }
-          }
-        },
-        "id": "c748"
-      },
-      {
-        "component": "Column",
-        "children": [
-          "c728",
-          "c729",
-          "c731",
-          "c733",
-          "c735",
-          "c737",
-          "c739",
-          "c740",
-          "c741",
-          "c742",
-          "c744",
-          "c746",
-          "c748"
-        ],
-        "id": "c749"
-      },
-      {
-        "component": "Text",
-        "text": "Upvote",
-        "id": "c750"
-      },
-      {
-        "component": "Button",
-        "child": "c750",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "Upvote"
-            }
-          }
-        },
-        "id": "c751"
-      },
-      {
-        "component": "Text",
-        "text": "203",
-        "id": "c752"
-      },
-      {
-        "component": "Text",
-        "text": "Downvote",
-        "id": "c753"
-      },
-      {
-        "component": "Button",
-        "child": "c753",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "Downvote"
-            }
-          }
-        },
-        "id": "c754"
-      },
-      {
-        "component": "Text",
-        "text": "48 Go to comments",
-        "id": "c755"
-      },
-      {
-        "component": "Button",
-        "child": "c755",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "/r/rust/comments/1ytc9vc/how_do_you_feel_about_sansio_as_a_default_pattern/"
-            }
-          }
-        },
-        "id": "c756"
-      },
-      {
-        "component": "Text",
-        "text": "Share",
-        "id": "c757"
-      },
-      {
-        "component": "Button",
-        "child": "c757",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "Share"
-            }
-          }
-        },
-        "id": "c758"
-      },
-      {
-        "component": "Text",
-        "text": "How do you feel about sans-IO as a default pattern for Rust libraries?",
-        "id": "c759"
-      },
-      {
-        "component": "Button",
-        "child": "c759",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "https://www.reddit.com/r/rust/comments/1ytc9vc/how_do_you_feel_about_sansio_as_a_default_pattern/"
-            }
-          }
-        },
-        "id": "c760"
-      },
-      {
-        "component": "Text",
-        "text": "u/rusty_rattle_snake",
-        "id": "c761"
-      },
-      {
-        "component": "Button",
-        "child": "c761",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "https://www.reddit.com/user/rusty_rattle_snake/"
-            }
-          }
-        },
-        "id": "c762"
-      },
-      {
-        "component": "Text",
-        "text": "5 days ago",
-        "id": "c763"
-      },
-      {
-        "component": "Text",
-        "text": "Award this post",
-        "id": "c764"
-      },
-      {
-        "component": "Text",
-        "text": "Report",
-        "id": "c765"
-      },
-      {
-        "component": "Text",
-        "text": "How do you feel about sans-IO as a default pattern for Rust libraries?",
-        "id": "c766"
-      },
-      {
-        "component": "Button",
-        "child": "c766",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "https://www.reddit.com/r/rust/comments/1ytc9vc/how_do_you_feel_about_sansio_as_a_default_pattern/"
-            }
-          }
-        },
-        "id": "c767"
-      },
-      {
-        "component": "Text",
-        "text": "\ud83c\udf99\ufe0f discussion",
-        "id": "c768"
-      },
-      {
-        "component": "Button",
-        "child": "c768",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "/r/rust/?f=flair_name%3A%22%F0%9F%8E%99%EF%B8%8F%20discussion%22"
-            }
-          }
-        },
-        "id": "c769"
-      },
-      {
-        "component": "Text",
-        "text": "Reading push made me wonder where the Rust community lands on this. Roc is sans-io Crates like , , and show how clean sans-IO can be in Rust. sync, Tokio, , embedded, and deterministic tests all share one core. On the other hand, writing manual state machines and wiring up an I/O driver adds real friction compared to just writing and moving on. quinn-proto rustls ureq-proto io_uring async fn",
-        "id": "c770"
-      },
-      {
-        "component": "Button",
-        "child": "c770",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "/r/rust/comments/1ytc9vc/how_do_you_feel_about_sansio_as_a_default_pattern/"
-            }
-          }
-        },
-        "id": "c771"
-      },
-      {
-        "component": "Column",
-        "children": [
-          "c751",
-          "c752",
-          "c754",
-          "c756",
-          "c758",
-          "c760",
-          "c762",
-          "c763",
-          "c764",
-          "c765",
-          "c767",
-          "c769",
-          "c771"
-        ],
-        "id": "c772"
-      },
-      {
-        "component": "Text",
-        "text": "Upvote",
-        "id": "c773"
-      },
-      {
-        "component": "Button",
-        "child": "c773",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "Upvote"
-            }
-          }
-        },
-        "id": "c774"
-      },
-      {
-        "component": "Text",
-        "text": "29",
-        "id": "c775"
-      },
-      {
-        "component": "Text",
-        "text": "Downvote",
-        "id": "c776"
-      },
-      {
-        "component": "Button",
-        "child": "c776",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "Downvote"
-            }
-          }
-        },
-        "id": "c777"
-      },
-      {
-        "component": "Text",
-        "text": "6 Go to comments",
-        "id": "c778"
-      },
-      {
-        "component": "Button",
-        "child": "c778",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "/r/rust/comments/1ymzc43/rust_paris_2027_conference_will_be_on_the_2nd_of/"
-            }
-          }
-        },
-        "id": "c779"
-      },
-      {
-        "component": "Text",
-        "text": "Share",
-        "id": "c780"
-      },
-      {
-        "component": "Button",
-        "child": "c780",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "Share"
-            }
-          }
-        },
-        "id": "c781"
-      },
-      {
-        "component": "Text",
-        "text": "Rust Paris 2027 conference will be on the 2nd of April. CfP open!",
-        "id": "c782"
-      },
-      {
-        "component": "Button",
-        "child": "c782",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "https://www.reddit.com/r/rust/comments/1ymzc43/rust_paris_2027_conference_will_be_on_the_2nd_of/"
-            }
-          }
-        },
-        "id": "c783"
-      },
-      {
-        "component": "Text",
-        "text": "u/imperioland",
-        "id": "c784"
-      },
-      {
-        "component": "Button",
-        "child": "c784",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "https://www.reddit.com/user/imperioland/"
-            }
-          }
-        },
-        "id": "c785"
-      },
-      {
-        "component": "Text",
-        "text": "13 days ago",
-        "id": "c786"
-      },
-      {
-        "component": "Text",
-        "text": "Award this post",
-        "id": "c787"
-      },
-      {
-        "component": "Text",
-        "text": "Report",
-        "id": "c788"
-      },
-      {
-        "component": "Text",
-        "text": "Rust Paris 2027 conference will be on the 2nd of April. CfP open!",
-        "id": "c789"
-      },
-      {
-        "component": "Button",
-        "child": "c789",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "https://www.reddit.com/r/rust/comments/1ymzc43/rust_paris_2027_conference_will_be_on_the_2nd_of/"
-            }
-          }
-        },
-        "id": "c790"
-      },
-      {
-        "component": "Text",
-        "text": "I can now finally officially announce the Rust Paris 2027 conference! \\o/ It'll be on the 2nd of April. Long story short: the two Rust conferences in Paris are now merged into one! Want to submit a talk? You can do it . here See you there! Website: https://rustparis.fr/en/",
-        "id": "c791"
-      },
-      {
-        "component": "Button",
-        "child": "c791",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "/r/rust/comments/1ymzc43/rust_paris_2027_conference_will_be_on_the_2nd_of/"
-            }
-          }
-        },
-        "id": "c792"
-      },
-      {
-        "component": "Column",
-        "children": [
-          "c774",
-          "c775",
-          "c777",
-          "c779",
-          "c781",
-          "c783",
-          "c785",
-          "c786",
-          "c787",
-          "c788",
-          "c790",
-          "c792"
-        ],
-        "id": "c793"
+        "id": "c163"
       },
       {
         "component": "Column",
@@ -7017,121 +1415,47 @@
           "c63",
           "c72",
           "c73",
-          "c94",
-          "c117",
-          "c119",
-          "c121",
-          "c123",
-          "c125",
-          "c127",
-          "c128",
-          "c130",
-          "c131",
-          "c132",
-          "c134",
-          "c135",
-          "c136",
-          "c137",
-          "c138",
-          "c161",
-          "c186",
-          "c207",
-          "c228",
-          "c230",
-          "c232",
-          "c234",
-          "c236",
-          "c238",
-          "c239",
-          "c241",
-          "c242",
-          "c243",
-          "c245",
-          "c246",
-          "c247",
-          "c248",
-          "c249",
-          "c273",
-          "c296",
-          "c321",
-          "c342",
-          "c366",
-          "c391",
-          "c415",
-          "c417",
-          "c418",
-          "c420",
-          "c422",
-          "c424",
-          "c426",
-          "c427",
-          "c429",
-          "c430",
-          "c431",
-          "c433",
-          "c435",
-          "c437",
-          "c438",
-          "c439",
-          "c462",
-          "c486",
-          "c509",
-          "c532",
-          "c557",
-          "c578",
-          "c601",
-          "c622",
-          "c624",
-          "c626",
-          "c628",
-          "c630",
-          "c632",
-          "c633",
-          "c635",
-          "c636",
-          "c637",
-          "c639",
-          "c640",
-          "c641",
-          "c642",
-          "c644",
-          "c653",
-          "c655",
-          "c680",
-          "c703",
-          "c726",
-          "c749",
-          "c772",
-          "c793"
+          "c97",
+          "c99",
+          "c101",
+          "c103",
+          "c105",
+          "c107",
+          "c108",
+          "c110",
+          "c111",
+          "c112",
+          "c114",
+          "c115",
+          "c116",
+          "c139",
+          "c163"
         ],
-        "id": "c794"
+        "id": "c164"
       },
       {
         "component": "Text",
-        "text": "Community Info Section",
-        "@accessibility": {
-          "label": "Heading level 1"
-        },
-        "id": "c795"
+        "text": "**Community Info Section**",
+        "id": "c165"
       },
       {
         "component": "Text",
         "text": "The Rust Programming Language",
-        "id": "c796"
+        "id": "c166"
       },
       {
         "component": "Text",
         "text": "A place for all things related to the Rust programming language\u2014an open-source systems language that emphasizes performance, reliability, and productivity.",
-        "id": "c797"
+        "id": "c167"
       },
       {
         "component": "Text",
         "text": "Show more",
-        "id": "c798"
+        "id": "c168"
       },
       {
         "component": "Button",
-        "child": "c798",
+        "child": "c168",
         "action": {
           "event": {
             "name": "activate",
@@ -7140,54 +1464,51 @@
             }
           }
         },
-        "id": "c799"
+        "id": "c169"
       },
       {
         "component": "Text",
         "text": "Rustaceans",
-        "id": "c800"
+        "id": "c170"
       },
       {
         "component": "Text",
         "text": "Weekly contributions",
-        "id": "c801"
+        "id": "c171"
       },
       {
         "component": "Text",
         "text": "16 years ago",
-        "id": "c802"
+        "id": "c172"
       },
       {
         "component": "Text",
         "text": "Anyone can view, post, and comment to this community",
-        "id": "c803"
+        "id": "c173"
       },
       {
         "component": "Text",
         "text": "164K",
-        "id": "c804"
+        "id": "c174"
       },
       {
         "component": "Text",
         "text": "2.6K",
-        "id": "c805"
+        "id": "c175"
       },
       {
         "component": "Text",
-        "text": "Community Bookmarks",
-        "@accessibility": {
-          "label": "Heading level 2"
-        },
-        "id": "c806"
+        "text": "**Community Bookmarks**",
+        "id": "c176"
       },
       {
         "component": "Text",
         "text": "Megathreads",
-        "id": "c807"
+        "id": "c177"
       },
       {
         "component": "Button",
-        "child": "c807",
+        "child": "c177",
         "action": {
           "event": {
             "name": "activate",
@@ -7196,16 +1517,16 @@
             }
           }
         },
-        "id": "c808"
+        "id": "c178"
       },
       {
         "component": "Text",
         "text": "Official Resources",
-        "id": "c809"
+        "id": "c179"
       },
       {
         "component": "Button",
-        "child": "c809",
+        "child": "c179",
         "action": {
           "event": {
             "name": "activate",
@@ -7214,16 +1535,16 @@
             }
           }
         },
-        "id": "c810"
+        "id": "c180"
       },
       {
         "component": "Text",
         "text": "Learn Rust",
-        "id": "c811"
+        "id": "c181"
       },
       {
         "component": "Button",
-        "child": "c811",
+        "child": "c181",
         "action": {
           "event": {
             "name": "activate",
@@ -7232,16 +1553,16 @@
             }
           }
         },
-        "id": "c812"
+        "id": "c182"
       },
       {
         "component": "Text",
         "text": "Discussion Platforms",
-        "id": "c813"
+        "id": "c183"
       },
       {
         "component": "Button",
-        "child": "c813",
+        "child": "c183",
         "action": {
           "event": {
             "name": "activate",
@@ -7250,55 +1571,46 @@
             }
           }
         },
-        "id": "c814"
+        "id": "c184"
       },
       {
         "component": "Text",
-        "text": "Pic",
-        "@accessibility": {
-          "label": "Heading level 2"
-        },
-        "id": "c815"
+        "text": "**Pic**",
+        "id": "c185"
       },
       {
         "component": "Image",
         "url": "https://styles.redditmedia.com/t5_2s7lj/styles/image_widget_eby1bx8912qd1.png",
-        "id": "c816"
+        "id": "c186"
       },
       {
         "component": "Text",
-        "text": "r/rust Rules",
-        "@accessibility": {
-          "label": "Heading level 2"
-        },
-        "id": "c817"
+        "text": "**r/rust Rules**",
+        "id": "c187"
       },
       {
         "component": "Text",
         "text": "1",
-        "id": "c818"
+        "id": "c188"
       },
       {
         "component": "Text",
-        "text": "Observe our code of conduct",
-        "@accessibility": {
-          "label": "Heading level 2"
-        },
-        "id": "c819"
+        "text": "**Observe our code of conduct**",
+        "id": "c189"
       },
       {
         "component": "Text",
         "text": "Strive to treat others with respect, patience, kindness, and empathy.",
-        "id": "c820"
+        "id": "c190"
       },
       {
         "component": "Text",
         "text": "the Rust Project Code of Conduct",
-        "id": "c821"
+        "id": "c191"
       },
       {
         "component": "Button",
-        "child": "c821",
+        "child": "c191",
         "variant": "borderless",
         "action": {
           "event": {
@@ -7308,16 +1620,16 @@
             }
           }
         },
-        "id": "c822"
+        "id": "c192"
       },
       {
         "component": "Text",
         "text": "Details",
-        "id": "c823"
+        "id": "c193"
       },
       {
         "component": "Button",
-        "child": "c823",
+        "child": "c193",
         "variant": "borderless",
         "action": {
           "event": {
@@ -7327,55 +1639,52 @@
             }
           }
         },
-        "id": "c824"
+        "id": "c194"
       },
       {
         "component": "Column",
         "children": [
-          "c818",
-          "c819",
-          "c820",
-          "c822",
-          "c824"
+          "c188",
+          "c189",
+          "c190",
+          "c192",
+          "c194"
         ],
-        "id": "c825"
+        "id": "c195"
       },
       {
         "component": "Text",
         "text": "2",
-        "id": "c826"
+        "id": "c196"
       },
       {
         "component": "Text",
-        "text": "Submissions must be on-topic",
-        "@accessibility": {
-          "label": "Heading level 2"
-        },
-        "id": "c827"
+        "text": "**Submissions must be on-topic**",
+        "id": "c197"
       },
       {
         "component": "Text",
         "text": "Posts must reference Rust or relate to things using Rust. For content that does not, use a text post to explain its relevance.",
-        "id": "c828"
+        "id": "c198"
       },
       {
         "component": "Text",
         "text": "Post titles should include useful context.",
-        "id": "c829"
+        "id": "c199"
       },
       {
         "component": "Text",
         "text": "For Rust questions, use the stickied Q&A thread.",
-        "id": "c830"
+        "id": "c200"
       },
       {
         "component": "Text",
         "text": "on weekends",
-        "id": "c831"
+        "id": "c201"
       },
       {
         "component": "Button",
-        "child": "c831",
+        "child": "c201",
         "variant": "borderless",
         "action": {
           "event": {
@@ -7385,16 +1694,16 @@
             }
           }
         },
-        "id": "c832"
+        "id": "c202"
       },
       {
         "component": "Text",
         "text": "message the mods",
-        "id": "c833"
+        "id": "c203"
       },
       {
         "component": "Button",
-        "child": "c833",
+        "child": "c203",
         "variant": "borderless",
         "action": {
           "event": {
@@ -7404,16 +1713,16 @@
             }
           }
         },
-        "id": "c834"
+        "id": "c204"
       },
       {
         "component": "Text",
         "text": "Details",
-        "id": "c835"
+        "id": "c205"
       },
       {
         "component": "Button",
-        "child": "c835",
+        "child": "c205",
         "variant": "borderless",
         "action": {
           "event": {
@@ -7423,55 +1732,52 @@
             }
           }
         },
-        "id": "c836"
+        "id": "c206"
       },
       {
         "component": "List",
         "children": [
-          "c832",
-          "c834",
-          "c836"
+          "c202",
+          "c204",
+          "c206"
         ],
-        "id": "c837"
+        "id": "c207"
       },
       {
         "component": "Column",
         "children": [
-          "c826",
-          "c827",
-          "c828",
-          "c829",
-          "c830",
-          "c837"
+          "c196",
+          "c197",
+          "c198",
+          "c199",
+          "c200",
+          "c207"
         ],
-        "id": "c838"
+        "id": "c208"
       },
       {
         "component": "Text",
         "text": "3",
-        "id": "c839"
+        "id": "c209"
       },
       {
         "component": "Text",
-        "text": "Constructive criticism only",
-        "@accessibility": {
-          "label": "Heading level 2"
-        },
-        "id": "c840"
+        "text": "**Constructive criticism only**",
+        "id": "c210"
       },
       {
         "component": "Text",
         "text": "Criticism is encouraged, though it must be constructive, useful and actionable.",
-        "id": "c841"
+        "id": "c211"
       },
       {
         "component": "Text",
         "text": "create a read-only mirror",
-        "id": "c842"
+        "id": "c212"
       },
       {
         "component": "Button",
-        "child": "c842",
+        "child": "c212",
         "variant": "borderless",
         "action": {
           "event": {
@@ -7481,16 +1787,16 @@
             }
           }
         },
-        "id": "c843"
+        "id": "c213"
       },
       {
         "component": "Text",
         "text": "Details",
-        "id": "c844"
+        "id": "c214"
       },
       {
         "component": "Button",
-        "child": "c844",
+        "child": "c214",
         "variant": "borderless",
         "action": {
           "event": {
@@ -7500,55 +1806,52 @@
             }
           }
         },
-        "id": "c845"
+        "id": "c215"
       },
       {
         "component": "Column",
         "children": [
-          "c839",
-          "c840",
-          "c841",
-          "c843",
-          "c845"
+          "c209",
+          "c210",
+          "c211",
+          "c213",
+          "c215"
         ],
-        "id": "c846"
+        "id": "c216"
       },
       {
         "component": "Text",
         "text": "4",
-        "id": "c847"
+        "id": "c217"
       },
       {
         "component": "Text",
-        "text": "Keep things in perspective",
-        "@accessibility": {
-          "label": "Heading level 2"
-        },
-        "id": "c848"
+        "text": "**Keep things in perspective**",
+        "id": "c218"
       },
       {
         "component": "Text",
         "text": "A programming language is rarely worth getting worked up over.",
-        "id": "c849"
+        "id": "c219"
       },
       {
         "component": "Text",
         "text": "No zealotry or fanaticism.",
-        "id": "c850"
+        "id": "c220"
       },
       {
         "component": "Text",
         "text": "Be charitable in intent. Err on the side of giving others the benefit of the doubt.",
-        "id": "c851"
+        "id": "c221"
       },
       {
         "component": "Text",
         "text": "Details",
-        "id": "c852"
+        "id": "c222"
       },
       {
         "component": "Button",
-        "child": "c852",
+        "child": "c222",
         "variant": "borderless",
         "action": {
           "event": {
@@ -7558,56 +1861,53 @@
             }
           }
         },
-        "id": "c853"
+        "id": "c223"
       },
       {
         "component": "Column",
         "children": [
-          "c847",
-          "c848",
-          "c849",
-          "c850",
-          "c851",
-          "c853"
+          "c217",
+          "c218",
+          "c219",
+          "c220",
+          "c221",
+          "c223"
         ],
-        "id": "c854"
+        "id": "c224"
       },
       {
         "component": "Text",
         "text": "5",
-        "id": "c855"
+        "id": "c225"
       },
       {
         "component": "Text",
-        "text": "No endless re-litigation",
-        "@accessibility": {
-          "label": "Heading level 2"
-        },
-        "id": "c856"
+        "text": "**No endless re-litigation**",
+        "id": "c226"
       },
       {
         "component": "Text",
         "text": "Avoid re-treading topics that have been long-settled or utterly exhausted.",
-        "id": "c857"
+        "id": "c227"
       },
       {
         "component": "Text",
         "text": "Avoid bikeshedding.",
-        "id": "c858"
+        "id": "c228"
       },
       {
         "component": "Text",
         "text": "This is not an official Rust forum, and cannot fulfill feature requests. Use the official venues for that.",
-        "id": "c859"
+        "id": "c229"
       },
       {
         "component": "Text",
         "text": "Details",
-        "id": "c860"
+        "id": "c230"
       },
       {
         "component": "Button",
-        "child": "c860",
+        "child": "c230",
         "variant": "borderless",
         "action": {
           "event": {
@@ -7617,66 +1917,63 @@
             }
           }
         },
-        "id": "c861"
+        "id": "c231"
       },
       {
         "component": "Column",
         "children": [
-          "c855",
-          "c856",
-          "c857",
-          "c858",
-          "c859",
-          "c861"
+          "c225",
+          "c226",
+          "c227",
+          "c228",
+          "c229",
+          "c231"
         ],
-        "id": "c862"
+        "id": "c232"
       },
       {
         "component": "Text",
         "text": "6",
-        "id": "c863"
+        "id": "c233"
       },
       {
         "component": "Text",
-        "text": "No low-effort content",
-        "@accessibility": {
-          "label": "Heading level 2"
-        },
-        "id": "c864"
+        "text": "**No low-effort content**",
+        "id": "c234"
       },
       {
         "component": "Text",
         "text": "No memes, image macros, etc.",
-        "id": "c865"
+        "id": "c235"
       },
       {
         "component": "Text",
         "text": "No slop, whether automatically generated or not.",
-        "id": "c866"
+        "id": "c236"
       },
       {
         "component": "Text",
         "text": "Consider the existing content of the subreddit and whether your post fits in. Does it inspire thoughtful discussion?",
-        "id": "c867"
+        "id": "c237"
       },
       {
         "component": "Text",
         "text": "Use text for code or error messages, not screenshots.",
-        "id": "c868"
+        "id": "c238"
       },
       {
         "component": "Text",
         "text": "Submissions appearing to contain AI-generated content may be removed at moderator discretion.",
-        "id": "c869"
+        "id": "c239"
       },
       {
         "component": "Text",
         "text": "Details",
-        "id": "c870"
+        "id": "c240"
       },
       {
         "component": "Button",
-        "child": "c870",
+        "child": "c240",
         "variant": "borderless",
         "action": {
           "event": {
@@ -7686,53 +1983,50 @@
             }
           }
         },
-        "id": "c871"
+        "id": "c241"
       },
       {
         "component": "Column",
         "children": [
-          "c863",
-          "c864",
-          "c865",
-          "c866",
-          "c867",
-          "c868",
-          "c869",
-          "c871"
+          "c233",
+          "c234",
+          "c235",
+          "c236",
+          "c237",
+          "c238",
+          "c239",
+          "c241"
         ],
-        "id": "c872"
+        "id": "c242"
       },
       {
         "component": "Text",
         "text": "7",
-        "id": "c873"
+        "id": "c243"
       },
       {
         "component": "Text",
-        "text": "No Code Dump",
-        "@accessibility": {
-          "label": "Heading level 2"
-        },
-        "id": "c874"
+        "text": "**No Code Dump**",
+        "id": "c244"
       },
       {
         "component": "Text",
         "text": "Applications who just happen to be written in Rust are not on-topic.",
-        "id": "c875"
+        "id": "c245"
       },
       {
         "component": "Text",
         "text": "if",
-        "id": "c876"
+        "id": "c246"
       },
       {
         "component": "Text",
         "text": "the No Code Dumps rules",
-        "id": "c877"
+        "id": "c247"
       },
       {
         "component": "Button",
-        "child": "c877",
+        "child": "c247",
         "variant": "borderless",
         "action": {
           "event": {
@@ -7742,16 +2036,16 @@
             }
           }
         },
-        "id": "c878"
+        "id": "c248"
       },
       {
         "component": "Text",
         "text": "What's Everyone Working on this Week? thread",
-        "id": "c879"
+        "id": "c249"
       },
       {
         "component": "Button",
-        "child": "c879",
+        "child": "c249",
         "variant": "borderless",
         "action": {
           "event": {
@@ -7761,66 +2055,66 @@
             }
           }
         },
-        "id": "c880"
+        "id": "c250"
       },
       {
         "component": "Column",
         "children": [
-          "c873",
-          "c874",
-          "c875",
-          "c876",
-          "c878",
-          "c880"
+          "c243",
+          "c244",
+          "c245",
+          "c246",
+          "c248",
+          "c250"
         ],
-        "id": "c881"
+        "id": "c251"
       },
       {
         "component": "List",
         "children": [
-          "c825",
-          "c838",
-          "c846",
-          "c854",
-          "c862",
-          "c872",
-          "c881"
+          "c195",
+          "c208",
+          "c216",
+          "c224",
+          "c232",
+          "c242",
+          "c251"
         ],
-        "id": "c882"
+        "id": "c252"
       },
       {
         "component": "Column",
         "children": [
-          "c795",
-          "c796",
-          "c797",
-          "c799",
-          "c800",
-          "c801",
-          "c802",
-          "c803",
-          "c804",
-          "c805",
-          "c806",
-          "c808",
-          "c810",
-          "c812",
-          "c814",
-          "c815",
-          "c816",
-          "c817",
-          "c882"
+          "c165",
+          "c166",
+          "c167",
+          "c169",
+          "c170",
+          "c171",
+          "c172",
+          "c173",
+          "c174",
+          "c175",
+          "c176",
+          "c178",
+          "c180",
+          "c182",
+          "c184",
+          "c185",
+          "c186",
+          "c187",
+          "c252"
         ],
-        "id": "c883"
+        "id": "c253"
       },
       {
         "component": "Text",
         "text": "Home",
-        "id": "c884"
+        "id": "c254"
       },
       {
         "component": "Button",
-        "child": "c884",
+        "child": "c254",
         "variant": "borderless",
         "action": {
           "event": {
@@ -7830,16 +2124,16 @@
             }
           }
         },
-        "id": "c885"
+        "id": "c255"
       },
       {
         "component": "Text",
         "text": "Popular",
-        "id": "c886"
+        "id": "c256"
       },
       {
         "component": "Button",
-        "child": "c886",
+        "child": "c256",
         "variant": "borderless",
         "action": {
           "event": {
@@ -7849,16 +2143,16 @@
             }
           }
         },
-        "id": "c887"
+        "id": "c257"
       },
       {
         "component": "Text",
         "text": "News",
-        "id": "c888"
+        "id": "c258"
       },
       {
         "component": "Button",
-        "child": "c888",
+        "child": "c258",
         "variant": "borderless",
         "action": {
           "event": {
@@ -7868,16 +2162,16 @@
             }
           }
         },
-        "id": "c889"
+        "id": "c259"
       },
       {
         "component": "Text",
         "text": "Explore",
-        "id": "c890"
+        "id": "c260"
       },
       {
         "component": "Button",
-        "child": "c890",
+        "child": "c260",
         "variant": "borderless",
         "action": {
           "event": {
@@ -7887,16 +2181,16 @@
             }
           }
         },
-        "id": "c891"
+        "id": "c261"
       },
       {
         "component": "Text",
         "text": "Best of Reddit",
-        "id": "c892"
+        "id": "c262"
       },
       {
         "component": "Button",
-        "child": "c892",
+        "child": "c262",
         "variant": "borderless",
         "action": {
           "event": {
@@ -7906,16 +2200,16 @@
             }
           }
         },
-        "id": "c893"
+        "id": "c263"
       },
       {
         "component": "Text",
         "text": "Best of Reddit in Portuguese",
-        "id": "c894"
+        "id": "c264"
       },
       {
         "component": "Button",
-        "child": "c894",
+        "child": "c264",
         "variant": "borderless",
         "action": {
           "event": {
@@ -7925,16 +2219,16 @@
             }
           }
         },
-        "id": "c895"
+        "id": "c265"
       },
       {
         "component": "Text",
         "text": "Best of Reddit in German",
-        "id": "c896"
+        "id": "c266"
       },
       {
         "component": "Button",
-        "child": "c896",
+        "child": "c266",
         "variant": "borderless",
         "action": {
           "event": {
@@ -7944,16 +2238,16 @@
             }
           }
         },
-        "id": "c897"
+        "id": "c267"
       },
       {
         "component": "Text",
         "text": "Reddit Rules",
-        "id": "c898"
+        "id": "c268"
       },
       {
         "component": "Button",
-        "child": "c898",
+        "child": "c268",
         "variant": "borderless",
         "action": {
           "event": {
@@ -7963,16 +2257,16 @@
             }
           }
         },
-        "id": "c899"
+        "id": "c269"
       },
       {
         "component": "Text",
         "text": "Privacy Policy",
-        "id": "c900"
+        "id": "c270"
       },
       {
         "component": "Button",
-        "child": "c900",
+        "child": "c270",
         "variant": "borderless",
         "action": {
           "event": {
@@ -7982,16 +2276,16 @@
             }
           }
         },
-        "id": "c901"
+        "id": "c271"
       },
       {
         "component": "Text",
         "text": "User Agreement",
-        "id": "c902"
+        "id": "c272"
       },
       {
         "component": "Button",
-        "child": "c902",
+        "child": "c272",
         "variant": "borderless",
         "action": {
           "event": {
@@ -8001,16 +2295,16 @@
             }
           }
         },
-        "id": "c903"
+        "id": "c273"
       },
       {
         "component": "Text",
         "text": "Accessibility",
-        "id": "c904"
+        "id": "c274"
       },
       {
         "component": "Button",
-        "child": "c904",
+        "child": "c274",
         "variant": "borderless",
         "action": {
           "event": {
@@ -8020,33 +2314,33 @@
             }
           }
         },
-        "id": "c905"
+        "id": "c275"
       },
       {
         "component": "List",
         "children": [
-          "c885",
-          "c887",
-          "c889",
-          "c891",
-          "c893",
-          "c895",
-          "c897",
-          "c899",
-          "c901",
-          "c903",
-          "c905"
+          "c255",
+          "c257",
+          "c259",
+          "c261",
+          "c263",
+          "c265",
+          "c267",
+          "c269",
+          "c271",
+          "c273",
+          "c275"
         ],
-        "id": "c906"
+        "id": "c276"
       },
       {
         "component": "Text",
         "text": "Reddit, Inc. \u00a9 2026. All rights reserved.",
-        "id": "c907"
+        "id": "c277"
       },
       {
         "component": "Button",
-        "child": "c907",
+        "child": "c277",
         "variant": "borderless",
         "action": {
           "event": {
@@ -8056,36 +2350,36 @@
             }
           }
         },
-        "id": "c908"
+        "id": "c278"
       },
       {
         "component": "Text",
         "text": "Join the most real place on the internet",
-        "id": "c909"
+        "id": "c279"
       },
       {
         "component": "Text",
         "text": "Continue with Apple",
-        "id": "c910"
+        "id": "c280"
       },
       {
         "component": "Text",
         "text": "Continue with Phone Number",
-        "id": "c911"
+        "id": "c281"
       },
       {
         "component": "Text",
         "text": "Continue with Email",
-        "id": "c912"
+        "id": "c282"
       },
       {
         "component": "Text",
         "text": "User Agreement",
-        "id": "c913"
+        "id": "c283"
       },
       {
         "component": "Button",
-        "child": "c913",
+        "child": "c283",
         "variant": "borderless",
         "action": {
           "event": {
@@ -8095,16 +2389,16 @@
             }
           }
         },
-        "id": "c914"
+        "id": "c284"
       },
       {
         "component": "Text",
         "text": "Privacy Policy",
-        "id": "c915"
+        "id": "c285"
       },
       {
         "component": "Button",
-        "child": "c915",
+        "child": "c285",
         "variant": "borderless",
         "action": {
           "event": {
@@ -8114,38 +2408,7 @@
             }
           }
         },
-        "id": "c916"
-      },
-      {
-        "component": "Text",
-        "text": "graft: leptos alive, clicks: 0",
-        "id": "c917"
-      },
-      {
-        "component": "Text",
-        "text": "click",
-        "id": "c918"
-      },
-      {
-        "component": "Button",
-        "child": "c918",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "click"
-            }
-          }
-        },
-        "id": "c919"
-      },
-      {
-        "component": "Column",
-        "children": [
-          "c917",
-          "c919"
-        ],
-        "id": "c920"
+        "id": "c286"
       },
       {
         "value": {
@@ -8153,7 +2416,7 @@
         },
         "component": "TextField",
         "label": "g-recaptcha-response",
-        "id": "c921"
+        "id": "c287"
       },
       {
         "id": "root",
@@ -8165,18 +2428,17 @@
           "c34",
           "c36",
           "c38",
-          "c794",
-          "c883",
-          "c906",
-          "c908",
-          "c909",
-          "c910",
-          "c911",
-          "c912",
-          "c914",
-          "c916",
-          "c920",
-          "c921"
+          "c164",
+          "c253",
+          "c276",
+          "c278",
+          "c279",
+          "c280",
+          "c281",
+          "c282",
+          "c284",
+          "c286",
+          "c287"
         ]
       }
     ],

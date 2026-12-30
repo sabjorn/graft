@@ -4,6 +4,7 @@
 //! checks against the real specification rather than against our reading of it.
 
 use std::collections::BTreeSet;
+use std::fmt::Write as _;
 use std::sync::LazyLock;
 
 use serde_json::{Value, json};
@@ -77,6 +78,47 @@ fn components(message: &Value) -> &Vec<Value> {
         .expect("createSurface.components should be an array")
 }
 
+/// Asserts that `a2ui-runtime` — the renderer that actually has to paint this — accepts the
+/// message.
+///
+/// Schema validity is necessary but **not sufficient**. The runtime enforces rules the
+/// schemas do not: it rejects any `@`-prefixed key other than `@path` and `@call`, which means
+/// `@accessibility` passes the upstream `ComponentCommon` schema and is then refused at
+/// render time. The symptom is a surface that validates, mounts, and paints nothing, with the
+/// error reaching only an `on_error` callback. Checking both here is what turns that into a
+/// test failure.
+///
+/// # Panics
+/// With the runtime's error chain, which is where the useful text lives — the outer `Display`
+/// is usually just "the runtime reported an error".
+pub fn assert_runtime_accepts(message: &Value) {
+    let catalog = a2ui_catalog_basic::fresh_catalog().expect("basic catalog should build");
+    let mut catalogs = a2ui_runtime::CatalogSet::new();
+    catalogs.insert(catalog).expect("catalog should insert");
+
+    let parsed =
+        a2ui_runtime::AgentMessage::from_json(message, &a2ui_runtime::MessageLimits::default())
+            .unwrap_or_else(|e| panic!("runtime rejected the message: {}", chain(&e)));
+
+    let mut processor = a2ui_runtime::MessageProcessor::new(
+        catalogs,
+        std::sync::Arc::new(a2ui_runtime::FixedClock::default()),
+    );
+    if let Err(error) = processor.handle(&parsed) {
+        panic!("runtime refused to process the surface: {}", chain(&error));
+    }
+}
+
+fn chain(error: &dyn std::error::Error) -> String {
+    let mut out = error.to_string();
+    let mut source = error.source();
+    while let Some(cause) = source {
+        write!(out, " <- {cause}").expect("writing to a String cannot fail");
+        source = cause.source();
+    }
+    out
+}
+
 /// Asserts that every component in the message validates, and that the surface is internally
 /// consistent: unique ids, every referenced child present, and a `root`.
 ///
@@ -126,6 +168,8 @@ pub fn assert_surface_valid(message: &Value) {
             );
         }
     }
+
+    assert_runtime_accepts(message);
 }
 
 fn child_ids(component: &Value) -> Vec<String> {

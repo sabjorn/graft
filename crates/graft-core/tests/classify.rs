@@ -1,5 +1,9 @@
 //! Classifier tests: B4 (what gets captured), B5 (closed shadow roots) and B7 (repeats).
 
+// Host-only: the schema validator and the A2UI runtime are native dev-dependencies, and this
+// whole suite exists so these checks need no browser.
+#![cfg(not(target_arch = "wasm32"))]
+
 use graft_core::classify::classify;
 use graft_core::{Block, FieldKind, GroupRole, Note, RawNode, Shadow};
 

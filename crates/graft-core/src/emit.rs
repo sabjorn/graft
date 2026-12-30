@@ -84,7 +84,7 @@ impl Builder {
     fn block(&mut self, block: &Block) -> Option<String> {
         match block {
             Block::Heading { level, text } => Some(self.heading(*level, text)),
-            Block::Text { text } => Some(self.text(text, None)),
+            Block::Text { text } => Some(self.text(text)),
             Block::Image { src, alt } => Some(self.image(src, alt.as_deref())),
             Block::Link { href, text } => Some(self.link(href, text)),
             Block::Button { label } => Some(self.button(label)),
@@ -104,29 +104,35 @@ impl Builder {
         }
     }
 
-    fn text(&mut self, text: &str, label: Option<&str>) -> String {
+    fn text(&mut self, text: &str) -> String {
         let mut component = Map::new();
         component.insert("component".to_owned(), json!("Text"));
         component.insert("text".to_owned(), json!(text));
-        if let Some(label) = label {
-            component.insert("@accessibility".to_owned(), json!({ "label": label }));
-        }
         self.push(component)
     }
 
-    /// Headings become `Text` carrying their level as an accessibility label.
+    /// Headings become `Text` emphasised with Markdown.
     ///
-    /// The Basic Catalog has no heading component and no way to express one. `Text.variant`
-    /// offers only `caption` and `body`, and `weight` is flex-grow within a Row or Column,
-    /// not font weight — the obvious-looking `"weight": "bold"` is a type error the catalog
-    /// schema rejects outright.
+    /// Three dead ends got us here. The Basic Catalog has no heading component.
+    /// `Text.variant` offers only `caption` and `body`, and `weight` is flex-grow within a Row
+    /// or Column rather than font weight, so `"weight": "bold"` is a type error. And
+    /// `@accessibility`, which the upstream `ComponentCommon` schema explicitly allows, is
+    /// rejected at runtime: `a2ui-runtime` permits only `@path` and `@call` as `@`-prefixed
+    /// keys, so a surface carrying it validates against the schema and then renders nothing.
     ///
-    /// So heading *hierarchy* is genuinely not renderable here; this is the lossiness the
-    /// catalog is up front about. Putting the level in `@accessibility.label` at least keeps
-    /// it legible to assistive technology and to an agent reading the surface, rather than
-    /// discarding what B4 extracted. Restoring it visually needs a custom catalog.
+    /// What is left is `Text`'s documented Markdown subset, which is inline-only: `**strong**`
+    /// and `*em*`, no `#` headings. So `h1`-`h3` render strong and `h4`-`h6` emphasised. That
+    /// is two levels of hierarchy where the page had six — lossy, as the catalog warns, but
+    /// visible.
     fn heading(&mut self, level: u8, text: &str) -> String {
-        self.text(text, Some(&format!("Heading level {level}")))
+        // Markdown markers already in the text would nest into the ones we add and the parser
+        // would read the result as literal asterisks, so emphasis is skipped rather than
+        // mangling the heading.
+        if text.contains('*') || text.contains('`') {
+            return self.text(text);
+        }
+        let marker = if level <= 3 { "**" } else { "*" };
+        self.text(&format!("{marker}{text}{marker}"))
     }
 
     fn image(&mut self, src: &str, alt: Option<&str>) -> String {
@@ -145,7 +151,7 @@ impl Builder {
     /// The href survives in the action's context, so following it stays possible even though
     /// the catalog cannot express navigation itself.
     fn link(&mut self, href: &str, text: &str) -> String {
-        let child = self.text(text, None);
+        let child = self.text(text);
         let mut component = Map::new();
         component.insert("component".to_owned(), json!("Button"));
         component.insert("child".to_owned(), json!(child));
@@ -158,7 +164,7 @@ impl Builder {
     }
 
     fn button(&mut self, label: &str) -> String {
-        let child = self.text(label, None);
+        let child = self.text(label);
         let mut component = Map::new();
         component.insert("component".to_owned(), json!("Button"));
         component.insert("child".to_owned(), json!(child));
@@ -250,10 +256,7 @@ impl Builder {
     fn form(&mut self, action: Option<&str>, method: &str, children: &[Block]) -> Option<String> {
         let mut ids = Vec::new();
         if let Some(action) = action {
-            ids.push(self.text(
-                &format!("{} → {action}", method.to_uppercase()),
-                Some("Form submission target"),
-            ));
+            ids.push(self.text(&format!("{} → {action}", method.to_uppercase())));
         }
         ids.extend(self.blocks(children));
         self.column(ids)
