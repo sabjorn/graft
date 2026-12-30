@@ -7,6 +7,8 @@
 
 #![cfg(target_arch = "wasm32")]
 
+use leptos::prelude::*;
+use wasm_bindgen::JsCast as _;
 use wasm_bindgen::prelude::wasm_bindgen;
 
 /// Marker attribute the content script writes onto `<html>` once its wasm is live.
@@ -14,6 +16,12 @@ use wasm_bindgen::prelude::wasm_bindgen;
 /// Content-script `console` output lands in an isolated world that CDP does not surface, so a
 /// DOM marker is what makes "the wasm actually instantiated here" observable from a test.
 const CONTENT_MARKER: &str = "data-graft-content";
+
+/// Id of the host element the Leptos tree is mounted into.
+///
+/// The takeover (D12-D14) replaces the page wholesale; until then the mount is a self-contained
+/// element appended to `<body>` so it cannot be confused with site markup.
+const MOUNT_ID: &str = "graft-root";
 
 /// Service-worker entry point. Returns a banner so the caller can prove the module ran.
 #[wasm_bindgen]
@@ -30,12 +38,46 @@ pub fn start_content() -> String {
     console_error_panic_hook::set_once();
     let banner = format!("graft-content/{}", env!("CARGO_PKG_VERSION"));
 
-    if let Some(root) = web_sys::window()
-        .and_then(|w| w.document())
-        .and_then(|d| d.document_element())
-    {
+    let Some(document) = web_sys::window().and_then(|w| w.document()) else {
+        return banner;
+    };
+
+    if let Some(root) = document.document_element() {
         let _ = root.set_attribute(CONTENT_MARKER, &banner);
     }
 
+    mount(&document);
     banner
+}
+
+/// Appends the mount host to `<body>` and mounts the Leptos tree into it.
+fn mount(document: &web_sys::Document) {
+    let (Ok(host), Some(body)) = (document.create_element("div"), document.body()) else {
+        return;
+    };
+    let _ = host.set_attribute("id", MOUNT_ID);
+    if body.append_child(&host).is_err() {
+        return;
+    }
+
+    let Ok(host) = host.dyn_into::<web_sys::HtmlElement>() else {
+        return;
+    };
+    // The handle unmounts the tree on drop, and the mount must outlive this function.
+    leptos::mount::mount_to(host, Probe).forget();
+}
+
+/// A3's probe: a trivial reactive component, enough to prove Leptos runs in a content script.
+#[component]
+fn Probe() -> impl IntoView {
+    let (clicks, set_clicks) = signal(0_u32);
+
+    view! {
+        <section data-graft-leptos="mounted">
+            <p data-graft-clicks=move || clicks.get().to_string()>
+                "graft: leptos alive, clicks: " {move || clicks.get()}
+            </p>
+            <button on:click=move |_| set_clicks.update(|n| *n += 1)>"click"</button>
+        </section>
+    }
 }

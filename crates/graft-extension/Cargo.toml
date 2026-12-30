@@ -22,6 +22,8 @@ graft-dom = { path = "../graft-dom" }
 [target.'cfg(target_arch = "wasm32")'.dependencies]
 console_error_panic_hook = "0.1"
 wasm-bindgen = "0.2"
+# Pinned to match a2ui-leptos 0.5.2, which itself depends on `leptos =0.8.23`.
+leptos = { version = "=0.8.23", default-features = false, features = ["csr"] }
 
 [target.'cfg(target_arch = "wasm32")'.dependencies.web-sys]
 version = "0.3"
