@@ -1,0 +1,10 @@
+# Proper nouns that appear in prose docs and are not Rust items. `..` keeps clippy's own
+# defaults rather than replacing them.
+doc-valid-idents = [
+    "A2UI",
+    "IndexedDB",
+    "Oxichrome",
+    "SoundCloud",
+    "WebMCP",
+    "..",
+]

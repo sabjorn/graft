@@ -1,6 +1,10 @@
 [workspace]
 resolver = "3"
-members = ["crates/graft-core"]
+members = [
+    "crates/graft-core",
+    "crates/graft-dom",
+    "crates/graft-extension",
+]
 
 [workspace.package]
 edition = "2024"
