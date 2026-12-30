@@ -1,0 +1,17 @@
+# Rust
+/target
+**/*.rs.bk
+
+# Build output
+/dist
+/pkg
+*.wasm
+
+# Oxichrome emits JS shims alongside the wasm
+node_modules
+
+# Dedicated Chrome profile used for remote-debugging verification
+/.chrome-profile
+
+# macOS
+.DS_Store
