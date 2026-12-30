@@ -57,6 +57,33 @@ html[data-graft-takeover] #graft-root img {
   height: auto;
   object-fit: contain;
 }
+/* `a2ui-leptos` ships STRUCTURAL_CSS only -- layout, no theming -- so everything below is
+   Graft's. Without it Cards have no surface, nothing has rhythm, and the result reads as
+   one undifferentiated column of text. */
+html[data-graft-takeover] .a2ui-column > * + * { margin-block-start: 0.75rem; }
+html[data-graft-takeover] .a2ui-row { gap: 1rem; align-items: center; }
+html[data-graft-takeover] .a2ui-list { gap: 1rem; flex-wrap: wrap; }
+html[data-graft-takeover] .a2ui-card {
+  box-sizing: border-box;
+  padding: 0.75rem;
+  border: 1px solid color-mix(in srgb, CanvasText 15%, transparent);
+  border-radius: 0.6rem;
+  background: color-mix(in srgb, CanvasText 4%, Canvas);
+}
+/* The UA gives <hr> `margin-inline: auto`. Inside a flex column those auto margins absorb
+   all the free space and beat `align-self: stretch`, collapsing the rule to zero width --
+   it renders as a 2px dot centred in the page. Resetting the inline margins is the fix. */
+html[data-graft-takeover] hr.a2ui-divider {
+  width: auto;
+  margin: 1.25rem 0;
+  border: 0;
+  border-top: 1px solid color-mix(in srgb, CanvasText 18%, transparent);
+}
+html[data-graft-takeover] .a2ui-button button,
+html[data-graft-takeover] button.a2ui-button {
+  padding: 0.4rem 0.8rem;
+  border-radius: 0.4rem;
+}
 ";
 
 /// A live takeover. Dropping it unmounts the surface.
