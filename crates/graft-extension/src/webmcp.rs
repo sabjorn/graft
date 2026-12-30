@@ -74,6 +74,15 @@ fn register_read_tools(model_context: &JsValue) -> Result<(), JsError> {
 
     register_tool(
         model_context,
+        "graft_export_design",
+        "Downloads the current design as an A2UI createSurface file. The file contains only \
+         A2UI, so any A2UI renderer can consume it.",
+        &serde_json::json!({ "type": "object", "properties": {} }),
+        |_| crate::state::export_design(),
+    )?;
+
+    register_tool(
+        model_context,
         "graft_echo",
         "Echoes its `text` argument back. A liveness probe for Graft's WebMCP surface.",
         &serde_json::json!({
@@ -114,6 +123,40 @@ fn register_storage_tools(model_context: &JsValue) -> Result<(), JsError> {
                 .and_then(serde_json::Value::as_str)
                 .map(ToOwned::to_owned);
             Box::pin(crate::state::save_design(pattern))
+        },
+    )?;
+
+    register_async_tool(
+        model_context,
+        "graft_import_design",
+        "Imports an A2UI createSurface document, renders it, and saves it under a URL \
+         pattern. The document carries no Graft envelope, so the pattern is given here.",
+        &serde_json::json!({
+            "type": "object",
+            "properties": {
+                "surface": {
+                    "type": "string",
+                    "description": "The createSurface JSON, as text.",
+                },
+                "pattern": {
+                    "type": "string",
+                    "description": "URL glob to save it under. Defaults to the origin.",
+                },
+            },
+            "required": ["surface"],
+        }),
+        |input| {
+            let text = input
+                .get("surface")
+                .and_then(serde_json::Value::as_str)
+                .unwrap_or_default()
+                .to_owned();
+            let pattern = input
+                .get("pattern")
+                .and_then(serde_json::Value::as_str)
+                .unwrap_or_default()
+                .to_owned();
+            Box::pin(async move { crate::state::import_design(&text, &pattern).await })
         },
     )?;
 

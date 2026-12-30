@@ -47,6 +47,12 @@ const MENU_CSS: &str = "\
 }
 #graft-menu button:hover { background: color-mix(in srgb, CanvasText 12%, transparent); }
 #graft-menu button:disabled { opacity: 0.4; cursor: default; }
+#graft-menu .graft-menu-rule {
+  height: 0;
+  margin: 0.25rem 0.3rem;
+  border: 0;
+  border-top: 1px solid color-mix(in srgb, CanvasText 18%, transparent);
+}
 #graft-menu .graft-menu-target {
   padding: 0.3rem 0.6rem;
   opacity: 0.6;
@@ -143,6 +149,23 @@ fn open(id: &str, x: i32, y: i32) -> Result<(), JsValue> {
         move || state::edit_move(&id, Direction::Later)
     })?;
 
+    add_separator(&document, &menu)?;
+    add_entry(&document, &menu, "Save design", || {
+        // The save is asynchronous, so the menu reports that it started rather than that it
+        // finished; the outcome goes to the console like every other edit's.
+        wasm_bindgen_futures::spawn_local(async {
+            match state::save_design(None).await {
+                Ok(message) => web_sys::console::log_1(&format!("graft: {message}").into()),
+                Err(error) => {
+                    web_sys::console::warn_1(&format!("graft: save failed: {error}").into());
+                }
+            }
+        });
+        Ok("saving the design".to_owned())
+    })?;
+    add_entry(&document, &menu, "Export design…", state::export_design)?;
+    add_entry(&document, &menu, "Import design…", import_from_file)?;
+
     body.append_child(&menu)?;
     Ok(())
 }
@@ -188,6 +211,52 @@ fn add_entry(
     on_click.forget();
 
     menu.append_child(&button)?;
+    Ok(())
+}
+
+/// Raises a file picker, asks for a URL pattern, and imports (G22).
+fn import_from_file() -> Result<String, String> {
+    let document = document().ok_or("no document")?;
+    let default = document
+        .location()
+        .and_then(|location| location.href().ok())
+        .map(|url| graft_core::store::UrlPattern::origin_of(&url).to_string())
+        .unwrap_or_default();
+
+    crate::transfer::pick_file(&document, move |text| {
+        // Asked after the file is chosen, so the dialog quotes a sensible default and the
+        // user is not answering a question about a file they have not picked yet.
+        let pattern = web_sys::window()
+            .and_then(|window| {
+                window
+                    .prompt_with_message_and_default(
+                        "Apply this design to which URL pattern?",
+                        &default,
+                    )
+                    .ok()
+                    .flatten()
+            })
+            .unwrap_or_default();
+        if pattern.is_empty() {
+            return;
+        }
+        wasm_bindgen_futures::spawn_local(async move {
+            match state::import_design(&text, &pattern).await {
+                Ok(message) => web_sys::console::log_1(&format!("graft: {message}").into()),
+                Err(error) => {
+                    web_sys::console::warn_1(&format!("graft: import failed: {error}").into());
+                }
+            }
+        });
+    })
+    .map_err(|e| format!("could not open the file picker: {e:?}"))?;
+    Ok("choosing a file".to_owned())
+}
+
+fn add_separator(document: &web_sys::Document, menu: &web_sys::Element) -> Result<(), JsValue> {
+    let rule = document.create_element("hr")?;
+    rule.set_class_name("graft-menu-rule");
+    menu.append_child(&rule)?;
     Ok(())
 }
 

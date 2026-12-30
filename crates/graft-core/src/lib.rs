@@ -12,6 +12,7 @@ pub mod mutate;
 pub mod page;
 pub mod raw;
 pub mod store;
+pub mod surface;
 
 pub use page::{Block, FieldKind, GroupRole, Note, PageModel};
 pub use raw::{RawNode, Shadow};

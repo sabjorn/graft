@@ -163,6 +163,50 @@ async fn restore_saved_design(document: &web_sys::Document) -> bool {
     true
 }
 
+/// Downloads the current design as an A2UI file (G21).
+///
+/// # Errors
+/// If there is no surface yet, or the browser refuses the download.
+pub fn export_design() -> Result<String, String> {
+    let document = web_sys::window()
+        .and_then(|w| w.document())
+        .ok_or("no document")?;
+    let surface = SURFACE
+        .with_borrow(Clone::clone)
+        .ok_or("there is no surface to export yet")?;
+    crate::transfer::export(&document, &surface)
+}
+
+/// Imports a design from an A2UI file, saves it under `pattern`, and renders it (G22).
+///
+/// The pattern is chosen here rather than read from the file, because the file deliberately
+/// carries no Graft envelope to read it from — which is also what makes an export usable by
+/// any other A2UI renderer.
+///
+/// # Errors
+/// If the text is not a usable surface, or it cannot be rendered or saved.
+pub async fn import_design(text: &str, pattern: &str) -> Result<String, String> {
+    let document = web_sys::window()
+        .and_then(|w| w.document())
+        .ok_or("no document")?;
+    let surface = crate::transfer::parse_import(text)?;
+    let pattern = if pattern.is_empty() {
+        default_pattern(&document)
+    } else {
+        UrlPattern::new(pattern)
+    };
+
+    // Rendered before it is saved, so a file that cannot be rendered is never written to
+    // storage and left to break every future visit.
+    TAKEOVER.with_borrow_mut(|slot| *slot = None);
+    let live = take_over(&document, &surface)?;
+    TAKEOVER.with_borrow_mut(|slot| *slot = Some(live));
+
+    crate::storage::save(&pattern, &surface, &now()).await?;
+    SURFACE.with_borrow_mut(|slot| *slot = Some(surface));
+    Ok(format!("imported the design and saved it for {pattern}"))
+}
+
 /// Removes a component and re-renders from the map (E15/E16).
 ///
 /// # Errors

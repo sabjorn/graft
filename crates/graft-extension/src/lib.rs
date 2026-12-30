@@ -11,6 +11,7 @@ mod menu;
 mod state;
 mod storage;
 mod takeover;
+mod transfer;
 mod webmcp;
 
 use wasm_bindgen::prelude::wasm_bindgen;
