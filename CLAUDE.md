@@ -133,6 +133,23 @@ and these are the facts as verified against **Chrome 159**, not as documented:
   `document.modelContext.registerTool()` and the tool is visible both to the main world and
   to an agent driving the page. This is what makes Graft's tool surface possible at all.
 
+All of Graft's tools, which is the whole agent-facing surface:
+
+| Tool | What it does |
+|---|---|
+| `graft_read_page_model` | The semantic model of the page — the extraction result, not the DOM. |
+| `graft_read_surface` | The generated `createSurface`: component map plus data model. |
+| `graft_take_over` | Strips the page and renders the surface in its place. |
+| `graft_add_component` | Adds a Basic Catalog component under a parent; Graft allocates the id. |
+| `graft_remove_component` | Removes a component, its orphaned subtree, and any parent that required it. |
+| `graft_move_component` | Moves a component one position among its siblings. |
+| `graft_move_component_to` | Reparents a component at an index. |
+| `graft_save_design` / `graft_forget_design` | Persist or drop a design for a URL pattern. |
+| `graft_export_design` / `graft_import_design` | A2UI in and out as files. |
+| `graft_echo` | Liveness probe. |
+
+Every edit re-renders from the component map, so the DOM is never patched directly.
+
 Drive it with `scripts/webmcp.py`:
 
 ```sh
