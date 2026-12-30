@@ -33,6 +33,22 @@ pub fn register() -> Result<bool, JsError> {
 
     register_tool(
         &model_context,
+        "graft_read_page_model",
+        "Returns Graft's semantic model of the current page as JSON. This is the extraction \
+         result, not the DOM: headings, text, images, links, forms and collapsed repeats.",
+        &serde_json::json!({ "type": "object", "properties": {} }),
+        |_| {
+            crate::state::page_model(|model| match model {
+                Some(model) => model
+                    .to_json()
+                    .map_err(|e| format!("could not serialise: {e}")),
+                None => Err("the page model is not ready yet; the DOM has not settled".to_owned()),
+            })
+        },
+    )?;
+
+    register_tool(
+        &model_context,
         "graft_echo",
         "Echoes its `text` argument back. A liveness probe for Graft's WebMCP surface.",
         &serde_json::json!({

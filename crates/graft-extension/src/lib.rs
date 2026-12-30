@@ -7,6 +7,7 @@
 
 #![cfg(target_arch = "wasm32")]
 
+mod state;
 mod webmcp;
 
 use leptos::prelude::*;
@@ -51,6 +52,11 @@ pub fn start_content() -> String {
     mount(&document);
     // WebMCP is flag-gated, so absence is routine and must not break the mount above.
     let _ = webmcp::register();
+
+    // Extraction waits for the DOM to settle (B6) and re-runs on change, so it runs as a
+    // detached task rather than blocking the mount.
+    wasm_bindgen_futures::spawn_local(state::watch());
+
     banner
 }
 
