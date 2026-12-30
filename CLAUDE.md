@@ -80,6 +80,29 @@ packaging Oxichrome would have done. Its CSP choice was still worth having: exte
 get `script-src 'self' 'wasm-unsafe-eval'`, which is confirmed sufficient for instantiating
 wasm in both the service worker and a content script.
 
+## A2UI emitter
+
+Schemas are vendored verbatim from a2ui.org into `vendor/a2ui/` — `common_types.json` and the
+Basic Catalog — and the C10/C11 tests validate against those rather than against our reading
+of the spec. Re-capture the real-site fixtures with `python3 scripts/capture-fixtures.py`
+after any emitter change.
+
+Things the catalog does **not** let you do, each learned from a schema rejection:
+
+- **There is no heading component.** `Text.variant` offers only `caption` and `body`, and
+  `weight` is flex-grow within a Row or Column, *not* font weight — `"weight": "bold"` is a
+  type error. Heading hierarchy is genuinely unrenderable in the Basic Catalog; the level is
+  preserved in `@accessibility.label` so it is not simply discarded. Restoring it visually
+  needs a custom catalog.
+- **No anchor and no form.** A link is a borderless `Button` whose action context carries the
+  href; a form is a `Column` whose submission target is kept as a caption.
+- **Children are referenced by id, never nested inline.** The flat adjacency list is what
+  makes manipulation a map edit rather than a tree rewrite.
+- **Component ids are XID-based** (`^[\p{XID_Start}_][\p{XID_Continue}]*$`): no hyphens, no
+  leading digit. Hence `c1`, `c2`, ….
+- **Every input requires `value`**, and a literal there would be write-once, so inputs bind
+  with `{"@path": "/fields/<name>"}` — which is also what populates `dataModel`.
+
 ## WebMCP
 
 Flag-gated and known to move, so all of it lives in `crates/graft-extension/src/webmcp.rs`

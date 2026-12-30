@@ -6,11 +6,17 @@
 use std::cell::RefCell;
 
 use graft_core::PageModel;
+use graft_core::emit::emit_surface;
 use graft_dom::{SettleOptions, current_url, sleep_ms, wait_for_change, wait_for_settled_dom};
+use serde_json::Value;
 
 thread_local! {
     static PAGE_MODEL: RefCell<Option<PageModel>> = const { RefCell::new(None) };
+    static SURFACE: RefCell<Option<Value>> = const { RefCell::new(None) };
 }
+
+/// The surface id every page gets. One page, one surface.
+pub const SURFACE_ID: &str = "graft";
 
 /// Shortest gap between two extractions.
 ///
@@ -35,7 +41,9 @@ pub async fn watch() {
         let _ = wait_for_settled_dom(&document, &SettleOptions::default()).await;
         let model = graft_dom::extract(&document);
         publish(&document, &model);
+        let surface = emit_surface(&model, SURFACE_ID);
         PAGE_MODEL.with_borrow_mut(|slot| *slot = Some(model));
+        SURFACE.with_borrow_mut(|slot| *slot = Some(surface));
 
         let url = current_url(&document);
         if wait_for_change(&document, &url).await.is_err() {
@@ -61,4 +69,9 @@ fn publish(document: &web_sys::Document, model: &PageModel) {
 /// The current page model, if extraction has finished.
 pub fn page_model<T>(f: impl FnOnce(Option<&PageModel>) -> T) -> T {
     PAGE_MODEL.with_borrow(|slot| f(slot.as_ref()))
+}
+
+/// The current `createSurface` message, if extraction has finished.
+pub fn surface<T>(f: impl FnOnce(Option<&Value>) -> T) -> T {
+    SURFACE.with_borrow(|slot| f(slot.as_ref()))
 }

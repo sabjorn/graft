@@ -49,6 +49,21 @@ pub fn register() -> Result<bool, JsError> {
 
     register_tool(
         &model_context,
+        "graft_read_surface",
+        "Returns the A2UI createSurface message Graft generated for this page: a flat \
+         component map plus a data model, using the Basic Catalog.",
+        &serde_json::json!({ "type": "object", "properties": {} }),
+        |_| {
+            crate::state::surface(|surface| match surface {
+                Some(surface) => serde_json::to_string_pretty(surface)
+                    .map_err(|e| format!("could not serialise: {e}")),
+                None => Err("the surface is not ready yet; the DOM has not settled".to_owned()),
+            })
+        },
+    )?;
+
+    register_tool(
+        &model_context,
         "graft_echo",
         "Echoes its `text` argument back. A liveness probe for Graft's WebMCP surface.",
         &serde_json::json!({

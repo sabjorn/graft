@@ -7,6 +7,7 @@
 //! `cargo test` territory rather than browser tests.
 
 pub mod classify;
+pub mod emit;
 pub mod page;
 pub mod raw;
 
