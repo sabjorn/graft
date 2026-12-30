@@ -11,6 +11,7 @@
 //! - An isolated world shares the page's registry, so registering from a content script works
 //!   and the tools are visible to an agent driving the page over CDP.
 
+use graft_core::mutate::Direction;
 use js_sys::{Array, Function, Object, Promise, Reflect};
 use wasm_bindgen::JsCast as _;
 use wasm_bindgen::prelude::Closure;
@@ -31,8 +32,16 @@ pub fn register() -> Result<bool, JsError> {
         return Ok(false);
     }
 
+    register_read_tools(&model_context)?;
+    register_edit_tools(&model_context)?;
+
+    Ok(true)
+}
+
+/// Tools that only look at the page.
+fn register_read_tools(model_context: &JsValue) -> Result<(), JsError> {
     register_tool(
-        &model_context,
+        model_context,
         "graft_read_page_model",
         "Returns Graft's semantic model of the current page as JSON. This is the extraction \
          result, not the DOM: headings, text, images, links, forms and collapsed repeats.",
@@ -48,7 +57,7 @@ pub fn register() -> Result<bool, JsError> {
     )?;
 
     register_tool(
-        &model_context,
+        model_context,
         "graft_read_surface",
         "Returns the A2UI createSurface message Graft generated for this page: a flat \
          component map plus a data model, using the Basic Catalog.",
@@ -63,16 +72,7 @@ pub fn register() -> Result<bool, JsError> {
     )?;
 
     register_tool(
-        &model_context,
-        "graft_take_over",
-        "Replaces the page with Graft's rendered A2UI surface: clears the body and every site \
-         stylesheet, then mounts the surface. Reload the page to get the original back.",
-        &serde_json::json!({ "type": "object", "properties": {} }),
-        |_| crate::state::begin_takeover(),
-    )?;
-
-    register_tool(
-        &model_context,
+        model_context,
         "graft_echo",
         "Echoes its `text` argument back. A liveness probe for Graft's WebMCP surface.",
         &serde_json::json!({
@@ -88,8 +88,95 @@ pub fn register() -> Result<bool, JsError> {
             Ok(format!("echo: {text}"))
         },
     )?;
+    Ok(())
+}
 
-    Ok(true)
+/// Tools that change what the page shows. Each re-renders from the component map (E16).
+fn register_edit_tools(model_context: &JsValue) -> Result<(), JsError> {
+    register_tool(
+        model_context,
+        "graft_take_over",
+        "Replaces the page with Graft's rendered A2UI surface: clears the body and every site \
+         stylesheet, then mounts the surface. Reload the page to get the original back.",
+        &serde_json::json!({ "type": "object", "properties": {} }),
+        |_| crate::state::begin_takeover(),
+    )?;
+
+    register_tool(
+        model_context,
+        "graft_remove_component",
+        "Removes a component from the taken-over page's component map and re-renders. Its \
+         orphaned subtree goes with it, and a parent that required it as its only child goes \
+         too.",
+        &serde_json::json!({
+            "type": "object",
+            "properties": { "id": { "type": "string", "description": "Component id." } },
+            "required": ["id"],
+        }),
+        |input| {
+            let id = require_str(input, "id")?;
+            crate::state::edit_remove(&id)
+        },
+    )?;
+
+    register_tool(
+        model_context,
+        "graft_move_component",
+        "Moves a component one position earlier or later among its siblings, and re-renders.",
+        &serde_json::json!({
+            "type": "object",
+            "properties": {
+                "id": { "type": "string", "description": "Component id." },
+                "direction": { "type": "string", "enum": ["earlier", "later"] },
+            },
+            "required": ["id", "direction"],
+        }),
+        |input| {
+            let id = require_str(input, "id")?;
+            let direction = match require_str(input, "direction")?.as_str() {
+                "earlier" => Direction::Earlier,
+                "later" => Direction::Later,
+                other => return Err(format!("direction must be earlier or later, got {other}")),
+            };
+            crate::state::edit_move(&id, direction)
+        },
+    )?;
+
+    register_tool(
+        model_context,
+        "graft_move_component_to",
+        "Moves a component under a different parent at a given index, and re-renders.",
+        &serde_json::json!({
+            "type": "object",
+            "properties": {
+                "id": { "type": "string", "description": "Component id to move." },
+                "parent": { "type": "string", "description": "Id of the new parent." },
+                "index": { "type": "integer", "minimum": 0, "default": 0 },
+            },
+            "required": ["id", "parent"],
+        }),
+        |input| {
+            let id = require_str(input, "id")?;
+            let parent = require_str(input, "parent")?;
+            let index = input
+                .get("index")
+                .and_then(serde_json::Value::as_u64)
+                .unwrap_or(0);
+            crate::state::edit_move_to(&id, &parent, usize::try_from(index).unwrap_or(usize::MAX))
+        },
+    )?;
+
+    Ok(())
+}
+
+/// Reads a required string argument, turning a missing one into the tool's error text rather
+/// than a silent default.
+fn require_str(input: &serde_json::Value, key: &str) -> Result<String, String> {
+    input
+        .get(key)
+        .and_then(serde_json::Value::as_str)
+        .map(ToOwned::to_owned)
+        .ok_or_else(|| format!("missing required string argument `{key}`"))
 }
 
 /// A tool implementation: JSON in, a text response out.

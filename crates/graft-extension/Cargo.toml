@@ -42,6 +42,8 @@ features = [
     "HtmlElement",
     "HtmlHeadElement",
     "Location",
+    "MouseEvent",
+    "EventTarget",
     "Node",
     "NodeList",
     "Window",

@@ -7,6 +7,7 @@
 
 #![cfg(target_arch = "wasm32")]
 
+mod menu;
 mod state;
 mod takeover;
 mod webmcp;
@@ -44,6 +45,10 @@ pub fn start_content() -> String {
 
     // WebMCP is flag-gated, so absence is routine and must not break extraction.
     let _ = webmcp::register();
+
+    // Installed up front rather than at takeover: the handler checks for itself whether the
+    // page is ours, and a re-render would otherwise have to re-install it every time.
+    let _ = menu::install(&document);
 
     // Extraction waits for the DOM to settle (B6) and re-runs on change, so it runs as a
     // detached task rather than blocking the entry point.

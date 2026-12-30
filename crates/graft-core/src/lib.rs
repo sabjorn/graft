@@ -8,6 +8,7 @@
 
 pub mod classify;
 pub mod emit;
+pub mod mutate;
 pub mod page;
 pub mod raw;
 
