@@ -207,6 +207,19 @@ pub async fn import_design(text: &str, pattern: &str) -> Result<String, String> 
     Ok(format!("imported the design and saved it for {pattern}"))
 }
 
+/// Adds a component to the map and re-renders (H24).
+///
+/// # Errors
+/// If the page is not taken over, or the component cannot be added.
+pub fn edit_add(parent: &str, index: usize, component: &Value) -> Result<String, String> {
+    let mut added = String::new();
+    apply(|surface| {
+        added = mutate::add(surface, parent, index, component).map_err(|e| e.to_string())?;
+        Ok(())
+    })?;
+    Ok(format!("added {added} under {parent}"))
+}
+
 /// Removes a component and re-renders from the map (E15/E16).
 ///
 /// # Errors

@@ -32,3 +32,13 @@ repos:
         language: system
         types: [rust]
         pass_filenames: false
+
+      # H25: WebMCP is flag-gated and has moved before. Keeping every reference to it in one
+      # file is what makes the next spec change a single-file edit, so it is enforced rather
+      # than left as a convention.
+      - id: webmcp-in-one-file
+        name: WebMCP stays in webmcp.rs
+        entry: scripts/check-webmcp-boundary.sh
+        language: system
+        types: [rust]
+        pass_filenames: false

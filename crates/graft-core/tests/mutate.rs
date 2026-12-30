@@ -7,7 +7,9 @@
 mod catalog;
 
 use graft_core::emit::{ROOT_ID, emit_surface};
-use graft_core::mutate::{Direction, MutationError, find, move_among_siblings, move_to, remove};
+use graft_core::mutate::{
+    Direction, MutationError, add, find, move_among_siblings, move_to, remove,
+};
 use graft_core::{Block, FieldKind, GroupRole, PageModel};
 use serde_json::Value;
 
@@ -248,6 +250,108 @@ fn e16_move_into_own_subtree_is_refused() {
 }
 
 #[test]
+fn h24_add_inserts_a_component_and_allocates_its_id() {
+    let mut surface = sample();
+    let before = root_children(&surface);
+
+    let id = add(
+        &mut surface,
+        ROOT_ID,
+        0,
+        &serde_json::json!({ "component": "Text", "text": "Added by an agent" }),
+    )
+    .expect("should add");
+
+    assert_eq!(
+        root_children(&surface)[0],
+        id,
+        "inserted at the index asked for"
+    );
+    assert_eq!(root_children(&surface).len(), before.len() + 1);
+    assert_eq!(find(&surface, &id).unwrap()["text"], "Added by an agent");
+    catalog::assert_surface_valid(&surface);
+}
+
+#[test]
+fn h24_add_ignores_any_id_the_caller_supplies() {
+    // An agent picking its own id would eventually collide with an emitted one, and a
+    // duplicate silently breaks every reference that then resolves to the wrong component.
+    let mut surface = sample();
+    let existing = id_of(&surface, "Image", 0);
+
+    let id = add(
+        &mut surface,
+        ROOT_ID,
+        0,
+        &serde_json::json!({ "id": existing, "component": "Text", "text": "hi" }),
+    )
+    .expect("should add");
+
+    assert_ne!(id, existing);
+    catalog::assert_surface_valid(&surface);
+}
+
+#[test]
+fn h24_added_ids_are_not_reused_after_a_removal() {
+    // A stale reference held by an agent must not start resolving to a different component.
+    let mut surface = sample();
+    let first = add(
+        &mut surface,
+        ROOT_ID,
+        0,
+        &serde_json::json!({ "component": "Divider" }),
+    )
+    .expect("add");
+    remove(&mut surface, &first).expect("remove");
+    let second = add(
+        &mut surface,
+        ROOT_ID,
+        0,
+        &serde_json::json!({ "component": "Divider" }),
+    )
+    .expect("add again");
+
+    assert_ne!(first, second, "an id is never handed out twice");
+}
+
+#[test]
+fn h24_add_refuses_a_value_that_is_not_a_component() {
+    let mut surface = sample();
+    assert!(matches!(
+        add(
+            &mut surface,
+            ROOT_ID,
+            0,
+            &serde_json::json!("just a string")
+        ),
+        Err(MutationError::Malformed(_))
+    ));
+    assert!(matches!(
+        add(
+            &mut surface,
+            ROOT_ID,
+            0,
+            &serde_json::json!({ "text": "no type" })
+        ),
+        Err(MutationError::Malformed(_))
+    ));
+}
+
+#[test]
+fn h24_add_under_an_unknown_parent_is_an_error() {
+    let mut surface = sample();
+    assert_eq!(
+        add(
+            &mut surface,
+            "nope",
+            0,
+            &serde_json::json!({ "component": "Divider" })
+        ),
+        Err(MutationError::NotFound("nope".into()))
+    );
+}
+
+#[test]
 fn e17_surface_still_validates_after_a_sequence_of_edits() {
     let mut surface = sample();
     catalog::assert_surface_valid(&surface);
@@ -265,6 +369,15 @@ fn e17_surface_still_validates_after_a_sequence_of_edits() {
     catalog::assert_surface_valid(&surface);
 
     remove(&mut surface, &nav).expect("remove the nav too");
+    catalog::assert_surface_valid(&surface);
+
+    add(
+        &mut surface,
+        ROOT_ID,
+        0,
+        &serde_json::json!({ "component": "Divider" }),
+    )
+    .expect("add");
     catalog::assert_surface_valid(&surface);
 }
 

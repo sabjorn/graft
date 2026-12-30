@@ -184,6 +184,13 @@ fn register_storage_tools(model_context: &JsValue) -> Result<(), JsError> {
 
 /// Tools that change what the page shows. Each re-renders from the component map (E16).
 fn register_edit_tools(model_context: &JsValue) -> Result<(), JsError> {
+    register_structure_tools(model_context)?;
+    register_move_tools(model_context)?;
+    Ok(())
+}
+
+/// Taking the page over, and adding or removing components.
+fn register_structure_tools(model_context: &JsValue) -> Result<(), JsError> {
     register_tool(
         model_context,
         "graft_take_over",
@@ -191,6 +198,39 @@ fn register_edit_tools(model_context: &JsValue) -> Result<(), JsError> {
          stylesheet, then mounts the surface. Reload the page to get the original back.",
         &serde_json::json!({ "type": "object", "properties": {} }),
         |_| crate::state::begin_takeover(),
+    )?;
+
+    register_tool(
+        model_context,
+        "graft_add_component",
+        "Adds a component to the taken-over page and re-renders. Give the component as a \
+         Basic Catalog object, e.g. {\"component\": \"Text\", \"text\": \"Hello\"}. Its id is \
+         allocated here; any id supplied is ignored. Children are referenced by id, so a \
+         container must name components that already exist.",
+        &serde_json::json!({
+            "type": "object",
+            "properties": {
+                "parent": { "type": "string", "description": "Id of the parent, e.g. `root`." },
+                "index": { "type": "integer", "minimum": 0, "default": 0 },
+                "component": { "type": "object", "description": "The component to add." },
+            },
+            "required": ["parent", "component"],
+        }),
+        |input| {
+            let parent = require_str(input, "parent")?;
+            let index = input
+                .get("index")
+                .and_then(serde_json::Value::as_u64)
+                .unwrap_or(0);
+            let component = input
+                .get("component")
+                .ok_or_else(|| "missing required argument `component`".to_owned())?;
+            crate::state::edit_add(
+                &parent,
+                usize::try_from(index).unwrap_or(usize::MAX),
+                component,
+            )
+        },
     )?;
 
     register_tool(
@@ -210,6 +250,11 @@ fn register_edit_tools(model_context: &JsValue) -> Result<(), JsError> {
         },
     )?;
 
+    Ok(())
+}
+
+/// Moving components around, within a parent or to a new one.
+fn register_move_tools(model_context: &JsValue) -> Result<(), JsError> {
     register_tool(
         model_context,
         "graft_move_component",
