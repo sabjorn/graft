@@ -67,10 +67,6 @@ Two things about this that are easy to get wrong:
   CDP with `Extensions.loadUnpacked` instead, which is what `dev-chrome.py` does.
 - **Remote debugging needs a non-default profile**, hence `--user-data-dir=.chrome-profile`.
 
-`--enable-features=WebMCPTesting,DevToolsWebMCPSupport` is what exposes WebMCP; it is
-flag-gated and has moved before, so check the spelling against the running Chrome rather than
-trusting docs.
-
 Content-script `console` output lands in an isolated world that CDP does not surface, so
 probes that need to be observable from a test write to the DOM instead.
 
@@ -83,3 +79,33 @@ holds a hand-written `manifest.json` plus the two bootstraps, and `scripts/build
 packaging Oxichrome would have done. Its CSP choice was still worth having: extension pages
 get `script-src 'self' 'wasm-unsafe-eval'`, which is confirmed sufficient for instantiating
 wasm in both the service worker and a content script.
+
+## WebMCP
+
+Flag-gated and known to move, so all of it lives in `crates/graft-extension/src/webmcp.rs`
+and these are the facts as verified against **Chrome 159**, not as documented:
+
+- The object is **`document.modelContext`**. `navigator.modelContext` does not exist.
+  (Reports that `document.modelContext` was removed in Chrome 152 do not hold for 159.)
+- It is enabled by the Blink runtime feature **`--enable-blink-features=WebMCP`**. There is
+  no `WebMCPTesting` and no `DevToolsWebMCPSupport` feature; `--enable-features` is the wrong
+  switch for this.
+- **An isolated world shares the page's registry.** A content script can call
+  `document.modelContext.registerTool()` and the tool is visible both to the main world and
+  to an agent driving the page. This is what makes Graft's tool surface possible at all.
+
+Drive it with `scripts/webmcp.py`:
+
+```sh
+python3 scripts/webmcp.py --url https://example.com list
+python3 scripts/webmcp.py --url https://example.com invoke graft_echo '{"text":"hi"}'
+```
+
+Quirks of the CDP `WebMCP` domain that cost time to rediscover:
+
+- There is no `getTools` command. `WebMCP.enable` replays the current tools as
+  `WebMCP.toolsAdded` events; that is the only way to list them.
+- `WebMCP.invokeTool` needs `frameId`, **exactly one** of `toolId`/`toolName`, and an
+  `input` **object** — not a JSON string.
+- `invokeTool` returns only an `invocationId`. The output arrives separately as a
+  `WebMCP.toolResponded` event carrying `status` and `output`.

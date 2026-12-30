@@ -11,6 +11,8 @@ Requires `websockets` (`pip install websockets`). Pass `--reload` to install int
 already-running instance instead of starting a new one.
 """
 
+from __future__ import annotations
+
 import argparse
 import json
 import pathlib
@@ -58,8 +60,11 @@ def launch() -> None:
             CHROME,
             f"--user-data-dir={PROFILE}",
             f"--remote-debugging-port={PORT}",
-            # WebMCP is flag-gated; DevToolsWebMCPSupport is what exposes it over CDP.
-            "--enable-features=WebMCPTesting,DevToolsWebMCPSupport",
+            # WebMCP is a Blink runtime feature. Note it is *not* `--enable-features`:
+            # there is no `WebMCPTesting` or `DevToolsWebMCPSupport` feature in Chrome 159.
+            # This switch is what makes `document.modelContext` exist and what enables the
+            # CDP `WebMCP` domain.
+            "--enable-blink-features=WebMCP",
             "--no-first-run",
             "--no-default-browser-check",
             "about:blank",

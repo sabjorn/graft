@@ -7,6 +7,8 @@
 
 #![cfg(target_arch = "wasm32")]
 
+mod webmcp;
+
 use leptos::prelude::*;
 use wasm_bindgen::JsCast as _;
 use wasm_bindgen::prelude::wasm_bindgen;
@@ -47,6 +49,8 @@ pub fn start_content() -> String {
     }
 
     mount(&document);
+    // WebMCP is flag-gated, so absence is routine and must not break the mount above.
+    let _ = webmcp::register();
     banner
 }
 

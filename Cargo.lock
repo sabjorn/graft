@@ -508,8 +508,11 @@ dependencies = [
  "console_error_panic_hook",
  "graft-core",
  "graft-dom",
+ "js-sys",
  "leptos",
+ "serde_json",
  "wasm-bindgen",
+ "wasm-bindgen-futures",
  "web-sys",
 ]
 
