@@ -52,23 +52,25 @@ bypassed with `--no-verify`.
 
 ## Chrome for verification
 
-Build, then launch the dedicated debug instance and install the unpacked extension:
-
 ```sh
-./scripts/build.sh                # -> dist/chromium/
-python3 scripts/dev-chrome.py     # launch + load; --reload for a running instance
+./scripts/build.sh      # -> dist/chromium/
+./scripts/chrome.sh     # dedicated debug profile on port 9222
 ```
 
-Two things about this that are easy to get wrong:
+Install the extension once via `chrome://extensions` → Developer mode → **Load unpacked** →
+`dist/chromium`. It persists in `.chrome-profile`.
 
-- **`--load-extension` does not work.** Chrome 159 ignores it silently — no log line, no
-  entry in `Secure Preferences`, nothing. `--disable-features=DisableLoadExtensionCommandLineSwitch`
-  and `--enable-unsafe-extension-debugging` do not revive it. The extension is installed over
-  CDP with `Extensions.loadUnpacked` instead, which is what `dev-chrome.py` does.
+Two things that are easy to get wrong:
+
+- **`--load-extension` does not work.** Chrome 159 ignores it silently — no log line, no entry
+  in `Secure Preferences`, nothing. Neither `--disable-features=DisableLoadExtensionCommandLineSwitch`
+  nor `--enable-unsafe-extension-debugging` revives it. Load by hand, or over CDP with
+  `Extensions.loadUnpacked`.
 - **Remote debugging needs a non-default profile**, hence `--user-data-dir=.chrome-profile`.
 
 Content-script `console` output lands in an isolated world that CDP does not surface, so
-probes that need to be observable from a test write to the DOM instead.
+probes that need to be observable from a test write to the DOM instead. When a takeover
+renders blank, read `data-graft-render-error` on `<html>`.
 
 ## Why the manifest is hand-written
 
@@ -84,16 +86,17 @@ wasm in both the service worker and a content script.
 
 Schemas are vendored verbatim from a2ui.org into `vendor/a2ui/` — `common_types.json` and the
 Basic Catalog — and the C10/C11 tests validate against those rather than against our reading
-of the spec. Re-capture the real-site fixtures with `python3 scripts/capture-fixtures.py`
-after any emitter change.
+of the spec. After any emitter change the real-site fixtures in
+`crates/graft-core/tests/fixtures/` need re-capturing: load each target site, call
+`graft_read_surface`, and write the result to the matching file.
 
 Things the catalog does **not** let you do, each learned from a schema rejection:
 
 - **There is no heading component.** `Text.variant` offers only `caption` and `body`, and
   `weight` is flex-grow within a Row or Column, *not* font weight — `"weight": "bold"` is a
-  type error. Heading hierarchy is genuinely unrenderable in the Basic Catalog; the level is
-  preserved in `@accessibility.label` so it is not simply discarded. Restoring it visually
-  needs a custom catalog.
+  type error. `@accessibility` looked like the place to keep the level, and the upstream
+  schema accepts it, but the runtime rejects it (see below). So headings ride `Text`'s inline
+  Markdown subset: `**strong**` for `h1`-`h3`, `*em*` for `h4`-`h6`. Six levels become two.
 - **No anchor and no form.** A link is a borderless `Button` whose action context carries the
   href; a form is a `Column` whose submission target is kept as a caption.
 - **Children are referenced by id, never nested inline.** The flat adjacency list is what
@@ -126,9 +129,9 @@ and these are the facts as verified against **Chrome 159**, not as documented:
 
 - The object is **`document.modelContext`**. `navigator.modelContext` does not exist.
   (Reports that `document.modelContext` was removed in Chrome 152 do not hold for 159.)
-- It is enabled by the Blink runtime feature **`--enable-blink-features=WebMCP`**. There is
-  no `WebMCPTesting` and no `DevToolsWebMCPSupport` feature; `--enable-features` is the wrong
-  switch for this.
+- It is enabled by the Blink runtime feature **`--enable-blink-features=WebMCP`** (verified).
+  `chrome-devtools-mcp`'s own help names `--enable-features=WebMCP`; either reaches it. There
+  is no `WebMCPTesting` and no `DevToolsWebMCPSupport` feature — those flag names do nothing.
 - **An isolated world shares the page's registry.** A content script can call
   `document.modelContext.registerTool()` and the tool is visible both to the main world and
   to an agent driving the page. This is what makes Graft's tool surface possible at all.
@@ -150,12 +153,11 @@ All of Graft's tools, which is the whole agent-facing surface:
 
 Every edit re-renders from the component map, so the DOM is never patched directly.
 
-Drive it with `scripts/webmcp.py`:
-
-```sh
-python3 scripts/webmcp.py --url https://example.com list
-python3 scripts/webmcp.py --url https://example.com invoke graft_echo '{"text":"hi"}'
-```
+**Reaching the tools from Claude Code.** `chrome-devtools-mcp` ships `list_webmcp_tools` and
+`execute_webmcp_tool`, but the whole category is **off by default**. `.mcp.json` passes
+`--categoryExperimentalWebmcp=true`; without it the tools register on the page and are simply
+invisible, which looks exactly like WebMCP being unsupported. That is the one switch the
+entire "no bridge, no server" design depends on.
 
 Quirks of the CDP `WebMCP` domain that cost time to rediscover:
 
