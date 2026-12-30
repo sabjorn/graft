@@ -52,15 +52,34 @@ bypassed with `--no-verify`.
 
 ## Chrome for verification
 
-Recent Chrome refuses remote debugging on the default profile, so use a dedicated instance and
-reuse it throughout:
+Build, then launch the dedicated debug instance and install the unpacked extension:
 
 ```sh
-/Applications/Google\ Chrome.app/Contents/MacOS/Google\ Chrome \
-  --user-data-dir=.chrome-profile \
-  --remote-debugging-port=9222 \
-  --enable-features=WebMCPTesting,DevToolsWebMCPSupport \
-  --load-extension=dist/chromium
+./scripts/build.sh                # -> dist/chromium/
+python3 scripts/dev-chrome.py     # launch + load; --reload for a running instance
 ```
 
-Build the extension with `cargo oxichrome build` (output: `dist/chromium/`).
+Two things about this that are easy to get wrong:
+
+- **`--load-extension` does not work.** Chrome 159 ignores it silently — no log line, no
+  entry in `Secure Preferences`, nothing. `--disable-features=DisableLoadExtensionCommandLineSwitch`
+  and `--enable-unsafe-extension-debugging` do not revive it. The extension is installed over
+  CDP with `Extensions.loadUnpacked` instead, which is what `dev-chrome.py` does.
+- **Remote debugging needs a non-default profile**, hence `--user-data-dir=.chrome-profile`.
+
+`--enable-features=WebMCPTesting,DevToolsWebMCPSupport` is what exposes WebMCP; it is
+flag-gated and has moved before, so check the spelling against the running Chrome rather than
+trusting docs.
+
+Content-script `console` output lands in an isolated world that CDP does not surface, so
+probes that need to be observable from a test write to the DOM instead.
+
+## Why the manifest is hand-written
+
+Oxichrome cannot emit content scripts: as of 0.2.0 there is no `#[content_script]` macro
+(only `extension`, `background`, `on`, `popup`, `options_page`) and its generated manifest
+has no `content_scripts` key or override hook. Graft *is* a content script, so `extension/`
+holds a hand-written `manifest.json` plus the two bootstraps, and `scripts/build.sh` does the
+packaging Oxichrome would have done. Its CSP choice was still worth having: extension pages
+get `script-src 'self' 'wasm-unsafe-eval'`, which is confirmed sufficient for instantiating
+wasm in both the service worker and a content script.

@@ -1,10 +1,13 @@
+# wasm-pack 0.9.1 cannot resolve workspace inheritance for `license`/`repository`/
+# `description`, so those three are spelled out here rather than inherited.
 [package]
 name = "graft-extension"
 version = "0.1.0"
 edition.workspace = true
-license.workspace = true
-repository.workspace = true
+license = "MIT"
+repository = "https://github.com/sabjorn/graft"
 rust-version.workspace = true
+description = "Graft browser extension: re-skins any website using A2UI."
 
 [lib]
 crate-type = ["cdylib", "rlib"]
@@ -17,4 +20,9 @@ graft-core = { path = "../graft-core" }
 graft-dom = { path = "../graft-dom" }
 
 [target.'cfg(target_arch = "wasm32")'.dependencies]
+console_error_panic_hook = "0.1"
 wasm-bindgen = "0.2"
+
+[target.'cfg(target_arch = "wasm32")'.dependencies.web-sys]
+version = "0.3"
+features = ["console", "Document", "Element", "HtmlElement", "Window"]
