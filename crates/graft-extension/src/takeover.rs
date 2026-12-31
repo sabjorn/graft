@@ -47,13 +47,25 @@ html[data-graft-takeover] #graft-root {
   margin: 0 auto;
   padding: 1.5rem;
 }
-/* Image sizing is the emitter's job -- it sets `Image.variant` from what the image is for,
-   which is the catalog's own size control. This is only a backstop so nothing can exceed the
-   column, however wrong a variant turns out to be. */
+/* The emitter says what each image *is* via `Image.variant`; these rules say how big that
+   means. a2ui-leptos leaves this to the host deliberately -- its own stylesheet says the host
+   sizes the wrapper per data-variant -- so without these rules every image,
+   whatever its variant, stretches to the full column width. */
 html[data-graft-takeover] #graft-root img {
   max-width: 100%;
   height: auto;
 }
+html[data-graft-takeover] .a2ui-image { display: block; }
+html[data-graft-takeover] .a2ui-image[data-variant='icon'] { width: 1.5rem; }
+html[data-graft-takeover] .a2ui-image[data-variant='avatar'] { width: 3rem; }
+html[data-graft-takeover] .a2ui-image[data-variant='avatar'] img { border-radius: 50%; }
+html[data-graft-takeover] .a2ui-image[data-variant='smallFeature'] { width: 9rem; }
+html[data-graft-takeover] .a2ui-image[data-variant='mediumFeature'] { width: 22rem; }
+html[data-graft-takeover] .a2ui-image[data-variant='header'] { width: 100%; }
+/* Lazy images that never loaded report a zero intrinsic size and otherwise collapse to a
+   full-width strip of nothing. */
+html[data-graft-takeover] #graft-root img:not([src]),
+html[data-graft-takeover] #graft-root img[src=''] { display: none; }
 /* `a2ui-leptos` ships STRUCTURAL_CSS only -- layout, no theming -- so Cards, rhythm and
    rules are Graft's to supply. What is *not* here is anything the catalog can express:
    sizing, direction and card-ness all come from the emitter, so that a saved or exported

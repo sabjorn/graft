@@ -44,7 +44,7 @@
       },
       {
         "component": "Text",
-        "text": "(optional)",
+        "text": "Search for artist, album or track",
         "id": "c5"
       },
       {
@@ -132,13 +132,22 @@
         "id": "c14"
       },
       {
-        "component": "Text",
-        "text": "Holiday Guide New",
+        "component": "Row",
+        "children": [
+          "c14"
+        ],
+        "justify": "start",
+        "align": "center",
         "id": "c15"
       },
       {
+        "component": "Text",
+        "text": "Holiday Guide New",
+        "id": "c16"
+      },
+      {
         "component": "Button",
-        "child": "c15",
+        "child": "c16",
         "variant": "borderless",
         "action": {
           "event": {
@@ -148,16 +157,16 @@
             }
           }
         },
-        "id": "c16"
+        "id": "c17"
       },
       {
         "component": "Text",
         "text": "Digital music",
-        "id": "c17"
+        "id": "c18"
       },
       {
         "component": "Button",
-        "child": "c17",
+        "child": "c18",
         "variant": "borderless",
         "action": {
           "event": {
@@ -167,16 +176,16 @@
             }
           }
         },
-        "id": "c18"
+        "id": "c19"
       },
       {
         "component": "Text",
         "text": "Vinyl",
-        "id": "c19"
+        "id": "c20"
       },
       {
         "component": "Button",
-        "child": "c19",
+        "child": "c20",
         "variant": "borderless",
         "action": {
           "event": {
@@ -186,16 +195,16 @@
             }
           }
         },
-        "id": "c20"
+        "id": "c21"
       },
       {
         "component": "Text",
         "text": "Compact discs",
-        "id": "c21"
+        "id": "c22"
       },
       {
         "component": "Button",
-        "child": "c21",
+        "child": "c22",
         "variant": "borderless",
         "action": {
           "event": {
@@ -205,16 +214,16 @@
             }
           }
         },
-        "id": "c22"
+        "id": "c23"
       },
       {
         "component": "Text",
         "text": "Cassettes",
-        "id": "c23"
+        "id": "c24"
       },
       {
         "component": "Button",
-        "child": "c23",
+        "child": "c24",
         "variant": "borderless",
         "action": {
           "event": {
@@ -224,16 +233,16 @@
             }
           }
         },
-        "id": "c24"
+        "id": "c25"
       },
       {
         "component": "Text",
         "text": "T-shirts",
-        "id": "c25"
+        "id": "c26"
       },
       {
         "component": "Button",
-        "child": "c25",
+        "child": "c26",
         "variant": "borderless",
         "action": {
           "event": {
@@ -243,16 +252,16 @@
             }
           }
         },
-        "id": "c26"
+        "id": "c27"
       },
       {
         "component": "Text",
         "text": "Gift cards",
-        "id": "c27"
+        "id": "c28"
       },
       {
         "component": "Button",
-        "child": "c27",
+        "child": "c28",
         "variant": "borderless",
         "action": {
           "event": {
@@ -262,16 +271,16 @@
             }
           }
         },
-        "id": "c28"
+        "id": "c29"
       },
       {
         "component": "Text",
         "text": "Editorial",
-        "id": "c29"
+        "id": "c30"
       },
       {
         "component": "Button",
-        "child": "c29",
+        "child": "c30",
         "variant": "borderless",
         "action": {
           "event": {
@@ -281,16 +290,16 @@
             }
           }
         },
-        "id": "c30"
+        "id": "c31"
       },
       {
         "component": "Text",
         "text": "Radio",
-        "id": "c31"
+        "id": "c32"
       },
       {
         "component": "Button",
-        "child": "c31",
+        "child": "c32",
         "variant": "borderless",
         "action": {
           "event": {
@@ -300,86 +309,90 @@
             }
           }
         },
-        "id": "c32"
+        "id": "c33"
       },
       {
         "component": "Row",
         "children": [
-          "c16",
-          "c18",
-          "c20",
-          "c22",
-          "c24",
-          "c26",
-          "c28",
-          "c30",
-          "c32"
+          "c17",
+          "c19",
+          "c21",
+          "c23",
+          "c25",
+          "c27",
+          "c29",
+          "c31",
+          "c33"
         ],
         "justify": "start",
         "align": "center",
-        "id": "c33"
-      },
-      {
-        "component": "Column",
-        "children": [
-          "c14",
-          "c33"
-        ],
         "id": "c34"
       },
       {
-        "component": "Text",
-        "text": "**Fans have paid artists using Bandcamp, and yesterday alone bought records. $1.85 billion 103,648**",
+        "component": "Row",
+        "children": [
+          "c34"
+        ],
+        "justify": "start",
+        "align": "center",
         "id": "c35"
       },
       {
         "component": "Column",
         "children": [
+          "c15",
           "c35"
         ],
         "id": "c36"
       },
       {
         "component": "Text",
-        "text": "selling right now",
+        "text": "**Fans have paid artists using Bandcamp, and yesterday alone bought records. $1.85 billion 103,648**",
         "id": "c37"
       },
       {
-        "component": "Text",
-        "text": "paused",
+        "component": "Column",
+        "children": [
+          "c37"
+        ],
         "id": "c38"
       },
       {
         "component": "Text",
-        "text": "(and yes, this really is a live feed \u2014 I can\u2019t believe you thought it was canned!)",
+        "text": "selling right now",
         "id": "c39"
       },
       {
         "component": "Text",
-        "text": "(and yes, this really is a live feed \u2014 when you hear \u201cnobody pays for music anymore,\u201d that\u2019s just The Man spreading his agenda)",
+        "text": "pause",
         "id": "c40"
       },
       {
-        "component": "Text",
-        "text": "pause unpause",
-        "id": "c41"
-      },
-      {
         "component": "Button",
-        "child": "c41",
+        "child": "c40",
         "action": {
           "event": {
             "name": "activate",
             "context": {
-              "label": "pause unpause"
+              "label": "pause"
             }
           }
         },
+        "id": "c41"
+      },
+      {
+        "component": "Row",
+        "children": [
+          "c39",
+          "c41"
+        ],
+        "justify": "start",
+        "align": "center",
         "id": "c42"
       },
       {
         "component": "Text",
-        "text": "Schadenfreude (Paul Epworth Extended Version) by Baxter Dury Sold for \u00a31.50 in United Kingdom 10 seconds ago",
+        "text": "Sold for \u20ac1 13 seconds ago",
         "id": "c43"
       },
       {
@@ -390,7 +403,7 @@
           "event": {
             "name": "navigate",
             "context": {
-              "href": "https://baxterdury.bandcamp.com/track/schadenfreude-paul-epworth-extended-version?from=salesfeed"
+              "href": "https://davidduriez.bandcamp.com/track/house-ya?from=salesfeed"
             }
           }
         },
@@ -398,7 +411,7 @@
       },
       {
         "component": "Text",
-        "text": "Moving at Light Speed by Thundercat, Button Masher Sold for $5 $3.50 more than the min in United States 10 seconds ago",
+        "text": "Sold for \u00a31.50 14 seconds ago",
         "id": "c45"
       },
       {
@@ -409,7 +422,7 @@
           "event": {
             "name": "navigate",
             "context": {
-              "href": "https://thundercat.bandcamp.com/track/moving-at-light-speed?from=salesfeed"
+              "href": "https://typhooon.bandcamp.com/track/play-that-funky-music-ino-extended-remix?from=salesfeed"
             }
           }
         },
@@ -417,7 +430,7 @@
       },
       {
         "component": "Text",
-        "text": "I Wish I Didn\u2019t Waste Your Time by Thundercat Sold for $5 $3.50 more than the min in United States 10 seconds ago",
+        "text": "Sold for \u20ac1 16 seconds ago",
         "id": "c47"
       },
       {
@@ -428,7 +441,7 @@
           "event": {
             "name": "navigate",
             "context": {
-              "href": "https://thundercat.bandcamp.com/album/i-wish-i-didn-t-waste-your-time?from=salesfeed"
+              "href": "https://d3mor.bandcamp.com/track/tu-ta-louco?from=salesfeed"
             }
           }
         },
@@ -436,7 +449,7 @@
       },
       {
         "component": "Text",
-        "text": "Confusion is... by Eszaid Sold for $9 AUD in New Zealand 15 seconds ago",
+        "text": "Sold for \u20ac8 17 seconds ago",
         "id": "c49"
       },
       {
@@ -447,7 +460,7 @@
           "event": {
             "name": "navigate",
             "context": {
-              "href": "https://eszaid.bandcamp.com/album/confusion-is?from=salesfeed"
+              "href": "https://terenceterry.bandcamp.com/album/ultrafex-dans-la-ville-1997?from=salesfeed"
             }
           }
         },
@@ -455,7 +468,7 @@
       },
       {
         "component": "Text",
-        "text": "Star Exploding In Slow Motion [Prophecy] by The Comet Is Coming Sold for \u00a31 in United Kingdom 15 seconds ago",
+        "text": "Sold for \u00a30.60 18 seconds ago",
         "id": "c51"
       },
       {
@@ -466,7 +479,7 @@
           "event": {
             "name": "navigate",
             "context": {
-              "href": "https://thecometiscoming.bandcamp.com/track/star-exploding-in-slow-motion-prophecy-2?from=salesfeed"
+              "href": "https://diskojunkie.bandcamp.com/track/aint-nobody-extended-dub-mix?from=salesfeed"
             }
           }
         },
@@ -474,7 +487,7 @@
       },
       {
         "component": "Text",
-        "text": "Timefold by Cosmic G Sold for \u20ac1.50 in France 15 seconds ago",
+        "text": "Sold for \u20ac7 18 seconds ago",
         "id": "c53"
       },
       {
@@ -485,7 +498,7 @@
           "event": {
             "name": "navigate",
             "context": {
-              "href": "https://ryugurecords.bandcamp.com/track/timefold?from=salesfeed"
+              "href": "https://pooledmusic.bandcamp.com/album/higgledy-piggledy-ep?from=salesfeed"
             }
           }
         },
@@ -493,7 +506,7 @@
       },
       {
         "component": "Text",
-        "text": "Iliquid Flow - Never Walk Ahead EP by FreeLife Music Sold for \u20ac8 in Netherlands 17 seconds ago",
+        "text": "Sold for $28 18 seconds ago",
         "id": "c55"
       },
       {
@@ -504,7 +517,7 @@
           "event": {
             "name": "navigate",
             "context": {
-              "href": "https://freelifemusic612.bandcamp.com/album/iliquid-flow-never-walk-ahead-ep?from=salesfeed"
+              "href": "https://robynhitchcockofficial.bandcamp.com/album/the-confuser-2?from=salesfeed"
             }
           }
         },
@@ -512,7 +525,7 @@
       },
       {
         "component": "Text",
-        "text": "Attention To Suffering by Workforce Sold for \u00a31.50 in France 17 seconds ago",
+        "text": "Sold for $33 18 seconds ago",
         "id": "c57"
       },
       {
@@ -523,7 +536,7 @@
           "event": {
             "name": "navigate",
             "context": {
-              "href": "https://workforce.bandcamp.com/track/attention-to-suffering-2?from=salesfeed"
+              "href": "https://robynhitchcockofficial.bandcamp.com/album/globe-of-frogs-2026-remaster?from=salesfeed"
             }
           }
         },
@@ -531,7 +544,7 @@
       },
       {
         "component": "Text",
-        "text": "Limited Edition 12\" Vinyl by Josh Ludlow Sold for \u00a312 in Macedonia 18 seconds ago",
+        "text": "Sold for $30 18 seconds ago",
         "id": "c59"
       },
       {
@@ -542,7 +555,7 @@
           "event": {
             "name": "navigate",
             "context": {
-              "href": "https://joshludlow.bandcamp.com/album/brain-music?from=salesfeed"
+              "href": "https://robynhitchcockofficial.bandcamp.com/album/syd?from=salesfeed"
             }
           }
         },
@@ -550,7 +563,7 @@
       },
       {
         "component": "Text",
-        "text": "Miles From My Mind by Etbonz Sold for $1 in France 18 seconds ago",
+        "text": "Sold for \u20ac1.10 19 seconds ago",
         "id": "c61"
       },
       {
@@ -561,7 +574,7 @@
           "event": {
             "name": "navigate",
             "context": {
-              "href": "https://eyms.bandcamp.com/track/miles-from-my-mind?from=salesfeed"
+              "href": "https://glukkon.bandcamp.com/track/cest-lamour?from=salesfeed"
             }
           }
         },
@@ -569,7 +582,7 @@
       },
       {
         "component": "Text",
-        "text": "Purple Rush by Draco Sold for \u20ac1.11 in France 18 seconds ago",
+        "text": "Sold for \u20ac10 20 seconds ago",
         "id": "c63"
       },
       {
@@ -580,7 +593,7 @@
           "event": {
             "name": "navigate",
             "context": {
-              "href": "https://sagarecords.bandcamp.com/track/purple-rush?from=salesfeed"
+              "href": "https://roberthenke.bandcamp.com/album/hongkong-2?from=salesfeed"
             }
           }
         },
@@ -588,7 +601,7 @@
       },
       {
         "component": "Text",
-        "text": "LE TOUCHER by Pink Slow Motel Sold for \u20ac3 \u20ac1.41 more than the min in United Kingdom 19 seconds ago",
+        "text": "Sold for \u00a31.70 21 seconds ago",
         "id": "c65"
       },
       {
@@ -599,7 +612,7 @@
           "event": {
             "name": "navigate",
             "context": {
-              "href": "https://janemusica.bandcamp.com/album/le-toucher?from=salesfeed"
+              "href": "https://dhcrecords.bandcamp.com/track/luther-vandross-never-too-much-robbie-downes-dream-dub-mix?from=salesfeed"
             }
           }
         },
@@ -607,7 +620,7 @@
       },
       {
         "component": "Text",
-        "text": "Guedes - Rational Solutions EP [RS025] by Rhythmic Steps Sold for \u20ac6 in Netherlands 20 seconds ago",
+        "text": "Sold for $0.99 21 seconds ago",
         "id": "c67"
       },
       {
@@ -618,11 +631,144 @@
           "event": {
             "name": "navigate",
             "context": {
-              "href": "https://rhythmicsteps.bandcamp.com/album/guedes-rational-solutions-ep-rs025?from=salesfeed"
+              "href": "https://socialmusic707.bandcamp.com/track/80s-party-love-shack-mony-mony-i-would-die-4-u-party-all-the-time-sickmix-intro-clean?from=salesfeed"
             }
           }
         },
         "id": "c68"
+      },
+      {
+        "component": "Text",
+        "text": "Sold for $11.99 21 seconds ago",
+        "id": "c69"
+      },
+      {
+        "component": "Button",
+        "child": "c69",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://machetecore.bandcamp.com/album/tamunangue?from=salesfeed"
+            }
+          }
+        },
+        "id": "c70"
+      },
+      {
+        "component": "Text",
+        "text": "Sold for \u00a33 22 seconds ago",
+        "id": "c71"
+      },
+      {
+        "component": "Button",
+        "child": "c71",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://shadeleafmusic.bandcamp.com/album/sm-16-dj-applejac-the-adinkra-ep?from=salesfeed"
+            }
+          }
+        },
+        "id": "c72"
+      },
+      {
+        "component": "Text",
+        "text": "Sold for \u20ac2.50 24 seconds ago",
+        "id": "c73"
+      },
+      {
+        "component": "Button",
+        "child": "c73",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://shinedoe1.bandcamp.com/track/shinedoe-dillema-gregor-tresher-remix?from=salesfeed"
+            }
+          }
+        },
+        "id": "c74"
+      },
+      {
+        "component": "Text",
+        "text": "Sold for \u20ac2.99 25 seconds ago",
+        "id": "c75"
+      },
+      {
+        "component": "Button",
+        "child": "c75",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://livefromearth.bandcamp.com/album/40-de-fiebre-2?from=salesfeed"
+            }
+          }
+        },
+        "id": "c76"
+      },
+      {
+        "component": "Text",
+        "text": "Sold for $5 27 seconds ago",
+        "id": "c77"
+      },
+      {
+        "component": "Button",
+        "child": "c77",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://jackfolkner.bandcamp.com/album/white-knuckle?from=salesfeed"
+            }
+          }
+        },
+        "id": "c78"
+      },
+      {
+        "component": "Text",
+        "text": "Sold for 15 DKK 27 seconds ago",
+        "id": "c79"
+      },
+      {
+        "component": "Button",
+        "child": "c79",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://williamwinding.bandcamp.com/track/bilancia-vero-dance-mix?from=salesfeed"
+            }
+          }
+        },
+        "id": "c80"
+      },
+      {
+        "component": "Text",
+        "text": "Sold for \u20ac1 33 seconds ago",
+        "id": "c81"
+      },
+      {
+        "component": "Button",
+        "child": "c81",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://echoberyl.bandcamp.com/track/a-prey-gyp-remix-2?from=salesfeed"
+            }
+          }
+        },
+        "id": "c82"
       },
       {
         "component": "List",
@@ -639,186 +785,47 @@
           "c62",
           "c64",
           "c66",
-          "c68"
+          "c68",
+          "c70",
+          "c72",
+          "c74",
+          "c76",
+          "c78",
+          "c80",
+          "c82"
         ],
         "direction": "horizontal",
         "align": "start",
-        "id": "c69"
-      },
-      {
-        "component": "Text",
-        "text": "Schadenfreude (Paul Epworth Extended Version) by Baxter Dury Sold for \u00a31.50 in United Kingdom 10 seconds ago",
-        "id": "c70"
-      },
-      {
-        "component": "Button",
-        "child": "c70",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "https://baxterdury.bandcamp.com/track/schadenfreude-paul-epworth-extended-version?from=salesfeed"
-            }
-          }
-        },
-        "id": "c71"
-      },
-      {
-        "component": "Text",
-        "text": "Moving at Light Speed by Thundercat, Button Masher Sold for $5 $3.50 more than the min in United States 10 seconds ago",
-        "id": "c72"
-      },
-      {
-        "component": "Button",
-        "child": "c72",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "https://thundercat.bandcamp.com/track/moving-at-light-speed?from=salesfeed"
-            }
-          }
-        },
-        "id": "c73"
-      },
-      {
-        "component": "Text",
-        "text": "I Wish I Didn\u2019t Waste Your Time by Thundercat Sold for $5 $3.50 more than the min in United States 10 seconds ago",
-        "id": "c74"
-      },
-      {
-        "component": "Button",
-        "child": "c74",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "https://thundercat.bandcamp.com/album/i-wish-i-didn-t-waste-your-time?from=salesfeed"
-            }
-          }
-        },
-        "id": "c75"
-      },
-      {
-        "component": "Text",
-        "text": "Confusion is... by Eszaid Sold for $9 AUD in New Zealand 15 seconds ago",
-        "id": "c76"
-      },
-      {
-        "component": "Button",
-        "child": "c76",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "https://eszaid.bandcamp.com/album/confusion-is?from=salesfeed"
-            }
-          }
-        },
-        "id": "c77"
-      },
-      {
-        "component": "Text",
-        "text": "Star Exploding In Slow Motion [Prophecy] by The Comet Is Coming Sold for \u00a31 in United Kingdom 15 seconds ago",
-        "id": "c78"
-      },
-      {
-        "component": "Button",
-        "child": "c78",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "https://thecometiscoming.bandcamp.com/track/star-exploding-in-slow-motion-prophecy-2?from=salesfeed"
-            }
-          }
-        },
-        "id": "c79"
-      },
-      {
-        "component": "Text",
-        "text": "Timefold by Cosmic G Sold for \u20ac1.50 in France 15 seconds ago",
-        "id": "c80"
-      },
-      {
-        "component": "Button",
-        "child": "c80",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "https://ryugurecords.bandcamp.com/track/timefold?from=salesfeed"
-            }
-          }
-        },
-        "id": "c81"
-      },
-      {
-        "component": "Text",
-        "text": "Iliquid Flow - Never Walk Ahead EP by FreeLife Music Sold for \u20ac8 in Netherlands 17 seconds ago",
-        "id": "c82"
-      },
-      {
-        "component": "Button",
-        "child": "c82",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "https://freelifemusic612.bandcamp.com/album/iliquid-flow-never-walk-ahead-ep?from=salesfeed"
-            }
-          }
-        },
         "id": "c83"
       },
       {
-        "component": "Text",
-        "text": "Attention To Suffering by Workforce Sold for \u00a31.50 in France 17 seconds ago",
+        "component": "Column",
+        "children": [
+          "c42",
+          "c83"
+        ],
         "id": "c84"
       },
       {
-        "component": "Button",
-        "child": "c84",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "https://workforce.bandcamp.com/track/attention-to-suffering-2?from=salesfeed"
-            }
-          }
-        },
+        "component": "Column",
+        "children": [
+          "c84"
+        ],
         "id": "c85"
       },
       {
         "component": "Text",
-        "text": "Limited Edition 12\" Vinyl by Josh Ludlow Sold for \u00a312 in Macedonia 18 seconds ago",
+        "text": "**Bandcamp Daily**",
         "id": "c86"
       },
       {
-        "component": "Button",
-        "child": "c86",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "https://joshludlow.bandcamp.com/album/brain-music?from=salesfeed"
-            }
-          }
-        },
+        "component": "Text",
+        "text": "Read articles on the latest releases, learn about niche genres, and explore global music scenes.",
         "id": "c87"
       },
       {
         "component": "Text",
-        "text": "Miles From My Mind by Etbonz Sold for $1 in France 18 seconds ago",
+        "text": "Explore more editorial",
         "id": "c88"
       },
       {
@@ -829,121 +836,105 @@
           "event": {
             "name": "navigate",
             "context": {
-              "href": "https://eyms.bandcamp.com/track/miles-from-my-mind?from=salesfeed"
+              "href": "https://daily.bandcamp.com/?from=homepage&ui_context=featured_editorial"
             }
           }
         },
         "id": "c89"
       },
       {
-        "component": "Text",
-        "text": "Purple Rush by Draco Sold for \u20ac1.11 in France 18 seconds ago",
+        "component": "Row",
+        "children": [
+          "c87",
+          "c89"
+        ],
+        "justify": "start",
+        "align": "center",
         "id": "c90"
       },
       {
-        "component": "Button",
-        "child": "c90",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "https://sagarecords.bandcamp.com/track/purple-rush?from=salesfeed"
-            }
-          }
-        },
+        "component": "Column",
+        "children": [
+          "c86",
+          "c90"
+        ],
         "id": "c91"
       },
       {
         "component": "Text",
-        "text": "LE TOUCHER by Pink Slow Motel Sold for \u20ac3 \u20ac1.41 more than the min in United Kingdom 19 seconds ago",
+        "text": "December 7, 2026",
         "id": "c92"
       },
       {
-        "component": "Button",
-        "child": "c92",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "https://janemusica.bandcamp.com/album/le-toucher?from=salesfeed"
-            }
-          }
-        },
+        "component": "Text",
+        "text": "The Best Albums of 2026",
         "id": "c93"
       },
       {
-        "component": "Text",
-        "text": "Guedes - Rational Solutions EP [RS025] by Rhythmic Steps Sold for \u20ac6 in Netherlands 20 seconds ago",
-        "id": "c94"
-      },
-      {
         "component": "Button",
-        "child": "c94",
+        "child": "c93",
         "variant": "borderless",
         "action": {
           "event": {
             "name": "navigate",
             "context": {
-              "href": "https://rhythmicsteps.bandcamp.com/album/guedes-rational-solutions-ep-rs025?from=salesfeed"
+              "href": "https://daily.bandcamp.com/best-of-2026/the-best-albums-of-2026?from=homepage&ui_context=featured_editorial"
             }
           }
         },
+        "id": "c94"
+      },
+      {
+        "component": "Text",
+        "text": "Here are the most crucial albums of the past 12 months.",
         "id": "c95"
       },
       {
-        "component": "List",
-        "children": [
-          "c71",
-          "c73",
-          "c75",
-          "c77",
-          "c79",
-          "c81",
-          "c83",
-          "c85",
-          "c87",
-          "c89",
-          "c91",
-          "c93",
-          "c95"
-        ],
+        "component": "Text",
+        "text": "by Bandcamp Daily Staff",
         "id": "c96"
       },
       {
-        "component": "Column",
-        "children": [
-          "c37",
-          "c38",
-          "c39",
-          "c40",
-          "c42",
-          "c69",
-          "c96"
-        ],
+        "component": "Text",
+        "text": "The Best Video Game Music of 2026",
         "id": "c97"
       },
       {
-        "component": "Column",
-        "children": [
-          "c97"
-        ],
+        "component": "Button",
+        "child": "c97",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://daily.bandcamp.com/best-of-2026/the-best-video-game-music-of-2026?from=homepage&ui_context=featured_editorial"
+            }
+          }
+        },
         "id": "c98"
       },
       {
         "component": "Text",
-        "text": "**Bandcamp Daily**",
+        "text": "The Best Ambient Music of 2026",
         "id": "c99"
       },
       {
-        "component": "Text",
-        "text": "Read articles on the latest releases, learn about niche genres, and explore global music scenes.",
+        "component": "Button",
+        "child": "c99",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://daily.bandcamp.com/best-of-2026/the-best-ambient-music-of-2026?from=homepage&ui_context=featured_editorial"
+            }
+          }
+        },
         "id": "c100"
       },
       {
         "component": "Text",
-        "text": "Explore more editorial",
+        "text": "Other Notable Albums of 2026",
         "id": "c101"
       },
       {
@@ -954,96 +945,99 @@
           "event": {
             "name": "navigate",
             "context": {
-              "href": "https://daily.bandcamp.com/?from=homepage&ui_context=featured_editorial"
+              "href": "https://daily.bandcamp.com/best-of-2026/other-notable-albums-of-2026?from=homepage&ui_context=featured_editorial"
             }
           }
         },
         "id": "c102"
       },
       {
-        "component": "Column",
+        "component": "List",
         "children": [
-          "c99",
+          "c98",
           "c100",
           "c102"
         ],
         "id": "c103"
       },
       {
-        "component": "Text",
-        "text": "December 7, 2026",
+        "component": "Row",
+        "children": [
+          "c92",
+          "c94",
+          "c95",
+          "c96",
+          "c103"
+        ],
+        "justify": "start",
+        "align": "center",
         "id": "c104"
       },
       {
-        "component": "Text",
-        "text": "The Best Albums of 2026",
+        "component": "Column",
+        "children": [
+          "c91",
+          "c104"
+        ],
         "id": "c105"
       },
       {
-        "component": "Button",
-        "child": "c105",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "https://daily.bandcamp.com/best-of-2026/the-best-albums-of-2026?from=homepage&ui_context=featured_editorial"
-            }
-          }
-        },
+        "component": "Text",
+        "text": "**Playlists in fan collections**",
         "id": "c106"
       },
       {
         "component": "Text",
-        "text": "Here are the most crucial albums of the past 12 months.",
+        "text": "Discover playlists curated by fans.",
         "id": "c107"
       },
       {
         "component": "Text",
-        "text": "by Bandcamp Daily Staff",
+        "text": "Learn more about playlists",
         "id": "c108"
       },
       {
-        "component": "Text",
-        "text": "The Best Video Game Music of 2026",
+        "component": "Button",
+        "child": "c108",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://bandcamp.com/about_playlists?from=homepage&ui_context=whats_new"
+            }
+          }
+        },
         "id": "c109"
       },
       {
-        "component": "Button",
-        "child": "c109",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "https://daily.bandcamp.com/best-of-2026/the-best-video-game-music-of-2026?from=homepage&ui_context=featured_editorial"
-            }
-          }
-        },
+        "component": "Row",
+        "children": [
+          "c107",
+          "c109"
+        ],
+        "justify": "start",
+        "align": "center",
         "id": "c110"
       },
       {
-        "component": "Text",
-        "text": "The Best Ambient Music of 2026",
+        "component": "Column",
+        "children": [
+          "c106",
+          "c110"
+        ],
         "id": "c111"
       },
       {
-        "component": "Button",
-        "child": "c111",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "https://daily.bandcamp.com/best-of-2026/the-best-ambient-music-of-2026?from=homepage&ui_context=featured_editorial"
-            }
-          }
-        },
+        "component": "Image",
+        "url": "https://f4.bcbits.com/img/49319071_4x3t_500.webp",
+        "variant": "mediumFeature",
+        "fit": "contain",
         "id": "c112"
       },
       {
         "component": "Text",
-        "text": "Other Notable Albums of 2026",
+        "text": "Run as One 161 tracks, 11 hours 25 minutes",
         "id": "c113"
       },
       {
@@ -1054,81 +1048,74 @@
           "event": {
             "name": "navigate",
             "context": {
-              "href": "https://daily.bandcamp.com/best-of-2026/other-notable-albums-of-2026?from=homepage&ui_context=featured_editorial"
+              "href": "https://bandcamp.com/akeembalogun/playlist/run-as-one?from=homepage&ui_context=whats_new"
             }
           }
         },
         "id": "c114"
       },
       {
-        "component": "List",
-        "children": [
-          "c110",
-          "c112",
-          "c114"
-        ],
+        "component": "Text",
+        "text": "These tracks fuel countless runs, but this isn't only a playlist to pound the ground to; have a listen for whatever purpose. Updated often and at random.",
+        "variant": "caption",
         "id": "c115"
       },
       {
-        "component": "Column",
-        "children": [
-          "c103",
-          "c104",
-          "c106",
-          "c107",
-          "c108",
-          "c115"
-        ],
+        "component": "Image",
+        "url": "https://f4.bcbits.com/img/0039123484_42.jpg",
+        "variant": "avatar",
+        "fit": "contain",
         "id": "c116"
       },
       {
-        "component": "Text",
-        "text": "**Playlists in fan collections**",
+        "component": "Image",
+        "url": "https://f4.bcbits.com/img/49157591_4x3t_500.webp",
+        "variant": "mediumFeature",
+        "fit": "contain",
         "id": "c117"
       },
       {
         "component": "Text",
-        "text": "Discover playlists curated by fans.",
+        "text": "memorex (12 December 2026) 23 tracks, 1 hour 29 minutes",
         "id": "c118"
       },
       {
-        "component": "Text",
-        "text": "Learn more about playlists",
-        "id": "c119"
-      },
-      {
         "component": "Button",
-        "child": "c119",
+        "child": "c118",
         "variant": "borderless",
         "action": {
           "event": {
             "name": "navigate",
             "context": {
-              "href": "https://bandcamp.com/about_playlists?from=homepage&ui_context=whats_new"
+              "href": "https://bandcamp.com/robbie/playlist/memorex-12-december-2026?from=homepage&ui_context=whats_new"
             }
           }
         },
+        "id": "c119"
+      },
+      {
+        "component": "Text",
+        "text": "humbly submitted every week without genre except kinda fun (Previous issues over here: https://bandcamp.com/robbie/playlists)",
+        "variant": "caption",
         "id": "c120"
       },
       {
-        "component": "Column",
-        "children": [
-          "c117",
-          "c118",
-          "c120"
-        ],
+        "component": "Image",
+        "url": "https://f4.bcbits.com/img/0020595342_42.jpg",
+        "variant": "avatar",
+        "fit": "contain",
         "id": "c121"
       },
       {
         "component": "Image",
-        "url": "https://f4.bcbits.com/img/49319071_4x3t_500.webp",
+        "url": "https://f4.bcbits.com/img/48562590_4x3t_500.webp",
         "variant": "mediumFeature",
         "fit": "contain",
         "id": "c122"
       },
       {
         "component": "Text",
-        "text": "Run as One 161 tracks, 11 hours 25 minutes",
+        "text": "ambient reading 267 tracks, 24 hours 46 minutes",
         "id": "c123"
       },
       {
@@ -1139,74 +1126,78 @@
           "event": {
             "name": "navigate",
             "context": {
-              "href": "https://bandcamp.com/akeembalogun/playlist/run-as-one?from=homepage&ui_context=whats_new"
+              "href": "https://bandcamp.com/funkentechno/playlist/ambient-reading?from=homepage&ui_context=whats_new"
             }
           }
         },
         "id": "c124"
       },
       {
-        "component": "Text",
-        "text": "These tracks fuel countless runs, but this isn't only a playlist to pound the ground to; have a listen for whatever purpose. Updated often and at random.",
-        "variant": "caption",
+        "component": "Image",
+        "url": "https://f4.bcbits.com/img/0037856494_42.jpg",
+        "variant": "avatar",
+        "fit": "contain",
         "id": "c125"
       },
       {
         "component": "Image",
-        "url": "https://f4.bcbits.com/img/0039123484_42.jpg",
-        "variant": "avatar",
+        "url": "https://f4.bcbits.com/img/46372919_4x3t_500.webp",
+        "variant": "mediumFeature",
         "fit": "contain",
         "id": "c126"
       },
       {
-        "component": "Image",
-        "url": "https://f4.bcbits.com/img/49157591_4x3t_500.webp",
-        "variant": "mediumFeature",
-        "fit": "contain",
+        "component": "Text",
+        "text": "FolkMyLife 20 tracks, 1 hour 14 minutes",
         "id": "c127"
       },
       {
-        "component": "Text",
-        "text": "memorex (12 December 2026) 23 tracks, 1 hour 29 minutes",
-        "id": "c128"
-      },
-      {
         "component": "Button",
-        "child": "c128",
+        "child": "c127",
         "variant": "borderless",
         "action": {
           "event": {
             "name": "navigate",
             "context": {
-              "href": "https://bandcamp.com/robbie/playlist/memorex-12-december-2026?from=homepage&ui_context=whats_new"
+              "href": "https://bandcamp.com/folkmylife_blog/playlist/folkmylife?from=homepage&ui_context=whats_new"
             }
           }
         },
-        "id": "c129"
+        "id": "c128"
       },
       {
         "component": "Text",
-        "text": "humbly submitted every week without genre except kinda fun (Previous issues over here: https://bandcamp.com/robbie/playlists)",
+        "text": "This is my \u201chidden gems\u201d play list for Cambridge Folk Festival 2026 !!! Get swiping to find out my 20 best picks for the festival you might not of heard of. I hope you fall in love with something.",
         "variant": "caption",
-        "id": "c130"
+        "id": "c129"
       },
       {
         "component": "Image",
-        "url": "https://f4.bcbits.com/img/0020595342_42.jpg",
+        "url": "https://f4.bcbits.com/img/0040199158_42.jpg",
         "variant": "avatar",
         "fit": "contain",
+        "id": "c130"
+      },
+      {
+        "component": "Column",
+        "children": [
+          "c126",
+          "c128",
+          "c129",
+          "c130"
+        ],
         "id": "c131"
       },
       {
         "component": "Image",
-        "url": "https://f4.bcbits.com/img/48562590_4x3t_500.webp",
+        "url": "https://f4.bcbits.com/img/45772347_4x3t_500.webp",
         "variant": "mediumFeature",
         "fit": "contain",
         "id": "c132"
       },
       {
         "component": "Text",
-        "text": "ambient reading 267 tracks, 24 hours 46 minutes",
+        "text": "snorkeling music 50 tracks, 5 hours 13 minutes",
         "id": "c133"
       },
       {
@@ -1217,132 +1208,50 @@
           "event": {
             "name": "navigate",
             "context": {
-              "href": "https://bandcamp.com/funkentechno/playlist/ambient-reading?from=homepage&ui_context=whats_new"
+              "href": "https://bandcamp.com/slabman/playlist/snorkeling-music?from=homepage&ui_context=whats_new"
             }
           }
         },
         "id": "c134"
       },
       {
-        "component": "Image",
-        "url": "https://f4.bcbits.com/img/0037856494_42.jpg",
-        "variant": "avatar",
-        "fit": "contain",
-        "id": "c135"
-      },
-      {
-        "component": "Image",
-        "url": "https://f4.bcbits.com/img/46372919_4x3t_500.webp",
-        "variant": "mediumFeature",
-        "fit": "contain",
-        "id": "c136"
-      },
-      {
-        "component": "Text",
-        "text": "FolkMyLife 20 tracks, 1 hour 14 minutes",
-        "id": "c137"
-      },
-      {
-        "component": "Button",
-        "child": "c137",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "https://bandcamp.com/folkmylife_blog/playlist/folkmylife?from=homepage&ui_context=whats_new"
-            }
-          }
-        },
-        "id": "c138"
-      },
-      {
-        "component": "Text",
-        "text": "This is my \u201chidden gems\u201d play list for Cambridge Folk Festival 2026 !!! Get swiping to find out my 20 best picks for the festival you might not of heard of. I hope you fall in love with something.",
-        "variant": "caption",
-        "id": "c139"
-      },
-      {
-        "component": "Image",
-        "url": "https://f4.bcbits.com/img/0040199158_42.jpg",
-        "variant": "avatar",
-        "fit": "contain",
-        "id": "c140"
-      },
-      {
-        "component": "Column",
-        "children": [
-          "c136",
-          "c138",
-          "c139",
-          "c140"
-        ],
-        "id": "c141"
-      },
-      {
-        "component": "Image",
-        "url": "https://f4.bcbits.com/img/45772347_4x3t_500.webp",
-        "variant": "mediumFeature",
-        "fit": "contain",
-        "id": "c142"
-      },
-      {
-        "component": "Text",
-        "text": "snorkeling music 50 tracks, 5 hours 13 minutes",
-        "id": "c143"
-      },
-      {
-        "component": "Button",
-        "child": "c143",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "https://bandcamp.com/slabman/playlist/snorkeling-music?from=homepage&ui_context=whats_new"
-            }
-          }
-        },
-        "id": "c144"
-      },
-      {
         "component": "Text",
         "text": "Immersive yet shallow; fun until it\u2019s not. Was the water this hot last year?",
         "variant": "caption",
-        "id": "c145"
+        "id": "c135"
       },
       {
         "component": "Image",
         "url": "https://f4.bcbits.com/img/0035681228_42.jpg",
         "variant": "avatar",
         "fit": "contain",
-        "id": "c146"
+        "id": "c136"
       },
       {
         "component": "Column",
         "children": [
-          "c142",
-          "c144",
-          "c145",
-          "c146"
+          "c132",
+          "c134",
+          "c135",
+          "c136"
         ],
-        "id": "c147"
+        "id": "c137"
       },
       {
         "component": "Image",
         "url": "https://f4.bcbits.com/img/45203314_4x3t_500.webp",
         "variant": "mediumFeature",
         "fit": "contain",
-        "id": "c148"
+        "id": "c138"
       },
       {
         "component": "Text",
         "text": "fly azure sky 20 tracks, 1 hour 18 minutes",
-        "id": "c149"
+        "id": "c139"
       },
       {
         "component": "Button",
-        "child": "c149",
+        "child": "c139",
         "variant": "borderless",
         "action": {
           "event": {
@@ -1352,57 +1261,57 @@
             }
           }
         },
-        "id": "c150"
+        "id": "c140"
       },
       {
         "component": "Text",
         "text": "\u201canything can happen in the next half hour!\u201d - commander shore, stingray. a voyage across genre. a hike through moods.",
         "variant": "caption",
-        "id": "c151"
+        "id": "c141"
       },
       {
         "component": "Image",
         "url": "https://f4.bcbits.com/img/0003341955_42.jpg",
         "variant": "avatar",
         "fit": "contain",
-        "id": "c152"
+        "id": "c142"
       },
       {
         "component": "Column",
         "children": [
-          "c148",
-          "c150",
-          "c151",
-          "c152"
+          "c138",
+          "c140",
+          "c141",
+          "c142"
         ],
-        "id": "c153"
+        "id": "c143"
       },
       {
         "component": "List",
         "children": [
-          "c141",
-          "c147",
-          "c153"
+          "c131",
+          "c137",
+          "c143"
         ],
         "direction": "horizontal",
         "align": "start",
-        "id": "c154"
+        "id": "c144"
       },
       {
         "component": "Image",
         "url": "https://f4.bcbits.com/img/44789378_4x3t_500.webp",
         "variant": "mediumFeature",
         "fit": "contain",
-        "id": "c155"
+        "id": "c145"
       },
       {
         "component": "Text",
         "text": "Reading Room 22 tracks, 1 hour 41 minutes",
-        "id": "c156"
+        "id": "c146"
       },
       {
         "component": "Button",
-        "child": "c156",
+        "child": "c146",
         "variant": "borderless",
         "action": {
           "event": {
@@ -1412,30 +1321,30 @@
             }
           }
         },
-        "id": "c157"
+        "id": "c147"
       },
       {
         "component": "Image",
         "url": "https://f4.bcbits.com/img/0036784507_42.jpg",
         "variant": "avatar",
         "fit": "contain",
-        "id": "c158"
+        "id": "c148"
       },
       {
         "component": "Image",
         "url": "https://f4.bcbits.com/img/44148877_4x3t_500.webp",
         "variant": "mediumFeature",
         "fit": "contain",
-        "id": "c159"
+        "id": "c149"
       },
       {
         "component": "Text",
         "text": "Skeleton Mage & Other Projects 21 tracks, 1 hour 23 minutes",
-        "id": "c160"
+        "id": "c150"
       },
       {
         "component": "Button",
-        "child": "c160",
+        "child": "c150",
         "variant": "borderless",
         "action": {
           "event": {
@@ -1445,36 +1354,36 @@
             }
           }
         },
-        "id": "c161"
+        "id": "c151"
       },
       {
         "component": "Text",
         "text": "Songs by Skeleton Mage and my other Dungeon Synth projects.",
         "variant": "caption",
-        "id": "c162"
+        "id": "c152"
       },
       {
         "component": "Image",
         "url": "https://f4.bcbits.com/img/0046506231_42.jpg",
         "variant": "avatar",
         "fit": "contain",
-        "id": "c163"
+        "id": "c153"
       },
       {
         "component": "Image",
         "url": "https://f4.bcbits.com/img/44161073_4x3t_500.webp",
         "variant": "mediumFeature",
         "fit": "contain",
-        "id": "c164"
+        "id": "c154"
       },
       {
         "component": "Text",
         "text": "Canadian Post Punk 16 tracks, 58 minutes",
-        "id": "c165"
+        "id": "c155"
       },
       {
         "component": "Button",
-        "child": "c165",
+        "child": "c155",
         "variant": "borderless",
         "action": {
           "event": {
@@ -1484,30 +1393,30 @@
             }
           }
         },
-        "id": "c166"
+        "id": "c156"
       },
       {
         "component": "Image",
         "url": "https://f4.bcbits.com/img/0001674700_42.jpg",
         "variant": "avatar",
         "fit": "contain",
-        "id": "c167"
+        "id": "c157"
       },
       {
         "component": "Image",
         "url": "https://f4.bcbits.com/img/44147992_4x3t_500.webp",
         "variant": "mediumFeature",
         "fit": "contain",
-        "id": "c168"
+        "id": "c158"
       },
       {
         "component": "Text",
         "text": "Defrostatica Offroad 14 tracks, 1 hour 10 minutes",
-        "id": "c169"
+        "id": "c159"
       },
       {
         "component": "Button",
-        "child": "c169",
+        "child": "c159",
         "variant": "borderless",
         "action": {
           "event": {
@@ -1517,36 +1426,36 @@
             }
           }
         },
-        "id": "c170"
+        "id": "c160"
       },
       {
         "component": "Text",
         "text": "Defrostatica has specialized in releasing footwork jungle tekno. Here, we celebrate the outliers: from electro, breaks to house.",
         "variant": "caption",
-        "id": "c171"
+        "id": "c161"
       },
       {
         "component": "Image",
         "url": "https://f4.bcbits.com/img/0042425201_42.jpg",
         "variant": "avatar",
         "fit": "contain",
-        "id": "c172"
+        "id": "c162"
       },
       {
         "component": "Image",
         "url": "https://f4.bcbits.com/img/44127680_4x3t_500.webp",
         "variant": "mediumFeature",
         "fit": "contain",
-        "id": "c173"
+        "id": "c163"
       },
       {
         "component": "Text",
         "text": "\u201cno skips\u201d top albums of 2025 31 tracks, 2 hours 17 minutes",
-        "id": "c174"
+        "id": "c164"
       },
       {
         "component": "Button",
-        "child": "c174",
+        "child": "c164",
         "variant": "borderless",
         "action": {
           "event": {
@@ -1556,30 +1465,30 @@
             }
           }
         },
-        "id": "c175"
+        "id": "c165"
       },
       {
         "component": "Image",
         "url": "https://f4.bcbits.com/img/0039839491_42.jpg",
         "variant": "avatar",
         "fit": "contain",
-        "id": "c176"
+        "id": "c166"
       },
       {
         "component": "Image",
         "url": "https://f4.bcbits.com/img/38768519_4x3t_500.webp",
         "variant": "mediumFeature",
         "fit": "contain",
-        "id": "c177"
+        "id": "c167"
       },
       {
         "component": "Text",
         "text": "Ramsgate Radio: The Bandcamp Show Ep.1 14 tracks, 50 minutes",
-        "id": "c178"
+        "id": "c168"
       },
       {
         "component": "Button",
-        "child": "c178",
+        "child": "c168",
         "variant": "borderless",
         "action": {
           "event": {
@@ -1589,86 +1498,95 @@
             }
           }
         },
-        "id": "c179"
+        "id": "c169"
       },
       {
         "component": "Text",
         "text": "We dive deep into the world of Bandcamp to uncover a hugely eclectic range of music, from soundtracks, to glitch, to hip hop, to indie. Although the selections travel across the globe, we dedicate each episode to bring you the music that exists right under our noses. You\u2019ll undoubtedly be surprised with just how many music treasures are right here on Ramsgate\u2019s doorstep. Photo credit: Dean Scutt",
         "variant": "caption",
-        "id": "c180"
+        "id": "c170"
       },
       {
         "component": "Image",
         "url": "https://f4.bcbits.com/img/0038830299_42.jpg",
         "variant": "avatar",
         "fit": "contain",
-        "id": "c181"
+        "id": "c171"
       },
       {
-        "component": "Column",
+        "component": "Row",
         "children": [
+          "c112",
+          "c114",
+          "c115",
+          "c116",
+          "c117",
+          "c119",
+          "c120",
           "c121",
           "c122",
           "c124",
           "c125",
-          "c126",
-          "c127",
-          "c129",
-          "c130",
-          "c131",
-          "c132",
-          "c134",
-          "c135",
+          "c144",
+          "c145",
+          "c147",
+          "c148",
+          "c149",
+          "c151",
+          "c152",
+          "c153",
           "c154",
-          "c155",
+          "c156",
           "c157",
           "c158",
-          "c159",
+          "c160",
           "c161",
           "c162",
           "c163",
-          "c164",
+          "c165",
           "c166",
           "c167",
-          "c168",
+          "c169",
           "c170",
-          "c171",
-          "c172",
-          "c173",
-          "c175",
-          "c176",
-          "c177",
-          "c179",
-          "c180",
-          "c181"
+          "c171"
         ],
-        "id": "c182"
+        "justify": "start",
+        "align": "center",
+        "id": "c172"
       },
       {
         "component": "Column",
         "children": [
-          "c182"
+          "c111",
+          "c172"
         ],
-        "id": "c183"
+        "id": "c173"
+      },
+      {
+        "component": "Column",
+        "children": [
+          "c173"
+        ],
+        "id": "c174"
       },
       {
         "component": "Text",
         "text": "**Bandcamp Radio**",
-        "id": "c184"
+        "id": "c175"
       },
       {
         "component": "Text",
         "text": "Tune in weekly to hear new music and artist interviews.",
-        "id": "c185"
+        "id": "c176"
       },
       {
         "component": "Text",
         "text": "View all shows",
-        "id": "c186"
+        "id": "c177"
       },
       {
         "component": "Button",
-        "child": "c186",
+        "child": "c177",
         "variant": "borderless",
         "action": {
           "event": {
@@ -1678,32 +1596,41 @@
             }
           }
         },
-        "id": "c187"
+        "id": "c178"
+      },
+      {
+        "component": "Row",
+        "children": [
+          "c176",
+          "c178"
+        ],
+        "justify": "start",
+        "align": "center",
+        "id": "c179"
       },
       {
         "component": "Column",
         "children": [
-          "c184",
-          "c185",
-          "c187"
+          "c175",
+          "c179"
         ],
-        "id": "c188"
+        "id": "c180"
       },
       {
         "component": "Image",
         "url": "https://f4.bcbits.com/img/0048961522_170.jpg",
         "variant": "mediumFeature",
         "fit": "contain",
-        "id": "c189"
+        "id": "c181"
       },
       {
         "component": "Text",
         "text": "December 18, 2026 Assumption The Metal Show",
-        "id": "c190"
+        "id": "c182"
       },
       {
         "component": "Button",
-        "child": "c190",
+        "child": "c182",
         "variant": "borderless",
         "action": {
           "event": {
@@ -1713,22 +1640,22 @@
             }
           }
         },
-        "id": "c191"
+        "id": "c183"
       },
       {
         "component": "Text",
         "text": "Our jam-packed Best of 2026 edition of The Metal Show features an interview with Assumption's Giorgio Trombino, plus selections from Brad's favorite albums of the year.",
         "variant": "caption",
-        "id": "c192"
+        "id": "c184"
       },
       {
         "component": "Text",
         "text": "Brad Sanders",
-        "id": "c193"
+        "id": "c185"
       },
       {
         "component": "Button",
-        "child": "c193",
+        "child": "c185",
         "variant": "borderless",
         "action": {
           "event": {
@@ -1738,16 +1665,16 @@
             }
           }
         },
-        "id": "c194"
+        "id": "c186"
       },
       {
         "component": "Text",
         "text": "Assumption",
-        "id": "c195"
+        "id": "c187"
       },
       {
         "component": "Button",
-        "child": "c195",
+        "child": "c187",
         "variant": "borderless",
         "action": {
           "event": {
@@ -1757,34 +1684,45 @@
             }
           }
         },
-        "id": "c196"
+        "id": "c188"
       },
       {
-        "component": "Column",
+        "component": "Row",
         "children": [
-          "c189",
-          "c191",
-          "c192",
-          "c194",
-          "c196"
+          "c186",
+          "c188"
         ],
-        "id": "c197"
+        "justify": "start",
+        "align": "center",
+        "id": "c189"
+      },
+      {
+        "component": "Row",
+        "children": [
+          "c181",
+          "c183",
+          "c184",
+          "c189"
+        ],
+        "justify": "start",
+        "align": "center",
+        "id": "c190"
       },
       {
         "component": "Image",
         "url": "https://f4.bcbits.com/img/0049245760_170.jpg",
         "variant": "mediumFeature",
         "fit": "contain",
-        "id": "c198"
+        "id": "c191"
       },
       {
         "component": "Text",
         "text": "December 16, 2026 Best of the year Bandcamp Electronic",
-        "id": "c199"
+        "id": "c192"
       },
       {
         "component": "Button",
-        "child": "c199",
+        "child": "c192",
         "variant": "borderless",
         "action": {
           "event": {
@@ -1794,33 +1732,98 @@
             }
           }
         },
-        "id": "c200"
+        "id": "c193"
       },
       {
         "component": "Text",
         "text": "Emily Dust picks some of her favourite releases from an incredible year of music.",
         "variant": "caption",
-        "id": "c201"
+        "id": "c194"
       },
       {
-        "component": "Column",
+        "component": "Row",
         "children": [
-          "c198",
-          "c200",
-          "c201"
+          "c191",
+          "c193",
+          "c194"
         ],
-        "id": "c202"
+        "justify": "start",
+        "align": "center",
+        "id": "c195"
       },
       {
         "component": "Image",
         "url": "https://f4.bcbits.com/img/0048962235_170.jpg",
         "variant": "mediumFeature",
         "fit": "contain",
-        "id": "c203"
+        "id": "c196"
       },
       {
         "component": "Text",
         "text": "December 11, 2026 Best Of 2026",
+        "id": "c197"
+      },
+      {
+        "component": "Button",
+        "child": "c197",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://bandcamp.com/radio/1034?from=homepage&ui_context=bcradio"
+            }
+          }
+        },
+        "id": "c198"
+      },
+      {
+        "component": "Text",
+        "text": "For the last episode of the year, Stoney recaps 2026 on The Hip Hop Show, spinning some of the year's best albums, songs, and highlight features.",
+        "variant": "caption",
+        "id": "c199"
+      },
+      {
+        "component": "Text",
+        "text": "Stoney Creation",
+        "id": "c200"
+      },
+      {
+        "component": "Button",
+        "child": "c200",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://stoneycreation.bandcamp.com/music"
+            }
+          }
+        },
+        "id": "c201"
+      },
+      {
+        "component": "Row",
+        "children": [
+          "c196",
+          "c198",
+          "c199",
+          "c201"
+        ],
+        "justify": "start",
+        "align": "center",
+        "id": "c202"
+      },
+      {
+        "component": "Image",
+        "url": "https://f4.bcbits.com/img/0048961900_170.jpg",
+        "variant": "mediumFeature",
+        "fit": "contain",
+        "id": "c203"
+      },
+      {
+        "component": "Text",
+        "text": "December 9, 2026 Mariana's Favorite Songs of 2026 The Indie Show",
         "id": "c204"
       },
       {
@@ -1831,7 +1834,7 @@
           "event": {
             "name": "navigate",
             "context": {
-              "href": "https://bandcamp.com/radio/1034?from=homepage&ui_context=bcradio"
+              "href": "https://bandcamp.com/radio/the-indie-show/1033?from=homepage&ui_context=bcradio"
             }
           }
         },
@@ -1839,13 +1842,13 @@
       },
       {
         "component": "Text",
-        "text": "For the last episode of the year, Stoney recaps 2026 on The Hip Hop Show, spinning some of the year's best albums, songs, and highlight features.",
+        "text": "Mariana Timony plays her favorite tracks from 2026.",
         "variant": "caption",
         "id": "c206"
       },
       {
         "component": "Text",
-        "text": "Stoney Creation",
+        "text": "Mariana Timony",
         "id": "c207"
       },
       {
@@ -1856,32 +1859,34 @@
           "event": {
             "name": "navigate",
             "context": {
-              "href": "https://stoneycreation.bandcamp.com/music"
+              "href": "https://bandcamp.com/marianatimony"
             }
           }
         },
         "id": "c208"
       },
       {
-        "component": "Column",
+        "component": "Row",
         "children": [
           "c203",
           "c205",
           "c206",
           "c208"
         ],
+        "justify": "start",
+        "align": "center",
         "id": "c209"
       },
       {
         "component": "Image",
-        "url": "https://f4.bcbits.com/img/0048961900_170.jpg",
+        "url": "https://f4.bcbits.com/img/0049068039_170.jpg",
         "variant": "mediumFeature",
         "fit": "contain",
         "id": "c210"
       },
       {
         "component": "Text",
-        "text": "December 9, 2026 Mariana's Favorite Songs of 2026 The Indie Show",
+        "text": "December 7, 2026 Best of 2026",
         "id": "c211"
       },
       {
@@ -1892,7 +1897,7 @@
           "event": {
             "name": "navigate",
             "context": {
-              "href": "https://bandcamp.com/radio/the-indie-show/1033?from=homepage&ui_context=bcradio"
+              "href": "https://bandcamp.com/radio/1037?from=homepage&ui_context=bcradio"
             }
           }
         },
@@ -1900,95 +1905,36 @@
       },
       {
         "component": "Text",
-        "text": "Mariana Timony plays her favorite tracks from 2026.",
+        "text": "Tina Edwards picks some of the best Bandcamp releases of 2026.",
         "variant": "caption",
         "id": "c213"
       },
       {
-        "component": "Text",
-        "text": "Mariana Timony",
-        "id": "c214"
-      },
-      {
-        "component": "Button",
-        "child": "c214",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "https://bandcamp.com/marianatimony"
-            }
-          }
-        },
-        "id": "c215"
-      },
-      {
-        "component": "Column",
+        "component": "Row",
         "children": [
           "c210",
           "c212",
-          "c213",
-          "c215"
+          "c213"
         ],
-        "id": "c216"
-      },
-      {
-        "component": "Image",
-        "url": "https://f4.bcbits.com/img/0049068039_170.jpg",
-        "variant": "mediumFeature",
-        "fit": "contain",
-        "id": "c217"
-      },
-      {
-        "component": "Text",
-        "text": "December 7, 2026 Best of 2026",
-        "id": "c218"
-      },
-      {
-        "component": "Button",
-        "child": "c218",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "https://bandcamp.com/radio/1037?from=homepage&ui_context=bcradio"
-            }
-          }
-        },
-        "id": "c219"
-      },
-      {
-        "component": "Text",
-        "text": "Tina Edwards picks some of the best Bandcamp releases of 2026.",
-        "variant": "caption",
-        "id": "c220"
-      },
-      {
-        "component": "Column",
-        "children": [
-          "c217",
-          "c219",
-          "c220"
-        ],
-        "id": "c221"
+        "justify": "start",
+        "align": "center",
+        "id": "c214"
       },
       {
         "component": "Image",
         "url": "https://f4.bcbits.com/img/0048896636_170.jpg",
         "variant": "mediumFeature",
         "fit": "contain",
-        "id": "c222"
+        "id": "c215"
       },
       {
         "component": "Text",
         "text": "December 4, 2026 Rosetta The Metal Show",
-        "id": "c223"
+        "id": "c216"
       },
       {
         "component": "Button",
-        "child": "c223",
+        "child": "c216",
         "variant": "borderless",
         "action": {
           "event": {
@@ -1998,22 +1944,22 @@
             }
           }
         },
-        "id": "c224"
+        "id": "c217"
       },
       {
         "component": "Text",
         "text": "Matt Weed and Eric Jernigan send their long-running post-metal band Rosetta off into the sunset with one final album, the deeply moving grief meditation 'Temporal Lapse.'",
         "variant": "caption",
-        "id": "c225"
+        "id": "c218"
       },
       {
         "component": "Text",
         "text": "Brad Sanders",
-        "id": "c226"
+        "id": "c219"
       },
       {
         "component": "Button",
-        "child": "c226",
+        "child": "c219",
         "variant": "borderless",
         "action": {
           "event": {
@@ -2023,16 +1969,16 @@
             }
           }
         },
-        "id": "c227"
+        "id": "c220"
       },
       {
         "component": "Text",
         "text": "Rosetta",
-        "id": "c228"
+        "id": "c221"
       },
       {
         "component": "Button",
-        "child": "c228",
+        "child": "c221",
         "variant": "borderless",
         "action": {
           "event": {
@@ -2042,54 +1988,113 @@
             }
           }
         },
-        "id": "c229"
+        "id": "c222"
       },
       {
-        "component": "Column",
+        "component": "Row",
         "children": [
-          "c222",
-          "c224",
-          "c225",
-          "c227",
-          "c229"
+          "c220",
+          "c222"
         ],
-        "id": "c230"
+        "justify": "start",
+        "align": "center",
+        "id": "c223"
+      },
+      {
+        "component": "Row",
+        "children": [
+          "c215",
+          "c217",
+          "c218",
+          "c223"
+        ],
+        "justify": "start",
+        "align": "center",
+        "id": "c224"
       },
       {
         "component": "List",
         "children": [
-          "c197",
+          "c190",
+          "c195",
           "c202",
           "c209",
-          "c216",
-          "c221",
-          "c230"
+          "c214",
+          "c224"
         ],
         "direction": "horizontal",
         "align": "start",
-        "id": "c231"
+        "id": "c225"
       },
       {
         "component": "Column",
         "children": [
-          "c188",
-          "c231"
+          "c180",
+          "c225"
         ],
-        "id": "c232"
+        "id": "c226"
       },
       {
         "component": "Text",
         "text": "**New and Notable**",
-        "id": "c233"
+        "id": "c227"
       },
       {
         "component": "Text",
         "text": "Explore the latest music releases, hand-selected by the Bandcamp editorial team.",
+        "id": "c228"
+      },
+      {
+        "component": "Column",
+        "children": [
+          "c227",
+          "c228"
+        ],
+        "id": "c229"
+      },
+      {
+        "component": "Image",
+        "url": "https://f4.bcbits.com/img/a3408088194_2.jpg",
+        "variant": "mediumFeature",
+        "fit": "contain",
+        "id": "c230"
+      },
+      {
+        "component": "Text",
+        "text": "Rock",
+        "variant": "caption",
+        "id": "c231"
+      },
+      {
+        "component": "Text",
+        "text": "Christmas Lights by Trevor Beld Jimenez",
+        "id": "c232"
+      },
+      {
+        "component": "Button",
+        "child": "c232",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://trevorbeldjimenez.bandcamp.com/track/christmas-lights?from=homepage&ui_context=new_and_notable"
+            }
+          }
+        },
+        "id": "c233"
+      },
+      {
+        "component": "Text",
+        "text": "Get into the holiday spirit with a lovely, Laurel Canyon-ish Christmas original from the California songwriter.",
+        "variant": "caption",
         "id": "c234"
       },
       {
         "component": "Column",
         "children": [
+          "c230",
+          "c231",
           "c233",
           "c234"
         ],
@@ -2097,20 +2102,20 @@
       },
       {
         "component": "Image",
-        "url": "https://f4.bcbits.com/img/a3408088194_2.jpg",
+        "url": "https://f4.bcbits.com/img/a3874227422_2.jpg",
         "variant": "mediumFeature",
         "fit": "contain",
         "id": "c236"
       },
       {
         "component": "Text",
-        "text": "Rock",
+        "text": "Pop",
         "variant": "caption",
         "id": "c237"
       },
       {
         "component": "Text",
-        "text": "Christmas Lights by Trevor Beld Jimenez",
+        "text": "Things Of Heaven by Phil Keaggy - Deluxe Studio vocal albums",
         "id": "c238"
       },
       {
@@ -2121,7 +2126,7 @@
           "event": {
             "name": "navigate",
             "context": {
-              "href": "https://trevorbeldjimenez.bandcamp.com/track/christmas-lights?from=homepage&ui_context=new_and_notable"
+              "href": "https://pk-deluxestudiovocalalbums.bandcamp.com/album/things-of-heaven?from=homepage&ui_context=new_and_notable"
             }
           }
         },
@@ -2129,7 +2134,7 @@
       },
       {
         "component": "Text",
-        "text": "Get into the holiday spirit with a lovely, Laurel Canyon-ish Christmas original from the California songwriter.",
+        "text": "Legendary guitarist Phil Keaggy returns with another helping of sparking Beatle-esque pop.",
         "variant": "caption",
         "id": "c240"
       },
@@ -2145,20 +2150,20 @@
       },
       {
         "component": "Image",
-        "url": "https://f4.bcbits.com/img/a3874227422_2.jpg",
+        "url": "https://f4.bcbits.com/img/a0322719604_2.jpg",
         "variant": "mediumFeature",
         "fit": "contain",
         "id": "c242"
       },
       {
         "component": "Text",
-        "text": "Pop",
+        "text": "Experimental",
         "variant": "caption",
         "id": "c243"
       },
       {
         "component": "Text",
-        "text": "Things Of Heaven by Phil Keaggy - Deluxe Studio vocal albums",
+        "text": "non om (reprise) by ICICl",
         "id": "c244"
       },
       {
@@ -2169,7 +2174,7 @@
           "event": {
             "name": "navigate",
             "context": {
-              "href": "https://pk-deluxestudiovocalalbums.bandcamp.com/album/things-of-heaven?from=homepage&ui_context=new_and_notable"
+              "href": "https://flowersounds.bandcamp.com/album/non-om-reprise?from=homepage&ui_context=new_and_notable"
             }
           }
         },
@@ -2177,7 +2182,7 @@
       },
       {
         "component": "Text",
-        "text": "Legendary guitarist Phil Keaggy returns with another helping of sparking Beatle-esque pop.",
+        "text": "flower sounds LPs drop in tiny batches limited to 100; the latest electronic dazzler from ICICl is a must.",
         "variant": "caption",
         "id": "c246"
       },
@@ -2193,20 +2198,20 @@
       },
       {
         "component": "Image",
-        "url": "https://f4.bcbits.com/img/a0322719604_2.jpg",
+        "url": "https://f4.bcbits.com/img/a1912012902_2.jpg",
         "variant": "mediumFeature",
         "fit": "contain",
         "id": "c248"
       },
       {
         "component": "Text",
-        "text": "Experimental",
+        "text": "Hip-Hop/Rap",
         "variant": "caption",
         "id": "c249"
       },
       {
         "component": "Text",
-        "text": "non om (reprise) by ICICl",
+        "text": "10x Approx. by cropscropscrops & pty",
         "id": "c250"
       },
       {
@@ -2217,7 +2222,7 @@
           "event": {
             "name": "navigate",
             "context": {
-              "href": "https://flowersounds.bandcamp.com/album/non-om-reprise?from=homepage&ui_context=new_and_notable"
+              "href": "https://cropscropscrops.bandcamp.com/album/10x-approx?from=homepage&ui_context=new_and_notable"
             }
           }
         },
@@ -2225,7 +2230,7 @@
       },
       {
         "component": "Text",
-        "text": "flower sounds LPs drop in tiny batches limited to 100; the latest electronic dazzler from ICICl is a must.",
+        "text": "Low-lit art rap from this Ohio rapper, a seamless blend of hallucinogenic production and conversational delivery.",
         "variant": "caption",
         "id": "c252"
       },
@@ -2240,21 +2245,27 @@
         "id": "c253"
       },
       {
-        "component": "Image",
-        "url": "https://f4.bcbits.com/img/a1912012902_2.jpg",
-        "variant": "mediumFeature",
-        "fit": "contain",
+        "component": "List",
+        "children": [
+          "c235",
+          "c241",
+          "c247",
+          "c253"
+        ],
+        "direction": "horizontal",
+        "align": "start",
         "id": "c254"
       },
       {
-        "component": "Text",
-        "text": "Hip-Hop/Rap",
-        "variant": "caption",
+        "component": "Image",
+        "url": "https://f4.bcbits.com/img/a1564510763_2.jpg",
+        "variant": "mediumFeature",
+        "fit": "contain",
         "id": "c255"
       },
       {
         "component": "Text",
-        "text": "10x Approx. by cropscropscrops & pty",
+        "text": "Hit The North Pole (Vol. 3): A Festive Charity Compilation for the Palestine Children's Relief Fund by Hit The North Records",
         "id": "c256"
       },
       {
@@ -2265,7 +2276,7 @@
           "event": {
             "name": "navigate",
             "context": {
-              "href": "https://cropscropscrops.bandcamp.com/album/10x-approx?from=homepage&ui_context=new_and_notable"
+              "href": "https://hitthenorthrecords.bandcamp.com/album/hit-the-north-pole-vol-3-a-festive-charity-compilation-for-the-palestine-childrens-relief-fund?from=homepage&ui_context=new_and_notable"
             }
           }
         },
@@ -2273,79 +2284,25 @@
       },
       {
         "component": "Text",
-        "text": "Low-lit art rap from this Ohio rapper, a seamless blend of hallucinogenic production and conversational delivery.",
-        "variant": "caption",
-        "id": "c258"
-      },
-      {
-        "component": "Column",
-        "children": [
-          "c254",
-          "c255",
-          "c257",
-          "c258"
-        ],
-        "id": "c259"
-      },
-      {
-        "component": "List",
-        "children": [
-          "c241",
-          "c247",
-          "c253",
-          "c259"
-        ],
-        "direction": "horizontal",
-        "align": "start",
-        "id": "c260"
-      },
-      {
-        "component": "Image",
-        "url": "https://f4.bcbits.com/img/a1564510763_2.jpg",
-        "variant": "mediumFeature",
-        "fit": "contain",
-        "id": "c261"
-      },
-      {
-        "component": "Text",
-        "text": "Hit The North Pole (Vol. 3): A Festive Charity Compilation for the Palestine Children's Relief Fund by Hit The North Records",
-        "id": "c262"
-      },
-      {
-        "component": "Button",
-        "child": "c262",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "https://hitthenorthrecords.bandcamp.com/album/hit-the-north-pole-vol-3-a-festive-charity-compilation-for-the-palestine-childrens-relief-fund?from=homepage&ui_context=new_and_notable"
-            }
-          }
-        },
-        "id": "c263"
-      },
-      {
-        "component": "Text",
         "text": "A gorgeous Christmas comp from Hit the North, with 100% of proceeds going directly to the PCRF.",
         "variant": "caption",
-        "id": "c264"
+        "id": "c258"
       },
       {
         "component": "Image",
         "url": "https://f4.bcbits.com/img/a3682604880_2.jpg",
         "variant": "mediumFeature",
         "fit": "contain",
-        "id": "c265"
+        "id": "c259"
       },
       {
         "component": "Text",
         "text": "DaMetalMessiah x FABRICLIVE. by Various Artists",
-        "id": "c266"
+        "id": "c260"
       },
       {
         "component": "Button",
-        "child": "c266",
+        "child": "c260",
         "variant": "borderless",
         "action": {
           "event": {
@@ -2355,35 +2312,35 @@
             }
           }
         },
-        "id": "c267"
+        "id": "c261"
       },
       {
         "component": "Text",
         "text": "A 12-track compilation exploring the different directions grime can take, from raw MC-led cuts to experimental sounds.",
         "variant": "caption",
-        "id": "c268"
+        "id": "c262"
       },
       {
         "component": "Image",
         "url": "https://f4.bcbits.com/img/a0344320240_2.jpg",
         "variant": "mediumFeature",
         "fit": "contain",
-        "id": "c269"
+        "id": "c263"
       },
       {
         "component": "Text",
         "text": "Electronic",
         "variant": "caption",
-        "id": "c270"
+        "id": "c264"
       },
       {
         "component": "Text",
         "text": "Delusional Biomes by Various Artists",
-        "id": "c271"
+        "id": "c265"
       },
       {
         "component": "Button",
-        "child": "c271",
+        "child": "c265",
         "variant": "borderless",
         "action": {
           "event": {
@@ -2393,29 +2350,29 @@
             }
           }
         },
-        "id": "c272"
+        "id": "c266"
       },
       {
         "component": "Text",
         "text": "Bass-forward, leftfield club sounds distilled from the untamed sonic wilds of the natural world.",
         "variant": "caption",
-        "id": "c273"
+        "id": "c267"
       },
       {
         "component": "Image",
         "url": "https://f4.bcbits.com/img/a1873756569_2.jpg",
         "variant": "mediumFeature",
         "fit": "contain",
-        "id": "c274"
+        "id": "c268"
       },
       {
         "component": "Text",
         "text": "Resurrected Bells by Little Skull",
-        "id": "c275"
+        "id": "c269"
       },
       {
         "component": "Button",
-        "child": "c275",
+        "child": "c269",
         "variant": "borderless",
         "action": {
           "event": {
@@ -2425,35 +2382,35 @@
             }
           }
         },
-        "id": "c276"
+        "id": "c270"
       },
       {
         "component": "Text",
         "text": "Pastoral soundscapes made of guitar, organ, violin, piano, banjo, tape loops, and percussion.",
         "variant": "caption",
-        "id": "c277"
+        "id": "c271"
       },
       {
         "component": "Image",
         "url": "https://f4.bcbits.com/img/a3697105810_2.jpg",
         "variant": "mediumFeature",
         "fit": "contain",
-        "id": "c278"
+        "id": "c272"
       },
       {
         "component": "Text",
         "text": "Ambient",
         "variant": "caption",
-        "id": "c279"
+        "id": "c273"
       },
       {
         "component": "Text",
         "text": "Beyond by Isaiah Mitchell",
-        "id": "c280"
+        "id": "c274"
       },
       {
         "component": "Button",
-        "child": "c280",
+        "child": "c274",
         "variant": "borderless",
         "action": {
           "event": {
@@ -2463,57 +2420,66 @@
             }
           }
         },
-        "id": "c281"
+        "id": "c275"
       },
       {
         "component": "Text",
         "text": "The Earthless guitarist makes a solo foray into expansive ambient electronic compositions.",
         "variant": "caption",
-        "id": "c282"
+        "id": "c276"
+      },
+      {
+        "component": "Row",
+        "children": [
+          "c254",
+          "c255",
+          "c257",
+          "c258",
+          "c259",
+          "c261",
+          "c262",
+          "c263",
+          "c264",
+          "c266",
+          "c267",
+          "c268",
+          "c270",
+          "c271",
+          "c272",
+          "c273",
+          "c275",
+          "c276"
+        ],
+        "justify": "start",
+        "align": "center",
+        "id": "c277"
       },
       {
         "component": "Column",
         "children": [
-          "c235",
-          "c260",
-          "c261",
-          "c263",
-          "c264",
-          "c265",
-          "c267",
-          "c268",
-          "c269",
-          "c270",
-          "c272",
-          "c273",
-          "c274",
-          "c276",
-          "c277",
-          "c278",
-          "c279",
-          "c281",
-          "c282"
+          "c229",
+          "c277"
         ],
-        "id": "c283"
+        "id": "c278"
       },
       {
         "component": "Text",
         "text": "**Album of the Day**",
-        "id": "c284"
+        "id": "c279"
       },
       {
         "component": "Text",
         "text": "A deeper dive on an album we love.",
-        "id": "c285"
+        "id": "c280"
       },
       {
         "component": "Text",
         "text": "View more albums",
-        "id": "c286"
+        "id": "c281"
       },
       {
         "component": "Button",
-        "child": "c286",
+        "child": "c281",
         "variant": "borderless",
         "action": {
           "event": {
@@ -2523,38 +2489,47 @@
             }
           }
         },
-        "id": "c287"
+        "id": "c282"
+      },
+      {
+        "component": "Row",
+        "children": [
+          "c280",
+          "c282"
+        ],
+        "justify": "start",
+        "align": "center",
+        "id": "c283"
       },
       {
         "component": "Column",
         "children": [
-          "c284",
-          "c285",
-          "c287"
+          "c279",
+          "c283"
         ],
-        "id": "c288"
+        "id": "c284"
       },
       {
         "component": "Image",
         "url": "https://f4.bcbits.com/img/a2068031160_2.jpg",
         "variant": "mediumFeature",
         "fit": "contain",
-        "id": "c289"
+        "id": "c285"
       },
       {
         "component": "Text",
         "text": "Electronic",
         "variant": "caption",
-        "id": "c290"
+        "id": "c286"
       },
       {
         "component": "Text",
         "text": "December 11, 2026 Justice, \u201cGrand Theft Auto VI: Original Score\u201d",
-        "id": "c291"
+        "id": "c287"
       },
       {
         "component": "Button",
-        "child": "c291",
+        "child": "c287",
         "variant": "borderless",
         "action": {
           "event": {
@@ -2564,22 +2539,22 @@
             }
           }
         },
-        "id": "c292"
+        "id": "c288"
       },
       {
         "component": "Text",
         "text": "The GTA VI score\u2019s most exciting moments find the French duo on the outer edges of their stylistic comfort zone.",
         "variant": "caption",
-        "id": "c293"
+        "id": "c289"
       },
       {
         "component": "Text",
         "text": "Written by Casey Jarman",
-        "id": "c294"
+        "id": "c290"
       },
       {
         "component": "Button",
-        "child": "c294",
+        "child": "c290",
         "variant": "borderless",
         "action": {
           "event": {
@@ -2589,40 +2564,42 @@
             }
           }
         },
-        "id": "c295"
+        "id": "c291"
       },
       {
-        "component": "Column",
+        "component": "Row",
         "children": [
+          "c285",
+          "c286",
+          "c288",
           "c289",
-          "c290",
-          "c292",
-          "c293",
-          "c295"
+          "c291"
         ],
-        "id": "c296"
+        "justify": "start",
+        "align": "center",
+        "id": "c292"
       },
       {
         "component": "Image",
         "url": "https://f4.bcbits.com/img/a1039462308_2.jpg",
         "variant": "mediumFeature",
         "fit": "contain",
-        "id": "c297"
+        "id": "c293"
       },
       {
         "component": "Text",
         "text": "Folk",
         "variant": "caption",
-        "id": "c298"
+        "id": "c294"
       },
       {
         "component": "Text",
         "text": "December 10, 2026 Shane Butler, \u201cHeavy Debt\u201d",
-        "id": "c299"
+        "id": "c295"
       },
       {
         "component": "Button",
-        "child": "c299",
+        "child": "c295",
         "variant": "borderless",
         "action": {
           "event": {
@@ -2632,22 +2609,22 @@
             }
           }
         },
-        "id": "c300"
+        "id": "c296"
       },
       {
         "component": "Text",
         "text": "On his first solo outing, the ex-Quilt member adds ambient minimalism and meditative drones to his swirling folk-rock and psychedelia.",
         "variant": "caption",
-        "id": "c301"
+        "id": "c297"
       },
       {
         "component": "Text",
         "text": "Written by Jim Allen",
-        "id": "c302"
+        "id": "c298"
       },
       {
         "component": "Button",
-        "child": "c302",
+        "child": "c298",
         "variant": "borderless",
         "action": {
           "event": {
@@ -2657,40 +2634,42 @@
             }
           }
         },
-        "id": "c303"
+        "id": "c299"
       },
       {
-        "component": "Column",
+        "component": "Row",
         "children": [
+          "c293",
+          "c294",
+          "c296",
           "c297",
-          "c298",
-          "c300",
-          "c301",
-          "c303"
+          "c299"
         ],
-        "id": "c304"
+        "justify": "start",
+        "align": "center",
+        "id": "c300"
       },
       {
         "component": "Image",
         "url": "https://f4.bcbits.com/img/a2488044148_2.jpg",
         "variant": "mediumFeature",
         "fit": "contain",
-        "id": "c305"
+        "id": "c301"
       },
       {
         "component": "Text",
         "text": "Hip-Hop/Rap",
         "variant": "caption",
-        "id": "c306"
+        "id": "c302"
       },
       {
         "component": "Text",
         "text": "December 9, 2026 PENPALS, \u201cPENP4LS\u201d",
-        "id": "c307"
+        "id": "c303"
       },
       {
         "component": "Button",
-        "child": "c307",
+        "child": "c303",
         "variant": "borderless",
         "action": {
           "event": {
@@ -2700,22 +2679,22 @@
             }
           }
         },
-        "id": "c308"
+        "id": "c304"
       },
       {
         "component": "Text",
         "text": "Dope bars, steady beats, kickback vibes: The New York hip-hop mainstays never miss.",
         "variant": "caption",
-        "id": "c309"
+        "id": "c305"
       },
       {
         "component": "Text",
         "text": "Written by Dylan Green",
-        "id": "c310"
+        "id": "c306"
       },
       {
         "component": "Button",
-        "child": "c310",
+        "child": "c306",
         "variant": "borderless",
         "action": {
           "event": {
@@ -2725,40 +2704,42 @@
             }
           }
         },
-        "id": "c311"
+        "id": "c307"
       },
       {
-        "component": "Column",
+        "component": "Row",
         "children": [
+          "c301",
+          "c302",
+          "c304",
           "c305",
-          "c306",
-          "c308",
-          "c309",
-          "c311"
+          "c307"
         ],
-        "id": "c312"
+        "justify": "start",
+        "align": "center",
+        "id": "c308"
       },
       {
         "component": "Image",
         "url": "https://f4.bcbits.com/img/a3095121181_2.jpg",
         "variant": "mediumFeature",
         "fit": "contain",
-        "id": "c313"
+        "id": "c309"
       },
       {
         "component": "Text",
         "text": "Electronic",
         "variant": "caption",
-        "id": "c314"
+        "id": "c310"
       },
       {
         "component": "Text",
         "text": "December 8, 2026 Scotch Rolex, \u201c\u5d29\u308c\u305f\u8a18\u9332 Kuzureta Kiroku\u201d",
-        "id": "c315"
+        "id": "c311"
       },
       {
         "component": "Button",
-        "child": "c315",
+        "child": "c311",
         "variant": "borderless",
         "action": {
           "event": {
@@ -2768,22 +2749,22 @@
             }
           }
         },
-        "id": "c316"
+        "id": "c312"
       },
       {
         "component": "Text",
         "text": "A dramatic departure for the typically irreverent producer, the album finds menace and majesty in its spartan arrangements.",
         "variant": "caption",
-        "id": "c317"
+        "id": "c313"
       },
       {
         "component": "Text",
         "text": "Written by Joseph Francis",
-        "id": "c318"
+        "id": "c314"
       },
       {
         "component": "Button",
-        "child": "c318",
+        "child": "c314",
         "variant": "borderless",
         "action": {
           "event": {
@@ -2793,40 +2774,42 @@
             }
           }
         },
-        "id": "c319"
+        "id": "c315"
       },
       {
-        "component": "Column",
+        "component": "Row",
         "children": [
+          "c309",
+          "c310",
+          "c312",
           "c313",
-          "c314",
-          "c316",
-          "c317",
-          "c319"
+          "c315"
         ],
-        "id": "c320"
+        "justify": "start",
+        "align": "center",
+        "id": "c316"
       },
       {
         "component": "Image",
         "url": "https://f4.bcbits.com/img/a1639906579_2.jpg",
         "variant": "mediumFeature",
         "fit": "contain",
-        "id": "c321"
+        "id": "c317"
       },
       {
         "component": "Text",
         "text": "Alternative",
         "variant": "caption",
-        "id": "c322"
+        "id": "c318"
       },
       {
         "component": "Text",
         "text": "December 4, 2026 Morphine, \u201cCocoon\u201d",
-        "id": "c323"
+        "id": "c319"
       },
       {
         "component": "Button",
-        "child": "c323",
+        "child": "c319",
         "variant": "borderless",
         "action": {
           "event": {
@@ -2836,22 +2819,22 @@
             }
           }
         },
-        "id": "c324"
+        "id": "c320"
       },
       {
         "component": "Text",
         "text": "Recorded in the late \u201990s and later shelved, this \"lost\" album is a long-awaited denouement in the Boston band's career.",
         "variant": "caption",
-        "id": "c325"
+        "id": "c321"
       },
       {
         "component": "Text",
         "text": "Written by Shaun Brady",
-        "id": "c326"
+        "id": "c322"
       },
       {
         "component": "Button",
-        "child": "c326",
+        "child": "c322",
         "variant": "borderless",
         "action": {
           "event": {
@@ -2861,40 +2844,42 @@
             }
           }
         },
-        "id": "c327"
+        "id": "c323"
       },
       {
-        "component": "Column",
+        "component": "Row",
         "children": [
+          "c317",
+          "c318",
+          "c320",
           "c321",
-          "c322",
-          "c324",
-          "c325",
-          "c327"
+          "c323"
         ],
-        "id": "c328"
+        "justify": "start",
+        "align": "center",
+        "id": "c324"
       },
       {
         "component": "Image",
         "url": "https://f4.bcbits.com/img/a0051682153_2.jpg",
         "variant": "mediumFeature",
         "fit": "contain",
-        "id": "c329"
+        "id": "c325"
       },
       {
         "component": "Text",
         "text": "Jazz",
         "variant": "caption",
-        "id": "c330"
+        "id": "c326"
       },
       {
         "component": "Text",
         "text": "December 3, 2026 Damon Locks & D-Composed, \u201cDawning\u201d",
-        "id": "c331"
+        "id": "c327"
       },
       {
         "component": "Button",
-        "child": "c331",
+        "child": "c327",
         "variant": "borderless",
         "action": {
           "event": {
@@ -2904,22 +2889,22 @@
             }
           }
         },
-        "id": "c332"
+        "id": "c328"
       },
       {
         "component": "Text",
         "text": "Damon Locks and D-Composed dismantle the traditional relationship between strings and samples, building something exhilarating in its place.",
         "variant": "caption",
-        "id": "c333"
+        "id": "c329"
       },
       {
         "component": "Text",
         "text": "Written by Harry Levin",
-        "id": "c334"
+        "id": "c330"
       },
       {
         "component": "Button",
-        "child": "c334",
+        "child": "c330",
         "variant": "borderless",
         "action": {
           "event": {
@@ -2929,40 +2914,42 @@
             }
           }
         },
-        "id": "c335"
+        "id": "c331"
       },
       {
-        "component": "Column",
+        "component": "Row",
         "children": [
+          "c325",
+          "c326",
+          "c328",
           "c329",
-          "c330",
-          "c332",
-          "c333",
-          "c335"
+          "c331"
         ],
-        "id": "c336"
+        "justify": "start",
+        "align": "center",
+        "id": "c332"
       },
       {
         "component": "Image",
         "url": "https://f4.bcbits.com/img/a3279719779_2.jpg",
         "variant": "mediumFeature",
         "fit": "contain",
-        "id": "c337"
+        "id": "c333"
       },
       {
         "component": "Text",
         "text": "World",
         "variant": "caption",
-        "id": "c338"
+        "id": "c334"
       },
       {
         "component": "Text",
         "text": "December 2, 2026 Various Artists, \u201cSound City Joburg: South Africa\u2019s Township Soul 1969-1981\u201d",
-        "id": "c339"
+        "id": "c335"
       },
       {
         "component": "Button",
-        "child": "c339",
+        "child": "c335",
         "variant": "borderless",
         "action": {
           "event": {
@@ -2972,22 +2959,22 @@
             }
           }
         },
-        "id": "c340"
+        "id": "c336"
       },
       {
         "component": "Text",
         "text": "Analog Africa celebrates the shape-shifting grooves\u2014and indomitable spirit\u2014of Johannesburg's townships under apartheid.",
         "variant": "caption",
-        "id": "c341"
+        "id": "c337"
       },
       {
         "component": "Text",
         "text": "Written by Megan Iacobini de Fazio",
-        "id": "c342"
+        "id": "c338"
       },
       {
         "component": "Button",
-        "child": "c342",
+        "child": "c338",
         "variant": "borderless",
         "action": {
           "event": {
@@ -2997,40 +2984,42 @@
             }
           }
         },
-        "id": "c343"
+        "id": "c339"
       },
       {
-        "component": "Column",
+        "component": "Row",
         "children": [
+          "c333",
+          "c334",
+          "c336",
           "c337",
-          "c338",
-          "c340",
-          "c341",
-          "c343"
+          "c339"
         ],
-        "id": "c344"
+        "justify": "start",
+        "align": "center",
+        "id": "c340"
       },
       {
         "component": "Image",
         "url": "https://f4.bcbits.com/img/a3955049455_2.jpg",
         "variant": "mediumFeature",
         "fit": "contain",
-        "id": "c345"
+        "id": "c341"
       },
       {
         "component": "Text",
         "text": "Experimental",
         "variant": "caption",
-        "id": "c346"
+        "id": "c342"
       },
       {
         "component": "Text",
         "text": "December 1, 2026 Anton Anishchanka, \u201cIM\u0160ARA\u201d",
-        "id": "c347"
+        "id": "c343"
       },
       {
         "component": "Button",
-        "child": "c347",
+        "child": "c343",
         "variant": "borderless",
         "action": {
           "event": {
@@ -3040,22 +3029,22 @@
             }
           }
         },
-        "id": "c348"
+        "id": "c344"
       },
       {
         "component": "Text",
         "text": "The Minsk-based sound artist weaves together experimental jazz, field recordings, and ethnography to explore the social significance of the Belarusian wetlands.",
         "variant": "caption",
-        "id": "c349"
+        "id": "c345"
       },
       {
         "component": "Text",
         "text": "Written by Michal Wieczorek",
-        "id": "c350"
+        "id": "c346"
       },
       {
         "component": "Button",
-        "child": "c350",
+        "child": "c346",
         "variant": "borderless",
         "action": {
           "event": {
@@ -3065,40 +3054,42 @@
             }
           }
         },
-        "id": "c351"
+        "id": "c347"
       },
       {
-        "component": "Column",
+        "component": "Row",
         "children": [
+          "c341",
+          "c342",
+          "c344",
           "c345",
-          "c346",
-          "c348",
-          "c349",
-          "c351"
+          "c347"
         ],
-        "id": "c352"
+        "justify": "start",
+        "align": "center",
+        "id": "c348"
       },
       {
         "component": "Image",
         "url": "https://f4.bcbits.com/img/a3189830201_2.jpg",
         "variant": "mediumFeature",
         "fit": "contain",
-        "id": "c353"
+        "id": "c349"
       },
       {
         "component": "Text",
         "text": "Alternative",
         "variant": "caption",
-        "id": "c354"
+        "id": "c350"
       },
       {
         "component": "Text",
         "text": "November 30, 2026 Saba Lou, \u201cNothing But Love\u201d",
-        "id": "c355"
+        "id": "c351"
       },
       {
         "component": "Button",
-        "child": "c355",
+        "child": "c351",
         "variant": "borderless",
         "action": {
           "event": {
@@ -3108,22 +3099,22 @@
             }
           }
         },
-        "id": "c356"
+        "id": "c352"
       },
       {
         "component": "Text",
         "text": "The Berlin-based artist summons flashes of early-2010s twee with quirky lyrics and a willingness to play.",
         "variant": "caption",
-        "id": "c357"
+        "id": "c353"
       },
       {
         "component": "Text",
         "text": "Written by Elle Carroll",
-        "id": "c358"
+        "id": "c354"
       },
       {
         "component": "Button",
-        "child": "c358",
+        "child": "c354",
         "variant": "borderless",
         "action": {
           "event": {
@@ -3133,40 +3124,42 @@
             }
           }
         },
-        "id": "c359"
+        "id": "c355"
       },
       {
-        "component": "Column",
+        "component": "Row",
         "children": [
+          "c349",
+          "c350",
+          "c352",
           "c353",
-          "c354",
-          "c356",
-          "c357",
-          "c359"
+          "c355"
         ],
-        "id": "c360"
+        "justify": "start",
+        "align": "center",
+        "id": "c356"
       },
       {
         "component": "Image",
         "url": "https://f4.bcbits.com/img/a1972141178_2.jpg",
         "variant": "mediumFeature",
         "fit": "contain",
-        "id": "c361"
+        "id": "c357"
       },
       {
         "component": "Text",
         "text": "Alternative",
         "variant": "caption",
-        "id": "c362"
+        "id": "c358"
       },
       {
         "component": "Text",
         "text": "November 25, 2026 Purple Pilgrims, \u201cGiven To The Night\u201d",
-        "id": "c363"
+        "id": "c359"
       },
       {
         "component": "Button",
-        "child": "c363",
+        "child": "c359",
         "variant": "borderless",
         "action": {
           "event": {
@@ -3176,22 +3169,22 @@
             }
           }
         },
-        "id": "c364"
+        "id": "c360"
       },
       {
         "component": "Text",
         "text": "A back-to-nature record from the NZ siblings results in mystic dream pop.",
         "variant": "caption",
-        "id": "c365"
+        "id": "c361"
       },
       {
         "component": "Text",
         "text": "Written by April Clare Welsh",
-        "id": "c366"
+        "id": "c362"
       },
       {
         "component": "Button",
-        "child": "c366",
+        "child": "c362",
         "variant": "borderless",
         "action": {
           "event": {
@@ -3201,67 +3194,69 @@
             }
           }
         },
-        "id": "c367"
+        "id": "c363"
       },
       {
-        "component": "Column",
+        "component": "Row",
         "children": [
+          "c357",
+          "c358",
+          "c360",
           "c361",
-          "c362",
-          "c364",
-          "c365",
-          "c367"
+          "c363"
         ],
-        "id": "c368"
+        "justify": "start",
+        "align": "center",
+        "id": "c364"
       },
       {
         "component": "List",
         "children": [
-          "c296",
-          "c304",
-          "c312",
-          "c320",
-          "c328",
-          "c336",
-          "c344",
-          "c352",
-          "c360",
-          "c368"
+          "c292",
+          "c300",
+          "c308",
+          "c316",
+          "c324",
+          "c332",
+          "c340",
+          "c348",
+          "c356",
+          "c364"
         ],
         "direction": "horizontal",
         "align": "start",
-        "id": "c369"
+        "id": "c365"
       },
       {
         "component": "Column",
         "children": [
-          "c288",
-          "c369"
+          "c284",
+          "c365"
         ],
-        "id": "c370"
+        "id": "c366"
       },
       {
         "component": "Text",
         "text": "**Get the best of Bandcamp Daily**",
-        "id": "c371"
+        "id": "c367"
       },
       {
         "component": "Text",
         "text": "Delivered every Friday.",
-        "id": "c372"
+        "id": "c368"
       },
       {
         "component": "Column",
         "children": [
-          "c371",
-          "c372"
+          "c367",
+          "c368"
         ],
-        "id": "c373"
+        "id": "c369"
       },
       {
         "component": "Text",
         "text": "Email address",
-        "id": "c374"
+        "id": "c370"
       },
       {
         "value": {
@@ -3269,16 +3264,16 @@
         },
         "component": "TextField",
         "label": "Email address",
-        "id": "c375"
+        "id": "c371"
       },
       {
         "component": "Text",
         "text": "Sign up",
-        "id": "c376"
+        "id": "c372"
       },
       {
         "component": "Button",
-        "child": "c376",
+        "child": "c372",
         "action": {
           "event": {
             "name": "activate",
@@ -3287,51 +3282,60 @@
             }
           }
         },
-        "id": "c377"
-      },
-      {
-        "component": "Column",
-        "children": [
-          "c374",
-          "c375",
-          "c377"
-        ],
-        "id": "c378"
-      },
-      {
-        "component": "Column",
-        "children": [
-          "c373",
-          "c378"
-        ],
-        "id": "c379"
+        "id": "c373"
       },
       {
         "component": "Column",
         "children": [
           "c370",
-          "c379"
+          "c371",
+          "c373"
         ],
-        "id": "c380"
+        "id": "c374"
+      },
+      {
+        "component": "Column",
+        "children": [
+          "c369",
+          "c374"
+        ],
+        "id": "c375"
+      },
+      {
+        "component": "Row",
+        "children": [
+          "c366",
+          "c375"
+        ],
+        "justify": "start",
+        "align": "center",
+        "id": "c376"
+      },
+      {
+        "component": "Column",
+        "children": [
+          "c376"
+        ],
+        "id": "c377"
       },
       {
         "component": "Text",
         "text": "**Discover music by genre and location**",
-        "id": "c381"
+        "id": "c378"
       },
       {
         "component": "Text",
         "text": "Dig into genres, sub-genres and scenes from around the world.",
-        "id": "c382"
+        "id": "c379"
       },
       {
         "component": "Text",
         "text": "Explore more genres",
-        "id": "c383"
+        "id": "c380"
       },
       {
         "component": "Button",
-        "child": "c383",
+        "child": "c380",
         "variant": "borderless",
         "action": {
           "event": {
@@ -3341,25 +3345,34 @@
             }
           }
         },
-        "id": "c384"
+        "id": "c381"
+      },
+      {
+        "component": "Row",
+        "children": [
+          "c379",
+          "c381"
+        ],
+        "justify": "start",
+        "align": "center",
+        "id": "c382"
       },
       {
         "component": "Column",
         "children": [
-          "c381",
-          "c382",
-          "c384"
+          "c378",
+          "c382"
         ],
-        "id": "c385"
+        "id": "c383"
       },
       {
         "component": "Text",
         "text": "electronic",
-        "id": "c386"
+        "id": "c384"
       },
       {
         "component": "Button",
-        "child": "c386",
+        "child": "c384",
         "variant": "borderless",
         "action": {
           "event": {
@@ -3369,21 +3382,21 @@
             }
           }
         },
-        "id": "c387"
+        "id": "c385"
       },
       {
         "component": "Card",
-        "child": "c387",
-        "id": "c388"
+        "child": "c385",
+        "id": "c386"
       },
       {
         "component": "Text",
         "text": "experimental",
-        "id": "c389"
+        "id": "c387"
       },
       {
         "component": "Button",
-        "child": "c389",
+        "child": "c387",
         "variant": "borderless",
         "action": {
           "event": {
@@ -3393,21 +3406,21 @@
             }
           }
         },
-        "id": "c390"
+        "id": "c388"
       },
       {
         "component": "Card",
-        "child": "c390",
-        "id": "c391"
+        "child": "c388",
+        "id": "c389"
       },
       {
         "component": "Text",
         "text": "alternative",
-        "id": "c392"
+        "id": "c390"
       },
       {
         "component": "Button",
-        "child": "c392",
+        "child": "c390",
         "variant": "borderless",
         "action": {
           "event": {
@@ -3417,21 +3430,21 @@
             }
           }
         },
-        "id": "c393"
+        "id": "c391"
       },
       {
         "component": "Card",
-        "child": "c393",
-        "id": "c394"
+        "child": "c391",
+        "id": "c392"
       },
       {
         "component": "Text",
         "text": "rock",
-        "id": "c395"
+        "id": "c393"
       },
       {
         "component": "Button",
-        "child": "c395",
+        "child": "c393",
         "variant": "borderless",
         "action": {
           "event": {
@@ -3441,21 +3454,21 @@
             }
           }
         },
-        "id": "c396"
+        "id": "c394"
       },
       {
         "component": "Card",
-        "child": "c396",
-        "id": "c397"
+        "child": "c394",
+        "id": "c395"
       },
       {
         "component": "Text",
         "text": "ambient",
-        "id": "c398"
+        "id": "c396"
       },
       {
         "component": "Button",
-        "child": "c398",
+        "child": "c396",
         "variant": "borderless",
         "action": {
           "event": {
@@ -3465,21 +3478,21 @@
             }
           }
         },
-        "id": "c399"
+        "id": "c397"
       },
       {
         "component": "Card",
-        "child": "c399",
-        "id": "c400"
+        "child": "c397",
+        "id": "c398"
       },
       {
         "component": "Text",
         "text": "hip-hop/rap",
-        "id": "c401"
+        "id": "c399"
       },
       {
         "component": "Button",
-        "child": "c401",
+        "child": "c399",
         "variant": "borderless",
         "action": {
           "event": {
@@ -3489,21 +3502,21 @@
             }
           }
         },
-        "id": "c402"
+        "id": "c400"
       },
       {
         "component": "Card",
-        "child": "c402",
-        "id": "c403"
+        "child": "c400",
+        "id": "c401"
       },
       {
         "component": "Text",
         "text": "metal",
-        "id": "c404"
+        "id": "c402"
       },
       {
         "component": "Button",
-        "child": "c404",
+        "child": "c402",
         "variant": "borderless",
         "action": {
           "event": {
@@ -3513,21 +3526,21 @@
             }
           }
         },
-        "id": "c405"
+        "id": "c403"
       },
       {
         "component": "Card",
-        "child": "c405",
-        "id": "c406"
+        "child": "c403",
+        "id": "c404"
       },
       {
         "component": "Text",
         "text": "punk",
-        "id": "c407"
+        "id": "c405"
       },
       {
         "component": "Button",
-        "child": "c407",
+        "child": "c405",
         "variant": "borderless",
         "action": {
           "event": {
@@ -3537,21 +3550,21 @@
             }
           }
         },
-        "id": "c408"
+        "id": "c406"
       },
       {
         "component": "Card",
-        "child": "c408",
-        "id": "c409"
+        "child": "c406",
+        "id": "c407"
       },
       {
         "component": "Text",
         "text": "techno",
-        "id": "c410"
+        "id": "c408"
       },
       {
         "component": "Button",
-        "child": "c410",
+        "child": "c408",
         "variant": "borderless",
         "action": {
           "event": {
@@ -3561,21 +3574,21 @@
             }
           }
         },
-        "id": "c411"
+        "id": "c409"
       },
       {
         "component": "Card",
-        "child": "c411",
-        "id": "c412"
+        "child": "c409",
+        "id": "c410"
       },
       {
         "component": "Text",
         "text": "noise",
-        "id": "c413"
+        "id": "c411"
       },
       {
         "component": "Button",
-        "child": "c413",
+        "child": "c411",
         "variant": "borderless",
         "action": {
           "event": {
@@ -3585,21 +3598,21 @@
             }
           }
         },
-        "id": "c414"
+        "id": "c412"
       },
       {
         "component": "Card",
-        "child": "c414",
-        "id": "c415"
+        "child": "c412",
+        "id": "c413"
       },
       {
         "component": "Text",
         "text": "indie",
-        "id": "c416"
+        "id": "c414"
       },
       {
         "component": "Button",
-        "child": "c416",
+        "child": "c414",
         "variant": "borderless",
         "action": {
           "event": {
@@ -3609,21 +3622,21 @@
             }
           }
         },
-        "id": "c417"
+        "id": "c415"
       },
       {
         "component": "Card",
-        "child": "c417",
-        "id": "c418"
+        "child": "c415",
+        "id": "c416"
       },
       {
         "component": "Text",
         "text": "jazz",
-        "id": "c419"
+        "id": "c417"
       },
       {
         "component": "Button",
-        "child": "c419",
+        "child": "c417",
         "variant": "borderless",
         "action": {
           "event": {
@@ -3633,21 +3646,21 @@
             }
           }
         },
-        "id": "c420"
+        "id": "c418"
       },
       {
         "component": "Card",
-        "child": "c420",
-        "id": "c421"
+        "child": "c418",
+        "id": "c419"
       },
       {
         "component": "Text",
         "text": "instrumental",
-        "id": "c422"
+        "id": "c420"
       },
       {
         "component": "Button",
-        "child": "c422",
+        "child": "c420",
         "variant": "borderless",
         "action": {
           "event": {
@@ -3657,21 +3670,21 @@
             }
           }
         },
-        "id": "c423"
+        "id": "c421"
       },
       {
         "component": "Card",
-        "child": "c423",
-        "id": "c424"
+        "child": "c421",
+        "id": "c422"
       },
       {
         "component": "Text",
         "text": "folk",
-        "id": "c425"
+        "id": "c423"
       },
       {
         "component": "Button",
-        "child": "c425",
+        "child": "c423",
         "variant": "borderless",
         "action": {
           "event": {
@@ -3681,21 +3694,21 @@
             }
           }
         },
-        "id": "c426"
+        "id": "c424"
       },
       {
         "component": "Card",
-        "child": "c426",
-        "id": "c427"
+        "child": "c424",
+        "id": "c425"
       },
       {
         "component": "Text",
         "text": "pop",
-        "id": "c428"
+        "id": "c426"
       },
       {
         "component": "Button",
-        "child": "c428",
+        "child": "c426",
         "variant": "borderless",
         "action": {
           "event": {
@@ -3705,21 +3718,21 @@
             }
           }
         },
-        "id": "c429"
+        "id": "c427"
       },
       {
         "component": "Card",
-        "child": "c429",
-        "id": "c430"
+        "child": "c427",
+        "id": "c428"
       },
       {
         "component": "Text",
         "text": "techno",
-        "id": "c431"
+        "id": "c429"
       },
       {
         "component": "Button",
-        "child": "c431",
+        "child": "c429",
         "variant": "borderless",
         "action": {
           "event": {
@@ -3729,21 +3742,21 @@
             }
           }
         },
-        "id": "c432"
+        "id": "c430"
       },
       {
         "component": "Card",
-        "child": "c432",
-        "id": "c433"
+        "child": "c430",
+        "id": "c431"
       },
       {
         "component": "Text",
         "text": "funk",
-        "id": "c434"
+        "id": "c432"
       },
       {
         "component": "Button",
-        "child": "c434",
+        "child": "c432",
         "variant": "borderless",
         "action": {
           "event": {
@@ -3753,21 +3766,21 @@
             }
           }
         },
-        "id": "c435"
+        "id": "c433"
       },
       {
         "component": "Card",
-        "child": "c435",
-        "id": "c436"
+        "child": "c433",
+        "id": "c434"
       },
       {
         "component": "Text",
         "text": "post-rock",
-        "id": "c437"
+        "id": "c435"
       },
       {
         "component": "Button",
-        "child": "c437",
+        "child": "c435",
         "variant": "borderless",
         "action": {
           "event": {
@@ -3777,47 +3790,47 @@
             }
           }
         },
-        "id": "c438"
+        "id": "c436"
       },
       {
         "component": "Card",
-        "child": "c438",
-        "id": "c439"
+        "child": "c436",
+        "id": "c437"
       },
       {
         "component": "List",
         "children": [
-          "c388",
-          "c391",
-          "c394",
-          "c397",
-          "c400",
-          "c403",
-          "c406",
-          "c409",
-          "c412",
-          "c415",
-          "c418",
-          "c421",
-          "c424",
-          "c427",
-          "c430",
-          "c433",
-          "c436",
-          "c439"
+          "c386",
+          "c389",
+          "c392",
+          "c395",
+          "c398",
+          "c401",
+          "c404",
+          "c407",
+          "c410",
+          "c413",
+          "c416",
+          "c419",
+          "c422",
+          "c425",
+          "c428",
+          "c431",
+          "c434",
+          "c437"
         ],
         "direction": "horizontal",
         "align": "start",
-        "id": "c440"
+        "id": "c438"
       },
       {
         "component": "Text",
         "text": "house",
-        "id": "c441"
+        "id": "c439"
       },
       {
         "component": "Button",
-        "child": "c441",
+        "child": "c439",
         "variant": "borderless",
         "action": {
           "event": {
@@ -3827,21 +3840,21 @@
             }
           }
         },
-        "id": "c442"
+        "id": "c440"
       },
       {
         "component": "Card",
-        "child": "c442",
-        "id": "c443"
+        "child": "c440",
+        "id": "c441"
       },
       {
         "component": "Text",
         "text": "lo-fi",
-        "id": "c444"
+        "id": "c442"
       },
       {
         "component": "Button",
-        "child": "c444",
+        "child": "c442",
         "variant": "borderless",
         "action": {
           "event": {
@@ -3851,21 +3864,21 @@
             }
           }
         },
-        "id": "c445"
+        "id": "c443"
       },
       {
         "component": "Card",
-        "child": "c445",
-        "id": "c446"
+        "child": "c443",
+        "id": "c444"
       },
       {
         "component": "Text",
         "text": "indie pop",
-        "id": "c447"
+        "id": "c445"
       },
       {
         "component": "Button",
-        "child": "c447",
+        "child": "c445",
         "variant": "borderless",
         "action": {
           "event": {
@@ -3875,21 +3888,21 @@
             }
           }
         },
-        "id": "c448"
+        "id": "c446"
       },
       {
         "component": "Card",
-        "child": "c448",
-        "id": "c449"
+        "child": "c446",
+        "id": "c447"
       },
       {
         "component": "Text",
         "text": "shoegaze",
-        "id": "c450"
+        "id": "c448"
       },
       {
         "component": "Button",
-        "child": "c450",
+        "child": "c448",
         "variant": "borderless",
         "action": {
           "event": {
@@ -3899,21 +3912,21 @@
             }
           }
         },
-        "id": "c451"
+        "id": "c449"
       },
       {
         "component": "Card",
-        "child": "c451",
-        "id": "c452"
+        "child": "c449",
+        "id": "c450"
       },
       {
         "component": "Text",
         "text": "synthwave",
-        "id": "c453"
+        "id": "c451"
       },
       {
         "component": "Button",
-        "child": "c453",
+        "child": "c451",
         "variant": "borderless",
         "action": {
           "event": {
@@ -3923,21 +3936,21 @@
             }
           }
         },
-        "id": "c454"
+        "id": "c452"
       },
       {
         "component": "Card",
-        "child": "c454",
-        "id": "c455"
+        "child": "c452",
+        "id": "c453"
       },
       {
         "component": "Text",
         "text": "underground hip hop",
-        "id": "c456"
+        "id": "c454"
       },
       {
         "component": "Button",
-        "child": "c456",
+        "child": "c454",
         "variant": "borderless",
         "action": {
           "event": {
@@ -3947,21 +3960,21 @@
             }
           }
         },
-        "id": "c457"
+        "id": "c455"
       },
       {
         "component": "Card",
-        "child": "c457",
-        "id": "c458"
+        "child": "c455",
+        "id": "c456"
       },
       {
         "component": "Text",
         "text": "dream pop",
-        "id": "c459"
+        "id": "c457"
       },
       {
         "component": "Button",
-        "child": "c459",
+        "child": "c457",
         "variant": "borderless",
         "action": {
           "event": {
@@ -3971,21 +3984,21 @@
             }
           }
         },
-        "id": "c460"
+        "id": "c458"
       },
       {
         "component": "Card",
-        "child": "c460",
-        "id": "c461"
+        "child": "c458",
+        "id": "c459"
       },
       {
         "component": "Text",
         "text": "breakcore",
-        "id": "c462"
+        "id": "c460"
       },
       {
         "component": "Button",
-        "child": "c462",
+        "child": "c460",
         "variant": "borderless",
         "action": {
           "event": {
@@ -3995,21 +4008,21 @@
             }
           }
         },
-        "id": "c463"
+        "id": "c461"
       },
       {
         "component": "Card",
-        "child": "c463",
-        "id": "c464"
+        "child": "c461",
+        "id": "c462"
       },
       {
         "component": "Text",
         "text": "bedroom pop",
-        "id": "c465"
+        "id": "c463"
       },
       {
         "component": "Button",
-        "child": "c465",
+        "child": "c463",
         "variant": "borderless",
         "action": {
           "event": {
@@ -4019,21 +4032,21 @@
             }
           }
         },
-        "id": "c466"
+        "id": "c464"
       },
       {
         "component": "Card",
-        "child": "c466",
-        "id": "c467"
+        "child": "c464",
+        "id": "c465"
       },
       {
         "component": "Text",
         "text": "ambient + field recordings",
-        "id": "c468"
+        "id": "c466"
       },
       {
         "component": "Button",
-        "child": "c468",
+        "child": "c466",
         "variant": "borderless",
         "action": {
           "event": {
@@ -4043,21 +4056,21 @@
             }
           }
         },
-        "id": "c469"
+        "id": "c467"
       },
       {
         "component": "Card",
-        "child": "c469",
-        "id": "c470"
+        "child": "c467",
+        "id": "c468"
       },
       {
         "component": "Text",
         "text": "beat tape",
-        "id": "c471"
+        "id": "c469"
       },
       {
         "component": "Button",
-        "child": "c471",
+        "child": "c469",
         "variant": "borderless",
         "action": {
           "event": {
@@ -4067,21 +4080,21 @@
             }
           }
         },
-        "id": "c472"
+        "id": "c470"
       },
       {
         "component": "Card",
-        "child": "c472",
-        "id": "c473"
+        "child": "c470",
+        "id": "c471"
       },
       {
         "component": "Text",
         "text": "afrobeats",
-        "id": "c474"
+        "id": "c472"
       },
       {
         "component": "Button",
-        "child": "c474",
+        "child": "c472",
         "variant": "borderless",
         "action": {
           "event": {
@@ -4091,21 +4104,21 @@
             }
           }
         },
-        "id": "c475"
+        "id": "c473"
       },
       {
         "component": "Card",
-        "child": "c475",
-        "id": "c476"
+        "child": "c473",
+        "id": "c474"
       },
       {
         "component": "Text",
         "text": "future funk",
-        "id": "c477"
+        "id": "c475"
       },
       {
         "component": "Button",
-        "child": "c477",
+        "child": "c475",
         "variant": "borderless",
         "action": {
           "event": {
@@ -4115,21 +4128,21 @@
             }
           }
         },
-        "id": "c478"
+        "id": "c476"
       },
       {
         "component": "Card",
-        "child": "c478",
-        "id": "c479"
+        "child": "c476",
+        "id": "c477"
       },
       {
         "component": "Text",
         "text": "broken beat",
-        "id": "c480"
+        "id": "c478"
       },
       {
         "component": "Button",
-        "child": "c480",
+        "child": "c478",
         "variant": "borderless",
         "action": {
           "event": {
@@ -4139,43 +4152,43 @@
             }
           }
         },
-        "id": "c481"
+        "id": "c479"
       },
       {
         "component": "Card",
-        "child": "c481",
-        "id": "c482"
+        "child": "c479",
+        "id": "c480"
       },
       {
         "component": "List",
         "children": [
-          "c443",
-          "c446",
-          "c449",
-          "c452",
-          "c455",
-          "c458",
-          "c461",
-          "c464",
-          "c467",
-          "c470",
-          "c473",
-          "c476",
-          "c479",
-          "c482"
+          "c441",
+          "c444",
+          "c447",
+          "c450",
+          "c453",
+          "c456",
+          "c459",
+          "c462",
+          "c465",
+          "c468",
+          "c471",
+          "c474",
+          "c477",
+          "c480"
         ],
         "direction": "horizontal",
         "align": "start",
-        "id": "c483"
+        "id": "c481"
       },
       {
         "component": "Text",
         "text": "Los Angeles",
-        "id": "c484"
+        "id": "c482"
       },
       {
         "component": "Button",
-        "child": "c484",
+        "child": "c482",
         "variant": "borderless",
         "action": {
           "event": {
@@ -4185,21 +4198,21 @@
             }
           }
         },
-        "id": "c485"
+        "id": "c483"
       },
       {
         "component": "Card",
-        "child": "c485",
-        "id": "c486"
+        "child": "c483",
+        "id": "c484"
       },
       {
         "component": "Text",
         "text": "Berlin",
-        "id": "c487"
+        "id": "c485"
       },
       {
         "component": "Button",
-        "child": "c487",
+        "child": "c485",
         "variant": "borderless",
         "action": {
           "event": {
@@ -4209,21 +4222,21 @@
             }
           }
         },
-        "id": "c488"
+        "id": "c486"
       },
       {
         "component": "Card",
-        "child": "c488",
-        "id": "c489"
+        "child": "c486",
+        "id": "c487"
       },
       {
         "component": "Text",
         "text": "Paris",
-        "id": "c490"
+        "id": "c488"
       },
       {
         "component": "Button",
-        "child": "c490",
+        "child": "c488",
         "variant": "borderless",
         "action": {
           "event": {
@@ -4233,21 +4246,21 @@
             }
           }
         },
-        "id": "c491"
+        "id": "c489"
       },
       {
         "component": "Card",
-        "child": "c491",
-        "id": "c492"
+        "child": "c489",
+        "id": "c490"
       },
       {
         "component": "Text",
         "text": "Tokyo",
-        "id": "c493"
+        "id": "c491"
       },
       {
         "component": "Button",
-        "child": "c493",
+        "child": "c491",
         "variant": "borderless",
         "action": {
           "event": {
@@ -4257,21 +4270,21 @@
             }
           }
         },
-        "id": "c494"
+        "id": "c492"
       },
       {
         "component": "Card",
-        "child": "c494",
-        "id": "c495"
+        "child": "c492",
+        "id": "c493"
       },
       {
         "component": "Text",
         "text": "San Francisco",
-        "id": "c496"
+        "id": "c494"
       },
       {
         "component": "Button",
-        "child": "c496",
+        "child": "c494",
         "variant": "borderless",
         "action": {
           "event": {
@@ -4281,21 +4294,21 @@
             }
           }
         },
-        "id": "c497"
+        "id": "c495"
       },
       {
         "component": "Card",
-        "child": "c497",
-        "id": "c498"
+        "child": "c495",
+        "id": "c496"
       },
       {
         "component": "Text",
         "text": "Detroit",
-        "id": "c499"
+        "id": "c497"
       },
       {
         "component": "Button",
-        "child": "c499",
+        "child": "c497",
         "variant": "borderless",
         "action": {
           "event": {
@@ -4305,21 +4318,21 @@
             }
           }
         },
-        "id": "c500"
+        "id": "c498"
       },
       {
         "component": "Card",
-        "child": "c500",
-        "id": "c501"
+        "child": "c498",
+        "id": "c499"
       },
       {
         "component": "Text",
         "text": "S\u00e3o Paulo",
-        "id": "c502"
+        "id": "c500"
       },
       {
         "component": "Button",
-        "child": "c502",
+        "child": "c500",
         "variant": "borderless",
         "action": {
           "event": {
@@ -4329,21 +4342,21 @@
             }
           }
         },
-        "id": "c503"
+        "id": "c501"
       },
       {
         "component": "Card",
-        "child": "c503",
-        "id": "c504"
+        "child": "c501",
+        "id": "c502"
       },
       {
         "component": "Text",
         "text": "Hamburg",
-        "id": "c505"
+        "id": "c503"
       },
       {
         "component": "Button",
-        "child": "c505",
+        "child": "c503",
         "variant": "borderless",
         "action": {
           "event": {
@@ -4353,21 +4366,21 @@
             }
           }
         },
-        "id": "c506"
+        "id": "c504"
       },
       {
         "component": "Card",
-        "child": "c506",
-        "id": "c507"
+        "child": "c504",
+        "id": "c505"
       },
       {
         "component": "Text",
         "text": "Lisbon",
-        "id": "c508"
+        "id": "c506"
       },
       {
         "component": "Button",
-        "child": "c508",
+        "child": "c506",
         "variant": "borderless",
         "action": {
           "event": {
@@ -4377,21 +4390,21 @@
             }
           }
         },
-        "id": "c509"
+        "id": "c507"
       },
       {
         "component": "Card",
-        "child": "c509",
-        "id": "c510"
+        "child": "c507",
+        "id": "c508"
       },
       {
         "component": "Text",
         "text": "Singapore",
-        "id": "c511"
+        "id": "c509"
       },
       {
         "component": "Button",
-        "child": "c511",
+        "child": "c509",
         "variant": "borderless",
         "action": {
           "event": {
@@ -4401,21 +4414,21 @@
             }
           }
         },
-        "id": "c512"
+        "id": "c510"
       },
       {
         "component": "Card",
-        "child": "c512",
-        "id": "c513"
+        "child": "c510",
+        "id": "c511"
       },
       {
         "component": "Text",
         "text": "Buenos Aires",
-        "id": "c514"
+        "id": "c512"
       },
       {
         "component": "Button",
-        "child": "c514",
+        "child": "c512",
         "variant": "borderless",
         "action": {
           "event": {
@@ -4425,21 +4438,21 @@
             }
           }
         },
-        "id": "c515"
+        "id": "c513"
       },
       {
         "component": "Card",
-        "child": "c515",
-        "id": "c516"
+        "child": "c513",
+        "id": "c514"
       },
       {
         "component": "Text",
         "text": "Barcelona",
-        "id": "c517"
+        "id": "c515"
       },
       {
         "component": "Button",
-        "child": "c517",
+        "child": "c515",
         "variant": "borderless",
         "action": {
           "event": {
@@ -4449,21 +4462,21 @@
             }
           }
         },
-        "id": "c518"
+        "id": "c516"
       },
       {
         "component": "Card",
-        "child": "c518",
-        "id": "c519"
+        "child": "c516",
+        "id": "c517"
       },
       {
         "component": "Text",
         "text": "Vietnam",
-        "id": "c520"
+        "id": "c518"
       },
       {
         "component": "Button",
-        "child": "c520",
+        "child": "c518",
         "variant": "borderless",
         "action": {
           "event": {
@@ -4473,21 +4486,21 @@
             }
           }
         },
-        "id": "c521"
+        "id": "c519"
       },
       {
         "component": "Card",
-        "child": "c521",
-        "id": "c522"
+        "child": "c519",
+        "id": "c520"
       },
       {
         "component": "Text",
         "text": "Mexico City",
-        "id": "c523"
+        "id": "c521"
       },
       {
         "component": "Button",
-        "child": "c523",
+        "child": "c521",
         "variant": "borderless",
         "action": {
           "event": {
@@ -4497,21 +4510,21 @@
             }
           }
         },
-        "id": "c524"
+        "id": "c522"
       },
       {
         "component": "Card",
-        "child": "c524",
-        "id": "c525"
+        "child": "c522",
+        "id": "c523"
       },
       {
         "component": "Text",
         "text": "Lima",
-        "id": "c526"
+        "id": "c524"
       },
       {
         "component": "Button",
-        "child": "c526",
+        "child": "c524",
         "variant": "borderless",
         "action": {
           "event": {
@@ -4521,21 +4534,21 @@
             }
           }
         },
-        "id": "c527"
+        "id": "c525"
       },
       {
         "component": "Card",
-        "child": "c527",
-        "id": "c528"
+        "child": "c525",
+        "id": "c526"
       },
       {
         "component": "Text",
         "text": "Egypt",
-        "id": "c529"
+        "id": "c527"
       },
       {
         "component": "Button",
-        "child": "c529",
+        "child": "c527",
         "variant": "borderless",
         "action": {
           "event": {
@@ -4545,67 +4558,76 @@
             }
           }
         },
-        "id": "c530"
+        "id": "c528"
       },
       {
         "component": "Card",
-        "child": "c530",
-        "id": "c531"
+        "child": "c528",
+        "id": "c529"
       },
       {
         "component": "List",
         "children": [
-          "c486",
-          "c489",
-          "c492",
-          "c495",
-          "c498",
-          "c501",
-          "c504",
-          "c507",
-          "c510",
-          "c513",
-          "c516",
-          "c519",
-          "c522",
-          "c525",
-          "c528",
-          "c531"
+          "c484",
+          "c487",
+          "c490",
+          "c493",
+          "c496",
+          "c499",
+          "c502",
+          "c505",
+          "c508",
+          "c511",
+          "c514",
+          "c517",
+          "c520",
+          "c523",
+          "c526",
+          "c529"
         ],
         "direction": "horizontal",
         "align": "start",
-        "id": "c532"
+        "id": "c530"
+      },
+      {
+        "component": "Row",
+        "children": [
+          "c438",
+          "c481",
+          "c530"
+        ],
+        "justify": "start",
+        "align": "center",
+        "id": "c531"
       },
       {
         "component": "Column",
         "children": [
-          "c385",
-          "c440",
-          "c483",
-          "c532"
+          "c383",
+          "c531"
         ],
-        "id": "c533"
+        "id": "c532"
       },
       {
         "component": "Text",
         "text": "**Discover merch**",
-        "id": "c534"
+        "id": "c533"
       },
       {
         "component": "Column",
         "children": [
-          "c534"
+          "c533"
         ],
-        "id": "c535"
+        "id": "c534"
       },
       {
         "component": "Text",
         "text": "Vinyl",
-        "id": "c536"
+        "id": "c535"
       },
       {
         "component": "Button",
-        "child": "c536",
+        "child": "c535",
         "variant": "borderless",
         "action": {
           "event": {
@@ -4615,16 +4637,16 @@
             }
           }
         },
-        "id": "c537"
+        "id": "c536"
       },
       {
         "component": "Text",
         "text": "CDs",
-        "id": "c538"
+        "id": "c537"
       },
       {
         "component": "Button",
-        "child": "c538",
+        "child": "c537",
         "variant": "borderless",
         "action": {
           "event": {
@@ -4634,16 +4656,16 @@
             }
           }
         },
-        "id": "c539"
+        "id": "c538"
       },
       {
         "component": "Text",
         "text": "Cassettes",
-        "id": "c540"
+        "id": "c539"
       },
       {
         "component": "Button",
-        "child": "c540",
+        "child": "c539",
         "variant": "borderless",
         "action": {
           "event": {
@@ -4653,16 +4675,16 @@
             }
           }
         },
-        "id": "c541"
+        "id": "c540"
       },
       {
         "component": "Text",
         "text": "T-Shirts",
-        "id": "c542"
+        "id": "c541"
       },
       {
         "component": "Button",
-        "child": "c542",
+        "child": "c541",
         "variant": "borderless",
         "action": {
           "event": {
@@ -4672,46 +4694,46 @@
             }
           }
         },
-        "id": "c543"
+        "id": "c542"
       },
       {
         "component": "List",
         "children": [
-          "c537",
-          "c539",
-          "c541",
-          "c543"
+          "c536",
+          "c538",
+          "c540",
+          "c542"
         ],
         "direction": "horizontal",
         "align": "start",
-        "id": "c544"
+        "id": "c543"
       },
       {
         "component": "Column",
         "children": [
-          "c535",
-          "c544"
+          "c534",
+          "c543"
         ],
-        "id": "c545"
+        "id": "c544"
       },
       {
         "component": "Text",
         "text": "**Upcoming Listening Parties**",
-        "id": "c546"
+        "id": "c545"
       },
       {
         "component": "Text",
         "text": "Catch an artist\u2019s Listening Party to celebrate their latest release.",
-        "id": "c547"
+        "id": "c546"
       },
       {
         "component": "Text",
         "text": "View more events",
-        "id": "c548"
+        "id": "c547"
       },
       {
         "component": "Button",
-        "child": "c548",
+        "child": "c547",
         "variant": "borderless",
         "action": {
           "event": {
@@ -4721,13 +4743,22 @@
             }
           }
         },
+        "id": "c548"
+      },
+      {
+        "component": "Row",
+        "children": [
+          "c546",
+          "c548"
+        ],
+        "justify": "start",
+        "align": "center",
         "id": "c549"
       },
       {
         "component": "Column",
         "children": [
-          "c546",
-          "c547",
+          "c545",
           "c549"
         ],
         "id": "c550"
@@ -5241,15 +5272,15 @@
       {
         "component": "Column",
         "children": [
-          "c36",
-          "c98",
-          "c116",
-          "c183",
-          "c232",
-          "c283",
-          "c380",
-          "c533",
-          "c545",
+          "c38",
+          "c85",
+          "c105",
+          "c174",
+          "c226",
+          "c278",
+          "c377",
+          "c532",
+          "c544",
           "c612"
         ],
         "id": "c613"
@@ -5405,27 +5436,31 @@
         "id": "c632"
       },
       {
-        "component": "Text",
-        "text": "About",
+        "component": "Row",
+        "children": [
+          "c628",
+          "c630",
+          "c632"
+        ],
+        "justify": "start",
+        "align": "center",
         "id": "c633"
       },
       {
-        "component": "Button",
-        "child": "c633",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "https://bandcamp.com/about?from=footer"
-            }
-          }
-        },
+        "component": "Row",
+        "children": [
+          "c619",
+          "c626",
+          "c627",
+          "c633"
+        ],
+        "justify": "start",
+        "align": "center",
         "id": "c634"
       },
       {
         "component": "Text",
-        "text": "Buttons/Logos",
+        "text": "About",
         "id": "c635"
       },
       {
@@ -5436,7 +5471,7 @@
           "event": {
             "name": "navigate",
             "context": {
-              "href": "https://bandcamp.com/buttons?from=footer"
+              "href": "https://bandcamp.com/about?from=footer"
             }
           }
         },
@@ -5444,7 +5479,7 @@
       },
       {
         "component": "Text",
-        "text": "Bandcamp Daily",
+        "text": "Buttons/Logos",
         "id": "c637"
       },
       {
@@ -5455,7 +5490,7 @@
           "event": {
             "name": "navigate",
             "context": {
-              "href": "https://daily.bandcamp.com/?from=footer"
+              "href": "https://bandcamp.com/buttons?from=footer"
             }
           }
         },
@@ -5463,7 +5498,7 @@
       },
       {
         "component": "Text",
-        "text": "Gift Cards",
+        "text": "Bandcamp Daily",
         "id": "c639"
       },
       {
@@ -5474,7 +5509,7 @@
           "event": {
             "name": "navigate",
             "context": {
-              "href": "https://bandcamp.com/gift_cards?from=footer"
+              "href": "https://daily.bandcamp.com/?from=footer"
             }
           }
         },
@@ -5482,7 +5517,7 @@
       },
       {
         "component": "Text",
-        "text": "Bandcamp Merch",
+        "text": "Gift Cards",
         "id": "c641"
       },
       {
@@ -5493,7 +5528,7 @@
           "event": {
             "name": "navigate",
             "context": {
-              "href": "https://store.bandcamp.com/?from=footer"
+              "href": "https://bandcamp.com/gift_cards?from=footer"
             }
           }
         },
@@ -5501,7 +5536,7 @@
       },
       {
         "component": "Text",
-        "text": "Help",
+        "text": "Bandcamp Merch",
         "id": "c643"
       },
       {
@@ -5512,7 +5547,7 @@
           "event": {
             "name": "navigate",
             "context": {
-              "href": "https://get.bandcamp.help/?from=footer"
+              "href": "https://store.bandcamp.com/?from=footer"
             }
           }
         },
@@ -5520,7 +5555,7 @@
       },
       {
         "component": "Text",
-        "text": "Jobs",
+        "text": "Help",
         "id": "c645"
       },
       {
@@ -5531,7 +5566,7 @@
           "event": {
             "name": "navigate",
             "context": {
-              "href": "https://bandcamp.com/jobs?from=footer"
+              "href": "https://get.bandcamp.help/?from=footer"
             }
           }
         },
@@ -5539,7 +5574,7 @@
       },
       {
         "component": "Text",
-        "text": "Press",
+        "text": "Jobs",
         "id": "c647"
       },
       {
@@ -5550,48 +5585,48 @@
           "event": {
             "name": "navigate",
             "context": {
-              "href": "https://bandcamp.com/about?from=footer#press"
+              "href": "https://bandcamp.com/jobs?from=footer"
             }
           }
         },
         "id": "c648"
       },
       {
+        "component": "Text",
+        "text": "Press",
+        "id": "c649"
+      },
+      {
+        "component": "Button",
+        "child": "c649",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://bandcamp.com/about?from=footer#press"
+            }
+          }
+        },
+        "id": "c650"
+      },
+      {
         "component": "List",
         "children": [
-          "c634",
           "c636",
           "c638",
           "c640",
           "c642",
           "c644",
           "c646",
-          "c648"
+          "c648",
+          "c650"
         ],
-        "id": "c649"
-      },
-      {
-        "component": "Text",
-        "text": "Bluesky",
-        "id": "c650"
-      },
-      {
-        "component": "Button",
-        "child": "c650",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "https://bsky.app/profile/bandcamp.com"
-            }
-          }
-        },
         "id": "c651"
       },
       {
         "component": "Text",
-        "text": "Facebook",
+        "text": "Bluesky",
         "id": "c652"
       },
       {
@@ -5602,7 +5637,7 @@
           "event": {
             "name": "navigate",
             "context": {
-              "href": "https://www.facebook.com/Bandcamp"
+              "href": "https://bsky.app/profile/bandcamp.com"
             }
           }
         },
@@ -5610,7 +5645,7 @@
       },
       {
         "component": "Text",
-        "text": "Instagram",
+        "text": "Facebook",
         "id": "c654"
       },
       {
@@ -5621,7 +5656,7 @@
           "event": {
             "name": "navigate",
             "context": {
-              "href": "https://www.instagram.com/bandcamp"
+              "href": "https://www.facebook.com/Bandcamp"
             }
           }
         },
@@ -5629,7 +5664,7 @@
       },
       {
         "component": "Text",
-        "text": "TikTok",
+        "text": "Instagram",
         "id": "c656"
       },
       {
@@ -5640,44 +5675,44 @@
           "event": {
             "name": "navigate",
             "context": {
-              "href": "https://www.tiktok.com/@bandcamp"
+              "href": "https://www.instagram.com/bandcamp"
             }
           }
         },
         "id": "c657"
       },
       {
-        "component": "List",
-        "children": [
-          "c651",
-          "c653",
-          "c655",
-          "c657"
-        ],
+        "component": "Text",
+        "text": "TikTok",
         "id": "c658"
       },
       {
-        "component": "Text",
-        "text": "Acceptable Use & Moderation Policy",
-        "id": "c659"
-      },
-      {
         "component": "Button",
-        "child": "c659",
+        "child": "c658",
         "variant": "borderless",
         "action": {
           "event": {
             "name": "navigate",
             "context": {
-              "href": "https://get.bandcamp.help/articles/15263124-bandcamp-s-acceptable-use-and-moderation-policy?from=footer"
+              "href": "https://www.tiktok.com/@bandcamp"
             }
           }
         },
+        "id": "c659"
+      },
+      {
+        "component": "List",
+        "children": [
+          "c653",
+          "c655",
+          "c657",
+          "c659"
+        ],
         "id": "c660"
       },
       {
         "component": "Text",
-        "text": "Fair Trade Music Policy",
+        "text": "Acceptable Use & Moderation Policy",
         "id": "c661"
       },
       {
@@ -5688,7 +5723,7 @@
           "event": {
             "name": "navigate",
             "context": {
-              "href": "https://bandcamp.com/fair_trade_music_policy?from=footer"
+              "href": "https://get.bandcamp.help/articles/15263124-bandcamp-s-acceptable-use-and-moderation-policy?from=footer"
             }
           }
         },
@@ -5696,7 +5731,7 @@
       },
       {
         "component": "Text",
-        "text": "Copyright",
+        "text": "Fair Trade Music Policy",
         "id": "c663"
       },
       {
@@ -5707,7 +5742,7 @@
           "event": {
             "name": "navigate",
             "context": {
-              "href": "https://bandcamp.com/copyright?from=footer"
+              "href": "https://bandcamp.com/fair_trade_music_policy?from=footer"
             }
           }
         },
@@ -5715,7 +5750,7 @@
       },
       {
         "component": "Text",
-        "text": "Privacy",
+        "text": "Copyright",
         "id": "c665"
       },
       {
@@ -5726,7 +5761,7 @@
           "event": {
             "name": "navigate",
             "context": {
-              "href": "https://bandcamp.com/privacy?from=footer"
+              "href": "https://bandcamp.com/copyright?from=footer"
             }
           }
         },
@@ -5734,7 +5769,7 @@
       },
       {
         "component": "Text",
-        "text": "Terms of Use",
+        "text": "Privacy",
         "id": "c667"
       },
       {
@@ -5745,31 +5780,50 @@
           "event": {
             "name": "navigate",
             "context": {
-              "href": "https://bandcamp.com/terms_of_use?from=footer"
+              "href": "https://bandcamp.com/privacy?from=footer"
             }
           }
         },
         "id": "c668"
       },
       {
+        "component": "Text",
+        "text": "Terms of Use",
+        "id": "c669"
+      },
+      {
+        "component": "Button",
+        "child": "c669",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://bandcamp.com/terms_of_use?from=footer"
+            }
+          }
+        },
+        "id": "c670"
+      },
+      {
         "component": "List",
         "children": [
-          "c660",
           "c662",
           "c664",
           "c666",
-          "c668"
+          "c668",
+          "c670"
         ],
-        "id": "c669"
+        "id": "c671"
       },
       {
         "component": "Text",
         "text": "Cookie Settings",
-        "id": "c670"
+        "id": "c672"
       },
       {
         "component": "Button",
-        "child": "c670",
+        "child": "c672",
         "action": {
           "event": {
             "name": "activate",
@@ -5778,16 +5832,28 @@
             }
           }
         },
-        "id": "c671"
+        "id": "c673"
+      },
+      {
+        "component": "Row",
+        "children": [
+          "c651",
+          "c660",
+          "c671",
+          "c673"
+        ],
+        "justify": "start",
+        "align": "center",
+        "id": "c674"
       },
       {
         "component": "Text",
         "text": "Bandcamp for Artists",
-        "id": "c672"
+        "id": "c675"
       },
       {
         "component": "Button",
-        "child": "c672",
+        "child": "c675",
         "variant": "borderless",
         "action": {
           "event": {
@@ -5797,16 +5863,16 @@
             }
           }
         },
-        "id": "c673"
+        "id": "c676"
       },
       {
         "component": "Text",
         "text": "Bandcamp for Fans",
-        "id": "c674"
+        "id": "c677"
       },
       {
         "component": "Button",
-        "child": "c674",
+        "child": "c677",
         "variant": "borderless",
         "action": {
           "event": {
@@ -5816,16 +5882,16 @@
             }
           }
         },
-        "id": "c675"
+        "id": "c678"
       },
       {
         "component": "Text",
         "text": "Bandcamp for Labels",
-        "id": "c676"
+        "id": "c679"
       },
       {
         "component": "Button",
-        "child": "c676",
+        "child": "c679",
         "variant": "borderless",
         "action": {
           "event": {
@@ -5835,30 +5901,30 @@
             }
           }
         },
-        "id": "c677"
+        "id": "c680"
       },
       {
         "component": "List",
         "children": [
-          "c673",
-          "c675",
-          "c677"
+          "c676",
+          "c678",
+          "c680"
         ],
-        "id": "c678"
+        "id": "c681"
       },
       {
         "component": "Text",
         "text": "Apps:",
-        "id": "c679"
+        "id": "c682"
       },
       {
         "component": "Text",
         "text": "Android",
-        "id": "c680"
+        "id": "c683"
       },
       {
         "component": "Button",
-        "child": "c680",
+        "child": "c683",
         "variant": "borderless",
         "action": {
           "event": {
@@ -5868,16 +5934,16 @@
             }
           }
         },
-        "id": "c681"
+        "id": "c684"
       },
       {
         "component": "Text",
         "text": "iOS",
-        "id": "c682"
+        "id": "c685"
       },
       {
         "component": "Button",
-        "child": "c682",
+        "child": "c685",
         "variant": "borderless",
         "action": {
           "event": {
@@ -5887,16 +5953,36 @@
             }
           }
         },
-        "id": "c683"
+        "id": "c686"
+      },
+      {
+        "component": "Row",
+        "children": [
+          "c684",
+          "c686"
+        ],
+        "justify": "start",
+        "align": "center",
+        "id": "c687"
+      },
+      {
+        "component": "Row",
+        "children": [
+          "c682",
+          "c687"
+        ],
+        "justify": "start",
+        "align": "center",
+        "id": "c688"
       },
       {
         "component": "Text",
         "text": "Language: English",
-        "id": "c684"
+        "id": "c689"
       },
       {
         "component": "Button",
-        "child": "c684",
+        "child": "c689",
         "action": {
           "event": {
             "name": "activate",
@@ -5905,33 +5991,28 @@
             }
           }
         },
-        "id": "c685"
+        "id": "c690"
       },
       {
         "component": "Row",
         "children": [
-          "c649",
-          "c658",
-          "c669",
-          "c671",
-          "c678",
-          "c679",
+          "c674",
           "c681",
-          "c683",
-          "c685"
+          "c688",
+          "c690"
         ],
         "justify": "start",
         "align": "center",
-        "id": "c686"
+        "id": "c691"
       },
       {
         "component": "Text",
         "text": "Bandcamp home",
-        "id": "c687"
+        "id": "c692"
       },
       {
         "component": "Button",
-        "child": "c687",
+        "child": "c692",
         "variant": "borderless",
         "action": {
           "event": {
@@ -5941,47 +6022,33 @@
             }
           }
         },
-        "id": "c688"
+        "id": "c693"
       },
       {
         "component": "Column",
         "children": [
-          "c619",
-          "c626",
-          "c627",
-          "c628",
-          "c630",
-          "c632",
-          "c686",
-          "c688"
+          "c634",
+          "c691",
+          "c693"
         ],
-        "id": "c689"
+        "id": "c694"
       },
       {
         "component": "Divider",
-        "id": "c690"
-      },
-      {
-        "value": {
-          "@path": "/fields/g_recaptcha_response"
-        },
-        "component": "TextField",
-        "label": "g-recaptcha-response",
-        "id": "c691"
+        "id": "c695"
       },
       {
         "id": "root",
         "component": "Column",
         "children": [
           "c2",
-          "c34",
+          "c36",
           "c614",
           "c613",
           "c618",
           "c617",
-          "c690",
-          "c689",
-          "c691"
+          "c695",
+          "c694"
         ]
       }
     ],
@@ -5992,8 +6059,7 @@
       },
       "fields": {
         "field1": "",
-        "field2": "",
-        "g_recaptcha_response": ""
+        "field2": ""
       }
     }
   }

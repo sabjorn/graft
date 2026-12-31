@@ -308,17 +308,15 @@ impl Builder {
         slot
     }
 
-    /// A form becomes a `Column` labelled with where it submits.
+    /// A form becomes a plain `Column` of its fields.
     ///
-    /// The catalog has no form component and no submission model, so `action`/`method` are
-    /// preserved as a caption rather than being silently dropped — B4 went to the trouble of
-    /// extracting them.
-    fn form(&mut self, action: Option<&str>, method: &str, children: &[Block]) -> Option<String> {
-        let mut ids = Vec::new();
-        if let Some(action) = action {
-            ids.push(self.text(&format!("{} → {action}", method.to_uppercase())));
-        }
-        ids.extend(self.blocks(children));
+    /// The catalog has no form component and no submission model, so `action` and `method`
+    /// cannot be expressed. They were briefly emitted as a caption so B4's work was not
+    /// silently dropped, but a line reading `GET → /search` at the top of every page is
+    /// metadata masquerading as content. The page model still carries both, which is where an
+    /// agent should read them from.
+    fn form(&mut self, _action: Option<&str>, _method: &str, children: &[Block]) -> Option<String> {
+        let ids = self.blocks(children);
         self.column(ids)
     }
 

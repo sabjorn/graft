@@ -6,7 +6,7 @@
     "components": [
       {
         "component": "Text",
-        "text": "Skip to content",
+        "text": "SoundCloud",
         "id": "c1"
       },
       {
@@ -17,7 +17,7 @@
           "event": {
             "name": "navigate",
             "context": {
-              "href": "#content"
+              "href": "/"
             }
           }
         },
@@ -25,7 +25,7 @@
       },
       {
         "component": "Text",
-        "text": "SoundCloud",
+        "text": "Home",
         "id": "c3"
       },
       {
@@ -36,7 +36,7 @@
           "event": {
             "name": "navigate",
             "context": {
-              "href": "/"
+              "href": "/discover"
             }
           }
         },
@@ -44,7 +44,7 @@
       },
       {
         "component": "Text",
-        "text": "SoundCloud",
+        "text": "Feed",
         "id": "c5"
       },
       {
@@ -55,7 +55,7 @@
           "event": {
             "name": "navigate",
             "context": {
-              "href": "/"
+              "href": "/feed"
             }
           }
         },
@@ -63,7 +63,7 @@
       },
       {
         "component": "Text",
-        "text": "Home",
+        "text": "Library",
         "id": "c7"
       },
       {
@@ -74,69 +74,31 @@
           "event": {
             "name": "navigate",
             "context": {
-              "href": "/discover"
+              "href": "/you/library"
             }
           }
         },
         "id": "c8"
       },
       {
-        "component": "Text",
-        "text": "Feed",
-        "id": "c9"
-      },
-      {
-        "component": "Button",
-        "child": "c9",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "/feed"
-            }
-          }
-        },
-        "id": "c10"
-      },
-      {
-        "component": "Text",
-        "text": "Library",
-        "id": "c11"
-      },
-      {
-        "component": "Button",
-        "child": "c11",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "/you/library"
-            }
-          }
-        },
-        "id": "c12"
-      },
-      {
         "component": "List",
         "children": [
-          "c8",
-          "c10",
-          "c12"
+          "c4",
+          "c6",
+          "c8"
         ],
         "direction": "horizontal",
         "align": "start",
-        "id": "c13"
+        "id": "c9"
       },
       {
         "component": "Row",
         "children": [
-          "c13"
+          "c9"
         ],
         "justify": "start",
         "align": "center",
-        "id": "c14"
+        "id": "c10"
       },
       {
         "value": {
@@ -144,16 +106,16 @@
         },
         "component": "TextField",
         "label": "Search",
-        "id": "c15"
+        "id": "c11"
       },
       {
         "component": "Text",
         "text": "Search",
-        "id": "c16"
+        "id": "c12"
       },
       {
         "component": "Button",
-        "child": "c16",
+        "child": "c12",
         "action": {
           "event": {
             "name": "activate",
@@ -162,24 +124,24 @@
             }
           }
         },
-        "id": "c17"
+        "id": "c13"
       },
       {
         "component": "Column",
         "children": [
-          "c15",
-          "c17"
+          "c11",
+          "c13"
         ],
-        "id": "c18"
+        "id": "c14"
       },
       {
         "component": "Text",
         "text": "Sign in",
-        "id": "c19"
+        "id": "c15"
       },
       {
         "component": "Button",
-        "child": "c19",
+        "child": "c15",
         "action": {
           "event": {
             "name": "activate",
@@ -188,16 +150,16 @@
             }
           }
         },
-        "id": "c20"
+        "id": "c16"
       },
       {
         "component": "Text",
         "text": "Create account",
-        "id": "c21"
+        "id": "c17"
       },
       {
         "component": "Button",
-        "child": "c21",
+        "child": "c17",
         "action": {
           "event": {
             "name": "activate",
@@ -206,16 +168,16 @@
             }
           }
         },
-        "id": "c22"
+        "id": "c18"
       },
       {
         "component": "Text",
         "text": "Upload",
-        "id": "c23"
+        "id": "c19"
       },
       {
         "component": "Button",
-        "child": "c23",
+        "child": "c19",
         "variant": "borderless",
         "action": {
           "event": {
@@ -225,16 +187,16 @@
             }
           }
         },
-        "id": "c24"
+        "id": "c20"
       },
       {
         "component": "Text",
         "text": "Settings and more",
-        "id": "c25"
+        "id": "c21"
       },
       {
         "component": "Button",
-        "child": "c25",
+        "child": "c21",
         "variant": "borderless",
         "action": {
           "event": {
@@ -244,42 +206,59 @@
             }
           }
         },
-        "id": "c26"
+        "id": "c22"
+      },
+      {
+        "component": "Row",
+        "children": [
+          "c16",
+          "c18",
+          "c20",
+          "c22"
+        ],
+        "justify": "start",
+        "align": "center",
+        "id": "c23"
+      },
+      {
+        "component": "Row",
+        "children": [
+          "c2",
+          "c10",
+          "c14",
+          "c23"
+        ],
+        "justify": "start",
+        "align": "center",
+        "id": "c24"
       },
       {
         "component": "Column",
         "children": [
-          "c4",
-          "c6",
-          "c14",
-          "c18",
-          "c20",
-          "c22",
-          "c24",
-          "c26"
+          "c24"
         ],
-        "id": "c27"
+        "id": "c25"
       },
       {
         "component": "Image",
         "url": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgZmlsbD0ibm9uZSI+PHBhdGggZmlsbD0iIzZDMTJEMiIgZD0ibTguMzgzIDItNiAxMmg1LjM4bC0xLjg4IDguNzc2TDIzLjYzMSA3aC02Ljg2NGwzLTVIOC4zODNaIi8+PC9zdmc+",
         "variant": "icon",
         "fit": "contain",
-        "id": "c28"
+        "id": "c26"
       },
       {
         "component": "Text",
         "text": "Now available:",
-        "id": "c29"
+        "id": "c27"
       },
       {
         "component": "Text",
         "text": "Learn More",
-        "id": "c30"
+        "id": "c28"
       },
       {
         "component": "Button",
-        "child": "c30",
+        "child": "c28",
         "variant": "borderless",
         "action": {
           "event": {
@@ -289,75 +268,91 @@
             }
           }
         },
+        "id": "c29"
+      },
+      {
+        "component": "Row",
+        "children": [
+          "c27",
+          "c29"
+        ],
+        "justify": "start",
+        "align": "center",
+        "id": "c30"
+      },
+      {
+        "component": "Row",
+        "children": [
+          "c26",
+          "c30"
+        ],
+        "justify": "start",
+        "align": "center",
         "id": "c31"
       },
       {
-        "component": "Text",
-        "text": "**Discover Tracks and Playlists**",
+        "component": "Divider",
         "id": "c32"
       },
       {
         "component": "Text",
-        "text": "**Artists to watch out for**",
+        "text": "**Discover Tracks and Playlists**",
         "id": "c33"
       },
       {
         "component": "Text",
-        "text": "Like",
+        "text": "**Artists to watch out for**",
         "id": "c34"
-      },
-      {
-        "component": "Button",
-        "child": "c34",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "Like"
-            }
-          }
-        },
-        "id": "c35"
-      },
-      {
-        "component": "Text",
-        "text": "Follow New!",
-        "id": "c36"
-      },
-      {
-        "component": "Button",
-        "child": "c36",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "Follow New!"
-            }
-          }
-        },
-        "id": "c37"
-      },
-      {
-        "component": "Text",
-        "text": "More",
-        "id": "c38"
-      },
-      {
-        "component": "Button",
-        "child": "c38",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "More"
-            }
-          }
-        },
-        "id": "c39"
       },
       {
         "component": "Text",
         "text": "Buzzing Mexico",
+        "id": "c35"
+      },
+      {
+        "component": "Button",
+        "child": "c35",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "/buzzing-playlists/sets/buzzing-mexico"
+            }
+          }
+        },
+        "id": "c36"
+      },
+      {
+        "component": "Text",
+        "text": "New!",
+        "id": "c37"
+      },
+      {
+        "component": "Button",
+        "child": "c37",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "/buzzing-playlists"
+            }
+          }
+        },
+        "id": "c38"
+      },
+      {
+        "component": "Column",
+        "children": [
+          "c36",
+          "c38"
+        ],
+        "id": "c39"
+      },
+      {
+        "component": "Text",
+        "text": "Buzzing Electronic",
         "id": "c40"
       },
       {
@@ -368,7 +363,7 @@
           "event": {
             "name": "navigate",
             "context": {
-              "href": "/buzzing-playlists/sets/buzzing-mexico"
+              "href": "/buzzing-playlists/sets/buzzing-electronic"
             }
           }
         },
@@ -396,9 +391,6 @@
       {
         "component": "Column",
         "children": [
-          "c35",
-          "c37",
-          "c39",
           "c41",
           "c43"
         ],
@@ -406,17 +398,18 @@
       },
       {
         "component": "Text",
-        "text": "Like",
+        "text": "Buzzing Hip Hop & Rap",
         "id": "c45"
       },
       {
         "component": "Button",
         "child": "c45",
+        "variant": "borderless",
         "action": {
           "event": {
-            "name": "activate",
+            "name": "navigate",
             "context": {
-              "label": "Like"
+              "href": "/buzzing-playlists/sets/buzzing-hip-hop"
             }
           }
         },
@@ -424,67 +417,12 @@
       },
       {
         "component": "Text",
-        "text": "Follow New!",
+        "text": "New!",
         "id": "c47"
       },
       {
         "component": "Button",
         "child": "c47",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "Follow New!"
-            }
-          }
-        },
-        "id": "c48"
-      },
-      {
-        "component": "Text",
-        "text": "More",
-        "id": "c49"
-      },
-      {
-        "component": "Button",
-        "child": "c49",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "More"
-            }
-          }
-        },
-        "id": "c50"
-      },
-      {
-        "component": "Text",
-        "text": "Buzzing Electronic",
-        "id": "c51"
-      },
-      {
-        "component": "Button",
-        "child": "c51",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "/buzzing-playlists/sets/buzzing-electronic"
-            }
-          }
-        },
-        "id": "c52"
-      },
-      {
-        "component": "Text",
-        "text": "New!",
-        "id": "c53"
-      },
-      {
-        "component": "Button",
-        "child": "c53",
         "variant": "borderless",
         "action": {
           "event": {
@@ -494,76 +432,129 @@
             }
           }
         },
-        "id": "c54"
+        "id": "c48"
       },
       {
         "component": "Column",
         "children": [
           "c46",
-          "c48",
-          "c50",
-          "c52",
-          "c54"
+          "c48"
         ],
+        "id": "c49"
+      },
+      {
+        "component": "Text",
+        "text": "Buzzing Pop",
+        "id": "c50"
+      },
+      {
+        "component": "Button",
+        "child": "c50",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "/buzzing-playlists/sets/buzzing-pop"
+            }
+          }
+        },
+        "id": "c51"
+      },
+      {
+        "component": "Text",
+        "text": "New!",
+        "id": "c52"
+      },
+      {
+        "component": "Button",
+        "child": "c52",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "/buzzing-playlists"
+            }
+          }
+        },
+        "id": "c53"
+      },
+      {
+        "component": "Column",
+        "children": [
+          "c51",
+          "c53"
+        ],
+        "id": "c54"
+      },
+      {
+        "component": "Text",
+        "text": "Buzzing R&B",
         "id": "c55"
       },
       {
-        "component": "Text",
-        "text": "Like",
+        "component": "Button",
+        "child": "c55",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "/buzzing-playlists/sets/buzzing-r-b"
+            }
+          }
+        },
         "id": "c56"
       },
       {
-        "component": "Button",
-        "child": "c56",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "Like"
-            }
-          }
-        },
+        "component": "Text",
+        "text": "New!",
         "id": "c57"
       },
       {
-        "component": "Text",
-        "text": "Follow New!",
+        "component": "Button",
+        "child": "c57",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "/buzzing-playlists"
+            }
+          }
+        },
         "id": "c58"
       },
       {
-        "component": "Button",
-        "child": "c58",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "Follow New!"
-            }
-          }
-        },
+        "component": "Column",
+        "children": [
+          "c56",
+          "c58"
+        ],
         "id": "c59"
       },
       {
-        "component": "Text",
-        "text": "More",
+        "component": "List",
+        "children": [
+          "c39",
+          "c44",
+          "c49",
+          "c54",
+          "c59"
+        ],
+        "direction": "horizontal",
+        "align": "start",
         "id": "c60"
       },
       {
-        "component": "Button",
-        "child": "c60",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "More"
-            }
-          }
-        },
+        "component": "Text",
+        "text": "**Curated by SoundCloud**",
         "id": "c61"
       },
       {
         "component": "Text",
-        "text": "Buzzing Hip Hop & Rap",
+        "text": "Emerging Indie: Dreams",
         "id": "c62"
       },
       {
@@ -574,7 +565,7 @@
           "event": {
             "name": "navigate",
             "context": {
-              "href": "/buzzing-playlists/sets/buzzing-hip-hop"
+              "href": "/soundcloud-scenes/sets/dreams-emerging-indie"
             }
           }
         },
@@ -582,7 +573,7 @@
       },
       {
         "component": "Text",
-        "text": "New!",
+        "text": "Scenes: Indie",
         "id": "c64"
       },
       {
@@ -593,7 +584,7 @@
           "event": {
             "name": "navigate",
             "context": {
-              "href": "/buzzing-playlists"
+              "href": "/soundcloud-scenes"
             }
           }
         },
@@ -602,9 +593,6 @@
       {
         "component": "Column",
         "children": [
-          "c57",
-          "c59",
-          "c61",
           "c63",
           "c65"
         ],
@@ -612,17 +600,18 @@
       },
       {
         "component": "Text",
-        "text": "Like",
+        "text": "New Techno Now: Techno",
         "id": "c67"
       },
       {
         "component": "Button",
         "child": "c67",
+        "variant": "borderless",
         "action": {
           "event": {
-            "name": "activate",
+            "name": "navigate",
             "context": {
-              "label": "Like"
+              "href": "/soundcloud-mainroom/sets/techno-new-techno-now"
             }
           }
         },
@@ -630,138 +619,137 @@
       },
       {
         "component": "Text",
-        "text": "Follow New!",
+        "text": "Main Room: Dance",
         "id": "c69"
       },
       {
         "component": "Button",
         "child": "c69",
+        "variant": "borderless",
         "action": {
           "event": {
-            "name": "activate",
+            "name": "navigate",
             "context": {
-              "label": "Follow New!"
+              "href": "/soundcloud-mainroom"
             }
           }
         },
         "id": "c70"
       },
       {
-        "component": "Text",
-        "text": "More",
+        "component": "Column",
+        "children": [
+          "c68",
+          "c70"
+        ],
         "id": "c71"
       },
       {
-        "component": "Button",
-        "child": "c71",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "More"
-            }
-          }
-        },
+        "component": "Text",
+        "text": "New Plugg Music: Plugg",
         "id": "c72"
       },
       {
-        "component": "Text",
-        "text": "Buzzing Pop",
+        "component": "Button",
+        "child": "c72",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "/hustleraphiphop/sets/new-plugg-music-plugg"
+            }
+          }
+        },
         "id": "c73"
       },
       {
-        "component": "Button",
-        "child": "c73",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "/buzzing-playlists/sets/buzzing-pop"
-            }
-          }
-        },
+        "component": "Text",
+        "text": "Hustle: Rap & Hip-Hop \u2611\ufe0f",
         "id": "c74"
       },
       {
-        "component": "Text",
-        "text": "New!",
-        "id": "c75"
-      },
-      {
         "component": "Button",
-        "child": "c75",
+        "child": "c74",
         "variant": "borderless",
         "action": {
           "event": {
             "name": "navigate",
             "context": {
-              "href": "/buzzing-playlists"
+              "href": "/hustleraphiphop"
             }
           }
         },
-        "id": "c76"
+        "id": "c75"
       },
       {
         "component": "Column",
         "children": [
-          "c68",
-          "c70",
-          "c72",
-          "c74",
-          "c76"
+          "c73",
+          "c75"
         ],
+        "id": "c76"
+      },
+      {
+        "component": "Text",
+        "text": "Tomorrow's Rap Hits: The Lookout",
         "id": "c77"
       },
       {
-        "component": "Text",
-        "text": "Like",
+        "component": "Button",
+        "child": "c77",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "/soundcloud-hustle/sets/the-lookout-tomorrows-rap-hits"
+            }
+          }
+        },
         "id": "c78"
       },
       {
-        "component": "Button",
-        "child": "c78",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "Like"
-            }
-          }
-        },
+        "component": "Text",
+        "text": "Hustle: Rap & Hip-Hop",
         "id": "c79"
       },
       {
-        "component": "Text",
-        "text": "Follow New!",
-        "id": "c80"
-      },
-      {
         "component": "Button",
-        "child": "c80",
+        "child": "c79",
+        "variant": "borderless",
         "action": {
           "event": {
-            "name": "activate",
+            "name": "navigate",
             "context": {
-              "label": "Follow New!"
+              "href": "/soundcloud-hustle"
             }
           }
         },
+        "id": "c80"
+      },
+      {
+        "component": "Column",
+        "children": [
+          "c78",
+          "c80"
+        ],
         "id": "c81"
       },
       {
         "component": "Text",
-        "text": "More",
+        "text": "New African Pop: Giants",
         "id": "c82"
       },
       {
         "component": "Button",
         "child": "c82",
+        "variant": "borderless",
         "action": {
           "event": {
-            "name": "activate",
+            "name": "navigate",
             "context": {
-              "label": "More"
+              "href": "/soundcloud-vibrations/sets/giants-new-african-pop"
             }
           }
         },
@@ -769,7 +757,7 @@
       },
       {
         "component": "Text",
-        "text": "Buzzing R&B",
+        "text": "Vibrations: Global Rhythm",
         "id": "c84"
       },
       {
@@ -780,136 +768,133 @@
           "event": {
             "name": "navigate",
             "context": {
-              "href": "/buzzing-playlists/sets/buzzing-r-b"
+              "href": "/soundcloud-vibrations"
             }
           }
         },
         "id": "c85"
       },
       {
-        "component": "Text",
-        "text": "New!",
+        "component": "Column",
+        "children": [
+          "c83",
+          "c85"
+        ],
         "id": "c86"
       },
       {
+        "component": "List",
+        "children": [
+          "c66",
+          "c71",
+          "c76",
+          "c81",
+          "c86"
+        ],
+        "direction": "horizontal",
+        "align": "start",
+        "id": "c87"
+      },
+      {
+        "component": "Text",
+        "text": "**NYE Party Essentials**",
+        "id": "c88"
+      },
+      {
+        "component": "Text",
+        "text": "Club Party Bangers 2026",
+        "id": "c89"
+      },
+      {
         "component": "Button",
-        "child": "c86",
+        "child": "c89",
         "variant": "borderless",
         "action": {
           "event": {
             "name": "navigate",
             "context": {
-              "href": "/buzzing-playlists"
+              "href": "/soundcloud-stories/sets/club-party-bangers-2026"
             }
           }
         },
-        "id": "c87"
-      },
-      {
-        "component": "Column",
-        "children": [
-          "c79",
-          "c81",
-          "c83",
-          "c85",
-          "c87"
-        ],
-        "id": "c88"
-      },
-      {
-        "component": "List",
-        "children": [
-          "c44",
-          "c55",
-          "c66",
-          "c77",
-          "c88"
-        ],
-        "direction": "horizontal",
-        "align": "start",
-        "id": "c89"
-      },
-      {
-        "component": "Text",
-        "text": "**Curated by SoundCloud**",
         "id": "c90"
       },
       {
         "component": "Text",
-        "text": "Like",
+        "text": "SoundCloud Stories",
         "id": "c91"
       },
       {
         "component": "Button",
         "child": "c91",
+        "variant": "borderless",
         "action": {
           "event": {
-            "name": "activate",
+            "name": "navigate",
             "context": {
-              "label": "Like"
+              "href": "/soundcloud-stories"
             }
           }
         },
         "id": "c92"
       },
       {
-        "component": "Text",
-        "text": "Follow Scenes: Indie",
+        "component": "Column",
+        "children": [
+          "c90",
+          "c92"
+        ],
         "id": "c93"
       },
       {
-        "component": "Button",
-        "child": "c93",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "Follow Scenes: Indie"
-            }
-          }
-        },
+        "component": "Text",
+        "text": "Pop Party Bangers",
         "id": "c94"
       },
       {
-        "component": "Text",
-        "text": "More",
-        "id": "c95"
-      },
-      {
         "component": "Button",
-        "child": "c95",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "More"
-            }
-          }
-        },
-        "id": "c96"
-      },
-      {
-        "component": "Text",
-        "text": "Emerging Indie: Dreams",
-        "id": "c97"
-      },
-      {
-        "component": "Button",
-        "child": "c97",
+        "child": "c94",
         "variant": "borderless",
         "action": {
           "event": {
             "name": "navigate",
             "context": {
-              "href": "/soundcloud-scenes/sets/dreams-emerging-indie"
+              "href": "/soundcloud-stories/sets/pop-party-bangers-2026"
             }
           }
         },
+        "id": "c95"
+      },
+      {
+        "component": "Text",
+        "text": "SoundCloud Stories",
+        "id": "c96"
+      },
+      {
+        "component": "Button",
+        "child": "c96",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "/soundcloud-stories"
+            }
+          }
+        },
+        "id": "c97"
+      },
+      {
+        "component": "Column",
+        "children": [
+          "c95",
+          "c97"
+        ],
         "id": "c98"
       },
       {
         "component": "Text",
-        "text": "Scenes: Indie",
+        "text": "Piano House",
         "id": "c99"
       },
       {
@@ -920,54 +905,53 @@
           "event": {
             "name": "navigate",
             "context": {
-              "href": "/soundcloud-scenes"
+              "href": "/soundcloud-stories/sets/piano-house"
             }
           }
         },
         "id": "c100"
       },
       {
-        "component": "Column",
-        "children": [
-          "c92",
-          "c94",
-          "c96",
-          "c98",
-          "c100"
-        ],
+        "component": "Text",
+        "text": "SoundCloud Stories",
         "id": "c101"
       },
       {
-        "component": "Text",
-        "text": "Like",
-        "id": "c102"
-      },
-      {
         "component": "Button",
-        "child": "c102",
+        "child": "c101",
+        "variant": "borderless",
         "action": {
           "event": {
-            "name": "activate",
+            "name": "navigate",
             "context": {
-              "label": "Like"
+              "href": "/soundcloud-stories"
             }
           }
         },
+        "id": "c102"
+      },
+      {
+        "component": "Column",
+        "children": [
+          "c100",
+          "c102"
+        ],
         "id": "c103"
       },
       {
         "component": "Text",
-        "text": "Follow Main Room: Dance",
+        "text": "Stutter House",
         "id": "c104"
       },
       {
         "component": "Button",
         "child": "c104",
+        "variant": "borderless",
         "action": {
           "event": {
-            "name": "activate",
+            "name": "navigate",
             "context": {
-              "label": "Follow Main Room: Dance"
+              "href": "/soundcloud-stories/sets/stutter-house"
             }
           }
         },
@@ -975,231 +959,220 @@
       },
       {
         "component": "Text",
-        "text": "More",
+        "text": "SoundCloud Stories",
         "id": "c106"
       },
       {
         "component": "Button",
         "child": "c106",
+        "variant": "borderless",
         "action": {
           "event": {
-            "name": "activate",
+            "name": "navigate",
             "context": {
-              "label": "More"
+              "href": "/soundcloud-stories"
             }
           }
         },
         "id": "c107"
       },
       {
-        "component": "Text",
-        "text": "New Techno Now: Techno",
+        "component": "Column",
+        "children": [
+          "c105",
+          "c107"
+        ],
         "id": "c108"
       },
       {
-        "component": "Button",
-        "child": "c108",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "/soundcloud-mainroom/sets/techno-new-techno-now"
-            }
-          }
-        },
+        "component": "Text",
+        "text": "New Era Trance",
         "id": "c109"
       },
       {
-        "component": "Text",
-        "text": "Main Room: Dance",
-        "id": "c110"
-      },
-      {
         "component": "Button",
-        "child": "c110",
+        "child": "c109",
         "variant": "borderless",
         "action": {
           "event": {
             "name": "navigate",
             "context": {
-              "href": "/soundcloud-mainroom"
+              "href": "/soundcloud-stories/sets/new-era-trance"
             }
           }
         },
+        "id": "c110"
+      },
+      {
+        "component": "Text",
+        "text": "SoundCloud Stories",
         "id": "c111"
+      },
+      {
+        "component": "Button",
+        "child": "c111",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "/soundcloud-stories"
+            }
+          }
+        },
+        "id": "c112"
       },
       {
         "component": "Column",
         "children": [
-          "c103",
-          "c105",
-          "c107",
-          "c109",
-          "c111"
+          "c110",
+          "c112"
         ],
-        "id": "c112"
-      },
-      {
-        "component": "Text",
-        "text": "Like",
         "id": "c113"
       },
       {
-        "component": "Button",
-        "child": "c113",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "Like"
-            }
-          }
-        },
+        "component": "List",
+        "children": [
+          "c93",
+          "c98",
+          "c103",
+          "c108",
+          "c113"
+        ],
+        "direction": "horizontal",
+        "align": "start",
         "id": "c114"
       },
       {
         "component": "Text",
-        "text": "Follow Hustle: Rap & Hip-Hop \u2611\ufe0f",
+        "text": "**Exclusive Voice Notes**",
         "id": "c115"
       },
       {
-        "component": "Button",
-        "child": "c115",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "Follow Hustle: Rap & Hip-Hop \u2611\ufe0f"
-            }
-          }
-        },
+        "component": "Text",
+        "text": "Voice Notes: Gusta & K.ONE",
         "id": "c116"
       },
       {
-        "component": "Text",
-        "text": "More",
+        "component": "Button",
+        "child": "c116",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "/soundcloud-stories/sets/voice-notes-gusta-k-one"
+            }
+          }
+        },
         "id": "c117"
       },
       {
-        "component": "Button",
-        "child": "c117",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "More"
-            }
-          }
-        },
+        "component": "Text",
+        "text": "SoundCloud Stories",
         "id": "c118"
       },
       {
-        "component": "Text",
-        "text": "New Plugg Music: Plugg",
+        "component": "Button",
+        "child": "c118",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "/soundcloud-stories"
+            }
+          }
+        },
         "id": "c119"
       },
       {
-        "component": "Button",
-        "child": "c119",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "/hustleraphiphop/sets/new-plugg-music-plugg"
-            }
-          }
-        },
+        "component": "Text",
+        "text": "2026",
         "id": "c120"
       },
       {
-        "component": "Text",
-        "text": "Hustle: Rap & Hip-Hop \u2611\ufe0f",
+        "component": "Row",
+        "children": [
+          "c119",
+          "c120"
+        ],
+        "justify": "start",
+        "align": "center",
         "id": "c121"
-      },
-      {
-        "component": "Button",
-        "child": "c121",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "/hustleraphiphop"
-            }
-          }
-        },
-        "id": "c122"
       },
       {
         "component": "Column",
         "children": [
-          "c114",
-          "c116",
-          "c118",
-          "c120",
-          "c122"
+          "c117",
+          "c121"
         ],
+        "id": "c122"
+      },
+      {
+        "component": "Text",
+        "text": "Voice Notes: mischluft",
         "id": "c123"
       },
       {
-        "component": "Text",
-        "text": "Like",
+        "component": "Button",
+        "child": "c123",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "/soundcloud-stories/sets/voice-nots-mischluft"
+            }
+          }
+        },
         "id": "c124"
       },
       {
-        "component": "Button",
-        "child": "c124",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "Like"
-            }
-          }
-        },
+        "component": "Text",
+        "text": "SoundCloud Stories",
         "id": "c125"
       },
       {
-        "component": "Text",
-        "text": "Follow Hustle: Rap & Hip-Hop",
+        "component": "Button",
+        "child": "c125",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "/soundcloud-stories"
+            }
+          }
+        },
         "id": "c126"
       },
       {
-        "component": "Button",
-        "child": "c126",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "Follow Hustle: Rap & Hip-Hop"
-            }
-          }
-        },
+        "component": "Text",
+        "text": "2026",
         "id": "c127"
       },
       {
-        "component": "Text",
-        "text": "More",
+        "component": "Row",
+        "children": [
+          "c126",
+          "c127"
+        ],
+        "justify": "start",
+        "align": "center",
         "id": "c128"
       },
       {
-        "component": "Button",
-        "child": "c128",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "More"
-            }
-          }
-        },
+        "component": "Column",
+        "children": [
+          "c124",
+          "c128"
+        ],
         "id": "c129"
       },
       {
         "component": "Text",
-        "text": "Tomorrow's Rap Hits: The Lookout",
+        "text": "Voice Notes: Ordley",
         "id": "c130"
       },
       {
@@ -1210,7 +1183,7 @@
           "event": {
             "name": "navigate",
             "context": {
-              "href": "/soundcloud-hustle/sets/the-lookout-tomorrows-rap-hits"
+              "href": "/soundcloud-stories/sets/voice-notes-ordley"
             }
           }
         },
@@ -1218,7 +1191,7 @@
       },
       {
         "component": "Text",
-        "text": "Hustle: Rap & Hip-Hop",
+        "text": "SoundCloud Stories",
         "id": "c132"
       },
       {
@@ -1229,54 +1202,49 @@
           "event": {
             "name": "navigate",
             "context": {
-              "href": "/soundcloud-hustle"
+              "href": "/soundcloud-stories"
             }
           }
         },
         "id": "c133"
       },
       {
-        "component": "Column",
-        "children": [
-          "c125",
-          "c127",
-          "c129",
-          "c131",
-          "c133"
-        ],
+        "component": "Text",
+        "text": "2026",
         "id": "c134"
       },
       {
-        "component": "Text",
-        "text": "Like",
+        "component": "Row",
+        "children": [
+          "c133",
+          "c134"
+        ],
+        "justify": "start",
+        "align": "center",
         "id": "c135"
       },
       {
-        "component": "Button",
-        "child": "c135",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "Like"
-            }
-          }
-        },
+        "component": "Column",
+        "children": [
+          "c131",
+          "c135"
+        ],
         "id": "c136"
       },
       {
         "component": "Text",
-        "text": "Follow Vibrations: Global Rhythm",
+        "text": "Voice Notes: lil aaron",
         "id": "c137"
       },
       {
         "component": "Button",
         "child": "c137",
+        "variant": "borderless",
         "action": {
           "event": {
-            "name": "activate",
+            "name": "navigate",
             "context": {
-              "label": "Follow Vibrations: Global Rhythm"
+              "href": "/soundcloud-stories/sets/voice-notes-lil-aaron"
             }
           }
         },
@@ -1284,170 +1252,12 @@
       },
       {
         "component": "Text",
-        "text": "More",
+        "text": "SoundCloud Stories",
         "id": "c139"
       },
       {
         "component": "Button",
         "child": "c139",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "More"
-            }
-          }
-        },
-        "id": "c140"
-      },
-      {
-        "component": "Text",
-        "text": "New African Pop: Giants",
-        "id": "c141"
-      },
-      {
-        "component": "Button",
-        "child": "c141",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "/soundcloud-vibrations/sets/giants-new-african-pop"
-            }
-          }
-        },
-        "id": "c142"
-      },
-      {
-        "component": "Text",
-        "text": "Vibrations: Global Rhythm",
-        "id": "c143"
-      },
-      {
-        "component": "Button",
-        "child": "c143",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "/soundcloud-vibrations"
-            }
-          }
-        },
-        "id": "c144"
-      },
-      {
-        "component": "Column",
-        "children": [
-          "c136",
-          "c138",
-          "c140",
-          "c142",
-          "c144"
-        ],
-        "id": "c145"
-      },
-      {
-        "component": "List",
-        "children": [
-          "c101",
-          "c112",
-          "c123",
-          "c134",
-          "c145"
-        ],
-        "direction": "horizontal",
-        "align": "start",
-        "id": "c146"
-      },
-      {
-        "component": "Text",
-        "text": "**NYE Party Essentials**",
-        "id": "c147"
-      },
-      {
-        "component": "Text",
-        "text": "Like",
-        "id": "c148"
-      },
-      {
-        "component": "Button",
-        "child": "c148",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "Like"
-            }
-          }
-        },
-        "id": "c149"
-      },
-      {
-        "component": "Text",
-        "text": "Follow SoundCloud Stories",
-        "id": "c150"
-      },
-      {
-        "component": "Button",
-        "child": "c150",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "Follow SoundCloud Stories"
-            }
-          }
-        },
-        "id": "c151"
-      },
-      {
-        "component": "Text",
-        "text": "More",
-        "id": "c152"
-      },
-      {
-        "component": "Button",
-        "child": "c152",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "More"
-            }
-          }
-        },
-        "id": "c153"
-      },
-      {
-        "component": "Text",
-        "text": "Club Party Bangers 2026",
-        "id": "c154"
-      },
-      {
-        "component": "Button",
-        "child": "c154",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "/soundcloud-stories/sets/club-party-bangers-2026"
-            }
-          }
-        },
-        "id": "c155"
-      },
-      {
-        "component": "Text",
-        "text": "SoundCloud Stories",
-        "id": "c156"
-      },
-      {
-        "component": "Button",
-        "child": "c156",
         "variant": "borderless",
         "action": {
           "event": {
@@ -1457,50 +1267,188 @@
             }
           }
         },
-        "id": "c157"
+        "id": "c140"
+      },
+      {
+        "component": "Text",
+        "text": "2026",
+        "id": "c141"
+      },
+      {
+        "component": "Row",
+        "children": [
+          "c140",
+          "c141"
+        ],
+        "justify": "start",
+        "align": "center",
+        "id": "c142"
       },
       {
         "component": "Column",
         "children": [
-          "c149",
-          "c151",
-          "c153",
-          "c155",
-          "c157"
+          "c138",
+          "c142"
         ],
+        "id": "c143"
+      },
+      {
+        "component": "Text",
+        "text": "Voice Notes: Lambb",
+        "id": "c144"
+      },
+      {
+        "component": "Button",
+        "child": "c144",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "/soundcloud-stories/sets/voice-notes-lambb"
+            }
+          }
+        },
+        "id": "c145"
+      },
+      {
+        "component": "Text",
+        "text": "SoundCloud Stories",
+        "id": "c146"
+      },
+      {
+        "component": "Button",
+        "child": "c146",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "/soundcloud-stories"
+            }
+          }
+        },
+        "id": "c147"
+      },
+      {
+        "component": "Text",
+        "text": "2026",
+        "id": "c148"
+      },
+      {
+        "component": "Row",
+        "children": [
+          "c147",
+          "c148"
+        ],
+        "justify": "start",
+        "align": "center",
+        "id": "c149"
+      },
+      {
+        "component": "Column",
+        "children": [
+          "c145",
+          "c149"
+        ],
+        "id": "c150"
+      },
+      {
+        "component": "List",
+        "children": [
+          "c122",
+          "c129",
+          "c136",
+          "c143",
+          "c150"
+        ],
+        "direction": "horizontal",
+        "align": "start",
+        "id": "c151"
+      },
+      {
+        "component": "Text",
+        "text": "**Trending by genre**",
+        "id": "c152"
+      },
+      {
+        "component": "Text",
+        "text": "Trap",
+        "id": "c153"
+      },
+      {
+        "component": "Button",
+        "child": "c153",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "/discover/sets/trending-by-genre:trap"
+            }
+          }
+        },
+        "id": "c154"
+      },
+      {
+        "component": "Text",
+        "text": "Trending",
+        "id": "c155"
+      },
+      {
+        "component": "Column",
+        "children": [
+          "c154",
+          "c155"
+        ],
+        "id": "c156"
+      },
+      {
+        "component": "Text",
+        "text": "All Genres",
+        "id": "c157"
+      },
+      {
+        "component": "Button",
+        "child": "c157",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "/discover/sets/trending-by-genre:all-genres"
+            }
+          }
+        },
         "id": "c158"
       },
       {
         "component": "Text",
-        "text": "Like",
+        "text": "Trending",
         "id": "c159"
       },
       {
-        "component": "Button",
-        "child": "c159",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "Like"
-            }
-          }
-        },
+        "component": "Column",
+        "children": [
+          "c158",
+          "c159"
+        ],
         "id": "c160"
       },
       {
         "component": "Text",
-        "text": "Follow SoundCloud Stories",
+        "text": "Hip Hop",
         "id": "c161"
       },
       {
         "component": "Button",
         "child": "c161",
+        "variant": "borderless",
         "action": {
           "event": {
-            "name": "activate",
+            "name": "navigate",
             "context": {
-              "label": "Follow SoundCloud Stories"
+              "href": "/discover/sets/trending-by-genre:hip-hop"
             }
           }
         },
@@ -1508,25 +1456,20 @@
       },
       {
         "component": "Text",
-        "text": "More",
+        "text": "Trending",
         "id": "c163"
       },
       {
-        "component": "Button",
-        "child": "c163",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "More"
-            }
-          }
-        },
+        "component": "Column",
+        "children": [
+          "c162",
+          "c163"
+        ],
         "id": "c164"
       },
       {
         "component": "Text",
-        "text": "Pop Party Bangers",
+        "text": "Pop",
         "id": "c165"
       },
       {
@@ -1537,7 +1480,7 @@
           "event": {
             "name": "navigate",
             "context": {
-              "href": "/soundcloud-stories/sets/pop-party-bangers-2026"
+              "href": "/discover/sets/trending-by-genre:pop"
             }
           }
         },
@@ -1545,253 +1488,242 @@
       },
       {
         "component": "Text",
-        "text": "SoundCloud Stories",
+        "text": "Trending",
         "id": "c167"
       },
       {
+        "component": "Column",
+        "children": [
+          "c166",
+          "c167"
+        ],
+        "id": "c168"
+      },
+      {
+        "component": "Text",
+        "text": "Electronic",
+        "id": "c169"
+      },
+      {
         "component": "Button",
-        "child": "c167",
+        "child": "c169",
         "variant": "borderless",
         "action": {
           "event": {
             "name": "navigate",
             "context": {
-              "href": "/soundcloud-stories"
+              "href": "/discover/sets/trending-by-genre:electronic"
             }
           }
         },
-        "id": "c168"
+        "id": "c170"
+      },
+      {
+        "component": "Text",
+        "text": "Trending",
+        "id": "c171"
       },
       {
         "component": "Column",
         "children": [
-          "c160",
-          "c162",
-          "c164",
-          "c166",
-          "c168"
+          "c170",
+          "c171"
         ],
-        "id": "c169"
-      },
-      {
-        "component": "Text",
-        "text": "Like",
-        "id": "c170"
-      },
-      {
-        "component": "Button",
-        "child": "c170",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "Like"
-            }
-          }
-        },
-        "id": "c171"
-      },
-      {
-        "component": "Text",
-        "text": "Follow SoundCloud Stories",
         "id": "c172"
       },
       {
-        "component": "Button",
-        "child": "c172",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "Follow SoundCloud Stories"
-            }
-          }
-        },
+        "component": "List",
+        "children": [
+          "c156",
+          "c160",
+          "c164",
+          "c168",
+          "c172"
+        ],
+        "direction": "horizontal",
+        "align": "start",
         "id": "c173"
       },
       {
         "component": "Text",
-        "text": "More",
+        "text": "*Go mobile*",
         "id": "c174"
       },
       {
-        "component": "Button",
-        "child": "c174",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "More"
-            }
-          }
-        },
+        "component": "Text",
+        "text": "Download on the App Store",
         "id": "c175"
       },
       {
-        "component": "Text",
-        "text": "Piano House",
+        "component": "Button",
+        "child": "c175",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://itunes.apple.com/us/app/soundcloud/id336353151?mt=8"
+            }
+          }
+        },
         "id": "c176"
       },
       {
-        "component": "Button",
-        "child": "c176",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "/soundcloud-stories/sets/piano-house"
-            }
-          }
-        },
+        "component": "Text",
+        "text": "Get it on Google Play",
         "id": "c177"
       },
       {
-        "component": "Text",
-        "text": "SoundCloud Stories",
+        "component": "Button",
+        "child": "c177",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://play.google.com/store/apps/details?id=com.soundcloud.android&hl=us&referrer=utm_source%3Dsoundcloud%26utm_medium%3Dweb%26utm_campaign%3Dweb_xsell_discover_page"
+            }
+          }
+        },
         "id": "c178"
       },
       {
-        "component": "Button",
-        "child": "c178",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "/soundcloud-stories"
-            }
-          }
-        },
+        "component": "Column",
+        "children": [
+          "c174",
+          "c176",
+          "c178"
+        ],
         "id": "c179"
       },
       {
-        "component": "Column",
-        "children": [
-          "c171",
-          "c173",
-          "c175",
-          "c177",
-          "c179"
-        ],
+        "component": "Text",
+        "text": "Legal",
         "id": "c180"
       },
       {
-        "component": "Text",
-        "text": "Like",
+        "component": "Button",
+        "child": "c180",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "/terms-of-use"
+            }
+          }
+        },
         "id": "c181"
       },
       {
-        "component": "Button",
-        "child": "c181",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "Like"
-            }
-          }
-        },
+        "component": "Text",
+        "text": "Privacy",
         "id": "c182"
       },
       {
-        "component": "Text",
-        "text": "Follow SoundCloud Stories",
+        "component": "Button",
+        "child": "c182",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "/pages/privacy"
+            }
+          }
+        },
         "id": "c183"
       },
       {
-        "component": "Button",
-        "child": "c183",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "Follow SoundCloud Stories"
-            }
-          }
-        },
+        "component": "Text",
+        "text": "Cookie Policy",
         "id": "c184"
       },
       {
-        "component": "Text",
-        "text": "More",
+        "component": "Button",
+        "child": "c184",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "/pages/cookies"
+            }
+          }
+        },
         "id": "c185"
       },
       {
-        "component": "Button",
-        "child": "c185",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "More"
-            }
-          }
-        },
+        "component": "Text",
+        "text": "Cookie Manager",
         "id": "c186"
       },
       {
-        "component": "Text",
-        "text": "Stutter House",
+        "component": "Button",
+        "child": "c186",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "#"
+            }
+          }
+        },
         "id": "c187"
       },
       {
-        "component": "Button",
-        "child": "c187",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "/soundcloud-stories/sets/stutter-house"
-            }
-          }
-        },
+        "component": "Text",
+        "text": "Imprint",
         "id": "c188"
       },
       {
-        "component": "Text",
-        "text": "SoundCloud Stories",
-        "id": "c189"
-      },
-      {
         "component": "Button",
-        "child": "c189",
+        "child": "c188",
         "variant": "borderless",
         "action": {
           "event": {
             "name": "navigate",
             "context": {
-              "href": "/soundcloud-stories"
+              "href": "/imprint"
             }
           }
         },
+        "id": "c189"
+      },
+      {
+        "component": "Text",
+        "text": "Artist Resources",
         "id": "c190"
       },
       {
-        "component": "Column",
-        "children": [
-          "c182",
-          "c184",
-          "c186",
-          "c188",
-          "c190"
-        ],
+        "component": "Button",
+        "child": "c190",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://soundcloud.com/getstarted/getheard"
+            }
+          }
+        },
         "id": "c191"
       },
       {
         "component": "Text",
-        "text": "Like",
+        "text": "Newsroom",
         "id": "c192"
       },
       {
         "component": "Button",
         "child": "c192",
+        "variant": "borderless",
         "action": {
           "event": {
-            "name": "activate",
+            "name": "navigate",
             "context": {
-              "label": "Like"
+              "href": "https://soundcloud.com/company/newsroom"
             }
           }
         },
@@ -1799,17 +1731,18 @@
       },
       {
         "component": "Text",
-        "text": "Follow SoundCloud Stories",
+        "text": "Topics",
         "id": "c194"
       },
       {
         "component": "Button",
         "child": "c194",
+        "variant": "borderless",
         "action": {
           "event": {
-            "name": "activate",
+            "name": "navigate",
             "context": {
-              "label": "Follow SoundCloud Stories"
+              "href": "https://soundcloud.com/topic"
             }
           }
         },
@@ -1817,17 +1750,18 @@
       },
       {
         "component": "Text",
-        "text": "More",
+        "text": "Charts",
         "id": "c196"
       },
       {
         "component": "Button",
         "child": "c196",
+        "variant": "borderless",
         "action": {
           "event": {
-            "name": "activate",
+            "name": "navigate",
             "context": {
-              "label": "More"
+              "href": "/charts/top"
             }
           }
         },
@@ -1835,7 +1769,7 @@
       },
       {
         "component": "Text",
-        "text": "New Era Trance",
+        "text": "Transparency Reports",
         "id": "c198"
       },
       {
@@ -1846,117 +1780,115 @@
           "event": {
             "name": "navigate",
             "context": {
-              "href": "/soundcloud-stories/sets/new-era-trance"
+              "href": "/transparency-reports"
             }
           }
         },
         "id": "c199"
       },
       {
-        "component": "Text",
-        "text": "SoundCloud Stories",
+        "component": "List",
+        "children": [
+          "c181",
+          "c183",
+          "c185",
+          "c187",
+          "c189",
+          "c191",
+          "c193",
+          "c195",
+          "c197",
+          "c199"
+        ],
+        "direction": "horizontal",
+        "align": "start",
         "id": "c200"
       },
       {
-        "component": "Button",
-        "child": "c200",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "/soundcloud-stories"
-            }
-          }
-        },
+        "component": "Text",
+        "text": "English (US)",
         "id": "c201"
+      },
+      {
+        "component": "Row",
+        "children": [
+          "c200",
+          "c201"
+        ],
+        "justify": "start",
+        "align": "center",
+        "id": "c202"
       },
       {
         "component": "Column",
         "children": [
-          "c193",
-          "c195",
-          "c197",
-          "c199",
-          "c201"
-        ],
-        "id": "c202"
-      },
-      {
-        "component": "List",
-        "children": [
-          "c158",
-          "c169",
-          "c180",
-          "c191",
+          "c33",
+          "c34",
+          "c60",
+          "c61",
+          "c87",
+          "c88",
+          "c114",
+          "c115",
+          "c151",
+          "c152",
+          "c173",
+          "c179",
           "c202"
         ],
-        "direction": "horizontal",
-        "align": "start",
         "id": "c203"
       },
       {
-        "component": "Text",
-        "text": "**Exclusive Voice Notes**",
+        "component": "Divider",
         "id": "c204"
       },
       {
         "component": "Text",
-        "text": "Like",
+        "text": "**Keep the scene alive & your vibe fresh**",
         "id": "c205"
       },
       {
-        "component": "Button",
-        "child": "c205",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "Like"
-            }
-          }
-        },
+        "component": "Text",
+        "text": "131",
         "id": "c206"
       },
       {
         "component": "Text",
-        "text": "Follow SoundCloud Stories",
+        "text": "Privacy Policy",
         "id": "c207"
       },
       {
         "component": "Button",
         "child": "c207",
+        "variant": "borderless",
         "action": {
           "event": {
-            "name": "activate",
+            "name": "navigate",
             "context": {
-              "label": "Follow SoundCloud Stories"
+              "href": "https://soundcloud.com/pages/privacy"
             }
           }
         },
         "id": "c208"
       },
       {
-        "component": "Text",
-        "text": "More",
+        "component": "Row",
+        "children": [
+          "c206",
+          "c208"
+        ],
+        "justify": "start",
+        "align": "center",
         "id": "c209"
       },
       {
-        "component": "Button",
-        "child": "c209",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "More"
-            }
-          }
-        },
+        "component": "Text",
+        "text": "**Personalized Ads**",
         "id": "c210"
       },
       {
         "component": "Text",
-        "text": "Voice Notes: Gusta & K.ONE",
+        "text": "List of Partners",
         "id": "c211"
       },
       {
@@ -1967,7 +1899,7 @@
           "event": {
             "name": "navigate",
             "context": {
-              "href": "/soundcloud-stories/sets/voice-notes-gusta-k-one"
+              "href": "#"
             }
           }
         },
@@ -1975,18 +1907,17 @@
       },
       {
         "component": "Text",
-        "text": "SoundCloud Stories",
+        "text": "I accept",
         "id": "c213"
       },
       {
         "component": "Button",
         "child": "c213",
-        "variant": "borderless",
         "action": {
           "event": {
-            "name": "navigate",
+            "name": "activate",
             "context": {
-              "href": "/soundcloud-stories"
+              "label": "I accept"
             }
           }
         },
@@ -1994,24 +1925,25 @@
       },
       {
         "component": "Text",
-        "text": "2026",
+        "text": "Reject all",
         "id": "c215"
       },
       {
-        "component": "Column",
-        "children": [
-          "c206",
-          "c208",
-          "c210",
-          "c212",
-          "c214",
-          "c215"
-        ],
+        "component": "Button",
+        "child": "c215",
+        "action": {
+          "event": {
+            "name": "activate",
+            "context": {
+              "label": "Reject all"
+            }
+          }
+        },
         "id": "c216"
       },
       {
         "component": "Text",
-        "text": "Like",
+        "text": "Manage preferences",
         "id": "c217"
       },
       {
@@ -2021,3346 +1953,42 @@
           "event": {
             "name": "activate",
             "context": {
-              "label": "Like"
+              "label": "Manage preferences"
             }
           }
         },
         "id": "c218"
       },
       {
-        "component": "Text",
-        "text": "Follow SoundCloud Stories",
+        "component": "Row",
+        "children": [
+          "c205",
+          "c209",
+          "c210",
+          "c212",
+          "c214",
+          "c216",
+          "c218"
+        ],
+        "justify": "start",
+        "align": "center",
         "id": "c219"
       },
       {
-        "component": "Button",
-        "child": "c219",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "Follow SoundCloud Stories"
-            }
-          }
-        },
+        "component": "Divider",
         "id": "c220"
-      },
-      {
-        "component": "Text",
-        "text": "More",
-        "id": "c221"
-      },
-      {
-        "component": "Button",
-        "child": "c221",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "More"
-            }
-          }
-        },
-        "id": "c222"
-      },
-      {
-        "component": "Text",
-        "text": "Voice Notes: mischluft",
-        "id": "c223"
-      },
-      {
-        "component": "Button",
-        "child": "c223",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "/soundcloud-stories/sets/voice-nots-mischluft"
-            }
-          }
-        },
-        "id": "c224"
-      },
-      {
-        "component": "Text",
-        "text": "SoundCloud Stories",
-        "id": "c225"
-      },
-      {
-        "component": "Button",
-        "child": "c225",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "/soundcloud-stories"
-            }
-          }
-        },
-        "id": "c226"
-      },
-      {
-        "component": "Text",
-        "text": "2026",
-        "id": "c227"
-      },
-      {
-        "component": "Column",
-        "children": [
-          "c218",
-          "c220",
-          "c222",
-          "c224",
-          "c226",
-          "c227"
-        ],
-        "id": "c228"
-      },
-      {
-        "component": "Text",
-        "text": "Like",
-        "id": "c229"
-      },
-      {
-        "component": "Button",
-        "child": "c229",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "Like"
-            }
-          }
-        },
-        "id": "c230"
-      },
-      {
-        "component": "Text",
-        "text": "Follow SoundCloud Stories",
-        "id": "c231"
-      },
-      {
-        "component": "Button",
-        "child": "c231",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "Follow SoundCloud Stories"
-            }
-          }
-        },
-        "id": "c232"
-      },
-      {
-        "component": "Text",
-        "text": "More",
-        "id": "c233"
-      },
-      {
-        "component": "Button",
-        "child": "c233",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "More"
-            }
-          }
-        },
-        "id": "c234"
-      },
-      {
-        "component": "Text",
-        "text": "Voice Notes: Ordley",
-        "id": "c235"
-      },
-      {
-        "component": "Button",
-        "child": "c235",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "/soundcloud-stories/sets/voice-notes-ordley"
-            }
-          }
-        },
-        "id": "c236"
-      },
-      {
-        "component": "Text",
-        "text": "SoundCloud Stories",
-        "id": "c237"
-      },
-      {
-        "component": "Button",
-        "child": "c237",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "/soundcloud-stories"
-            }
-          }
-        },
-        "id": "c238"
-      },
-      {
-        "component": "Text",
-        "text": "2026",
-        "id": "c239"
-      },
-      {
-        "component": "Column",
-        "children": [
-          "c230",
-          "c232",
-          "c234",
-          "c236",
-          "c238",
-          "c239"
-        ],
-        "id": "c240"
-      },
-      {
-        "component": "Text",
-        "text": "Like",
-        "id": "c241"
-      },
-      {
-        "component": "Button",
-        "child": "c241",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "Like"
-            }
-          }
-        },
-        "id": "c242"
-      },
-      {
-        "component": "Text",
-        "text": "Follow SoundCloud Stories",
-        "id": "c243"
-      },
-      {
-        "component": "Button",
-        "child": "c243",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "Follow SoundCloud Stories"
-            }
-          }
-        },
-        "id": "c244"
-      },
-      {
-        "component": "Text",
-        "text": "More",
-        "id": "c245"
-      },
-      {
-        "component": "Button",
-        "child": "c245",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "More"
-            }
-          }
-        },
-        "id": "c246"
-      },
-      {
-        "component": "Text",
-        "text": "Voice Notes: lil aaron",
-        "id": "c247"
-      },
-      {
-        "component": "Button",
-        "child": "c247",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "/soundcloud-stories/sets/voice-notes-lil-aaron"
-            }
-          }
-        },
-        "id": "c248"
-      },
-      {
-        "component": "Text",
-        "text": "SoundCloud Stories",
-        "id": "c249"
-      },
-      {
-        "component": "Button",
-        "child": "c249",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "/soundcloud-stories"
-            }
-          }
-        },
-        "id": "c250"
-      },
-      {
-        "component": "Text",
-        "text": "2026",
-        "id": "c251"
-      },
-      {
-        "component": "Column",
-        "children": [
-          "c242",
-          "c244",
-          "c246",
-          "c248",
-          "c250",
-          "c251"
-        ],
-        "id": "c252"
-      },
-      {
-        "component": "Text",
-        "text": "Like",
-        "id": "c253"
-      },
-      {
-        "component": "Button",
-        "child": "c253",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "Like"
-            }
-          }
-        },
-        "id": "c254"
-      },
-      {
-        "component": "Text",
-        "text": "Follow SoundCloud Stories",
-        "id": "c255"
-      },
-      {
-        "component": "Button",
-        "child": "c255",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "Follow SoundCloud Stories"
-            }
-          }
-        },
-        "id": "c256"
-      },
-      {
-        "component": "Text",
-        "text": "More",
-        "id": "c257"
-      },
-      {
-        "component": "Button",
-        "child": "c257",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "More"
-            }
-          }
-        },
-        "id": "c258"
-      },
-      {
-        "component": "Text",
-        "text": "Voice Notes: Lambb",
-        "id": "c259"
-      },
-      {
-        "component": "Button",
-        "child": "c259",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "/soundcloud-stories/sets/voice-notes-lambb"
-            }
-          }
-        },
-        "id": "c260"
-      },
-      {
-        "component": "Text",
-        "text": "SoundCloud Stories",
-        "id": "c261"
-      },
-      {
-        "component": "Button",
-        "child": "c261",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "/soundcloud-stories"
-            }
-          }
-        },
-        "id": "c262"
-      },
-      {
-        "component": "Text",
-        "text": "2026",
-        "id": "c263"
-      },
-      {
-        "component": "Column",
-        "children": [
-          "c254",
-          "c256",
-          "c258",
-          "c260",
-          "c262",
-          "c263"
-        ],
-        "id": "c264"
-      },
-      {
-        "component": "List",
-        "children": [
-          "c216",
-          "c228",
-          "c240",
-          "c252",
-          "c264"
-        ],
-        "direction": "horizontal",
-        "align": "start",
-        "id": "c265"
-      },
-      {
-        "component": "Text",
-        "text": "**Trending by genre**",
-        "id": "c266"
-      },
-      {
-        "component": "Text",
-        "text": "Like",
-        "id": "c267"
-      },
-      {
-        "component": "Button",
-        "child": "c267",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "Like"
-            }
-          }
-        },
-        "id": "c268"
-      },
-      {
-        "component": "Text",
-        "text": "More",
-        "id": "c269"
-      },
-      {
-        "component": "Button",
-        "child": "c269",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "More"
-            }
-          }
-        },
-        "id": "c270"
-      },
-      {
-        "component": "Text",
-        "text": "Trap",
-        "id": "c271"
-      },
-      {
-        "component": "Button",
-        "child": "c271",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "/discover/sets/trending-by-genre:trap"
-            }
-          }
-        },
-        "id": "c272"
-      },
-      {
-        "component": "Text",
-        "text": "Trending",
-        "id": "c273"
-      },
-      {
-        "component": "Column",
-        "children": [
-          "c268",
-          "c270",
-          "c272",
-          "c273"
-        ],
-        "id": "c274"
-      },
-      {
-        "component": "Text",
-        "text": "Like",
-        "id": "c275"
-      },
-      {
-        "component": "Button",
-        "child": "c275",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "Like"
-            }
-          }
-        },
-        "id": "c276"
-      },
-      {
-        "component": "Text",
-        "text": "More",
-        "id": "c277"
-      },
-      {
-        "component": "Button",
-        "child": "c277",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "More"
-            }
-          }
-        },
-        "id": "c278"
-      },
-      {
-        "component": "Text",
-        "text": "All Genres",
-        "id": "c279"
-      },
-      {
-        "component": "Button",
-        "child": "c279",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "/discover/sets/trending-by-genre:all-genres"
-            }
-          }
-        },
-        "id": "c280"
-      },
-      {
-        "component": "Text",
-        "text": "Trending",
-        "id": "c281"
-      },
-      {
-        "component": "Column",
-        "children": [
-          "c276",
-          "c278",
-          "c280",
-          "c281"
-        ],
-        "id": "c282"
-      },
-      {
-        "component": "Text",
-        "text": "Like",
-        "id": "c283"
-      },
-      {
-        "component": "Button",
-        "child": "c283",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "Like"
-            }
-          }
-        },
-        "id": "c284"
-      },
-      {
-        "component": "Text",
-        "text": "More",
-        "id": "c285"
-      },
-      {
-        "component": "Button",
-        "child": "c285",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "More"
-            }
-          }
-        },
-        "id": "c286"
-      },
-      {
-        "component": "Text",
-        "text": "Hip Hop",
-        "id": "c287"
-      },
-      {
-        "component": "Button",
-        "child": "c287",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "/discover/sets/trending-by-genre:hip-hop"
-            }
-          }
-        },
-        "id": "c288"
-      },
-      {
-        "component": "Text",
-        "text": "Trending",
-        "id": "c289"
-      },
-      {
-        "component": "Column",
-        "children": [
-          "c284",
-          "c286",
-          "c288",
-          "c289"
-        ],
-        "id": "c290"
-      },
-      {
-        "component": "Text",
-        "text": "Like",
-        "id": "c291"
-      },
-      {
-        "component": "Button",
-        "child": "c291",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "Like"
-            }
-          }
-        },
-        "id": "c292"
-      },
-      {
-        "component": "Text",
-        "text": "More",
-        "id": "c293"
-      },
-      {
-        "component": "Button",
-        "child": "c293",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "More"
-            }
-          }
-        },
-        "id": "c294"
-      },
-      {
-        "component": "Text",
-        "text": "Pop",
-        "id": "c295"
-      },
-      {
-        "component": "Button",
-        "child": "c295",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "/discover/sets/trending-by-genre:pop"
-            }
-          }
-        },
-        "id": "c296"
-      },
-      {
-        "component": "Text",
-        "text": "Trending",
-        "id": "c297"
-      },
-      {
-        "component": "Column",
-        "children": [
-          "c292",
-          "c294",
-          "c296",
-          "c297"
-        ],
-        "id": "c298"
-      },
-      {
-        "component": "Text",
-        "text": "Like",
-        "id": "c299"
-      },
-      {
-        "component": "Button",
-        "child": "c299",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "Like"
-            }
-          }
-        },
-        "id": "c300"
-      },
-      {
-        "component": "Text",
-        "text": "More",
-        "id": "c301"
-      },
-      {
-        "component": "Button",
-        "child": "c301",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "More"
-            }
-          }
-        },
-        "id": "c302"
-      },
-      {
-        "component": "Text",
-        "text": "Electronic",
-        "id": "c303"
-      },
-      {
-        "component": "Button",
-        "child": "c303",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "/discover/sets/trending-by-genre:electronic"
-            }
-          }
-        },
-        "id": "c304"
-      },
-      {
-        "component": "Text",
-        "text": "Trending",
-        "id": "c305"
-      },
-      {
-        "component": "Column",
-        "children": [
-          "c300",
-          "c302",
-          "c304",
-          "c305"
-        ],
-        "id": "c306"
-      },
-      {
-        "component": "List",
-        "children": [
-          "c274",
-          "c282",
-          "c290",
-          "c298",
-          "c306"
-        ],
-        "direction": "horizontal",
-        "align": "start",
-        "id": "c307"
-      },
-      {
-        "component": "Text",
-        "text": "*Go mobile*",
-        "id": "c308"
-      },
-      {
-        "component": "Text",
-        "text": "Download on the App Store",
-        "id": "c309"
-      },
-      {
-        "component": "Button",
-        "child": "c309",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "https://itunes.apple.com/us/app/soundcloud/id336353151?mt=8"
-            }
-          }
-        },
-        "id": "c310"
-      },
-      {
-        "component": "Text",
-        "text": "Get it on Google Play",
-        "id": "c311"
-      },
-      {
-        "component": "Button",
-        "child": "c311",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "https://play.google.com/store/apps/details?id=com.soundcloud.android&hl=us&referrer=utm_source%3Dsoundcloud%26utm_medium%3Dweb%26utm_campaign%3Dweb_xsell_discover_page"
-            }
-          }
-        },
-        "id": "c312"
-      },
-      {
-        "component": "Column",
-        "children": [
-          "c308",
-          "c310",
-          "c312"
-        ],
-        "id": "c313"
-      },
-      {
-        "component": "Text",
-        "text": "Legal",
-        "id": "c314"
-      },
-      {
-        "component": "Button",
-        "child": "c314",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "/terms-of-use"
-            }
-          }
-        },
-        "id": "c315"
-      },
-      {
-        "component": "Text",
-        "text": "Privacy",
-        "id": "c316"
-      },
-      {
-        "component": "Button",
-        "child": "c316",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "/pages/privacy"
-            }
-          }
-        },
-        "id": "c317"
-      },
-      {
-        "component": "Text",
-        "text": "Cookie Policy",
-        "id": "c318"
-      },
-      {
-        "component": "Button",
-        "child": "c318",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "/pages/cookies"
-            }
-          }
-        },
-        "id": "c319"
-      },
-      {
-        "component": "Text",
-        "text": "Cookie Manager",
-        "id": "c320"
-      },
-      {
-        "component": "Button",
-        "child": "c320",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "#"
-            }
-          }
-        },
-        "id": "c321"
-      },
-      {
-        "component": "Text",
-        "text": "Imprint",
-        "id": "c322"
-      },
-      {
-        "component": "Button",
-        "child": "c322",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "/imprint"
-            }
-          }
-        },
-        "id": "c323"
-      },
-      {
-        "component": "Text",
-        "text": "Artist Resources",
-        "id": "c324"
-      },
-      {
-        "component": "Button",
-        "child": "c324",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "https://soundcloud.com/getstarted/getheard"
-            }
-          }
-        },
-        "id": "c325"
-      },
-      {
-        "component": "Text",
-        "text": "Newsroom",
-        "id": "c326"
-      },
-      {
-        "component": "Button",
-        "child": "c326",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "https://soundcloud.com/company/newsroom"
-            }
-          }
-        },
-        "id": "c327"
-      },
-      {
-        "component": "Text",
-        "text": "Topics",
-        "id": "c328"
-      },
-      {
-        "component": "Button",
-        "child": "c328",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "https://soundcloud.com/topic"
-            }
-          }
-        },
-        "id": "c329"
-      },
-      {
-        "component": "Text",
-        "text": "Charts",
-        "id": "c330"
-      },
-      {
-        "component": "Button",
-        "child": "c330",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "/charts/top"
-            }
-          }
-        },
-        "id": "c331"
-      },
-      {
-        "component": "Text",
-        "text": "Transparency Reports",
-        "id": "c332"
-      },
-      {
-        "component": "Button",
-        "child": "c332",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "/transparency-reports"
-            }
-          }
-        },
-        "id": "c333"
-      },
-      {
-        "component": "List",
-        "children": [
-          "c315",
-          "c317",
-          "c319",
-          "c321",
-          "c323",
-          "c325",
-          "c327",
-          "c329",
-          "c331",
-          "c333"
-        ],
-        "direction": "horizontal",
-        "align": "start",
-        "id": "c334"
-      },
-      {
-        "component": "Text",
-        "text": "English (US)",
-        "id": "c335"
-      },
-      {
-        "component": "Column",
-        "children": [
-          "c32",
-          "c33",
-          "c89",
-          "c90",
-          "c146",
-          "c147",
-          "c203",
-          "c204",
-          "c265",
-          "c266",
-          "c307",
-          "c313",
-          "c334",
-          "c335"
-        ],
-        "id": "c336"
-      },
-      {
-        "component": "Text",
-        "text": "Next up",
-        "id": "c337"
-      },
-      {
-        "component": "Text",
-        "text": "Clear",
-        "id": "c338"
-      },
-      {
-        "component": "Button",
-        "child": "c338",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "Clear"
-            }
-          }
-        },
-        "id": "c339"
-      },
-      {
-        "component": "Text",
-        "text": "Skip to previous",
-        "id": "c340"
-      },
-      {
-        "component": "Button",
-        "child": "c340",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "Skip to previous"
-            }
-          }
-        },
-        "id": "c341"
-      },
-      {
-        "component": "Text",
-        "text": "Play current",
-        "id": "c342"
-      },
-      {
-        "component": "Button",
-        "child": "c342",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "Play current"
-            }
-          }
-        },
-        "id": "c343"
-      },
-      {
-        "component": "Text",
-        "text": "Skip to next",
-        "id": "c344"
-      },
-      {
-        "component": "Button",
-        "child": "c344",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "Skip to next"
-            }
-          }
-        },
-        "id": "c345"
-      },
-      {
-        "component": "Text",
-        "text": "Shuffle",
-        "id": "c346"
-      },
-      {
-        "component": "Button",
-        "child": "c346",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "Shuffle"
-            }
-          }
-        },
-        "id": "c347"
-      },
-      {
-        "component": "Text",
-        "text": "Repeat track",
-        "id": "c348"
-      },
-      {
-        "component": "Button",
-        "child": "c348",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "Repeat track"
-            }
-          }
-        },
-        "id": "c349"
-      },
-      {
-        "component": "Text",
-        "text": "Volume",
-        "id": "c350"
-      },
-      {
-        "component": "Text",
-        "text": "Use shift and the arrow up and down keys to change the volume.",
-        "id": "c351"
-      },
-      {
-        "component": "Column",
-        "children": [
-          "c337",
-          "c339",
-          "c341",
-          "c343",
-          "c345",
-          "c347",
-          "c349",
-          "c350",
-          "c351"
-        ],
-        "id": "c352"
-      },
-      {
-        "component": "Divider",
-        "id": "c353"
-      },
-      {
-        "component": "Text",
-        "text": "**Keep the scene alive & your vibe fresh**",
-        "id": "c354"
-      },
-      {
-        "component": "Text",
-        "text": "131",
-        "id": "c355"
-      },
-      {
-        "component": "Text",
-        "text": "Privacy Policy",
-        "id": "c356"
-      },
-      {
-        "component": "Button",
-        "child": "c356",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "https://soundcloud.com/pages/privacy"
-            }
-          }
-        },
-        "id": "c357"
-      },
-      {
-        "component": "Text",
-        "text": "**Personalized Ads**",
-        "id": "c358"
-      },
-      {
-        "component": "Text",
-        "text": "List of Partners",
-        "id": "c359"
-      },
-      {
-        "component": "Button",
-        "child": "c359",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "#"
-            }
-          }
-        },
-        "id": "c360"
-      },
-      {
-        "component": "Text",
-        "text": "I accept",
-        "id": "c361"
-      },
-      {
-        "component": "Button",
-        "child": "c361",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "I accept"
-            }
-          }
-        },
-        "id": "c362"
-      },
-      {
-        "component": "Text",
-        "text": "Reject all",
-        "id": "c363"
-      },
-      {
-        "component": "Button",
-        "child": "c363",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "Reject all"
-            }
-          }
-        },
-        "id": "c364"
-      },
-      {
-        "component": "Text",
-        "text": "Manage preferences",
-        "id": "c365"
-      },
-      {
-        "component": "Button",
-        "child": "c365",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "Manage preferences"
-            }
-          }
-        },
-        "id": "c366"
-      },
-      {
-        "component": "Image",
-        "url": "https://cdn.cookielaw.org/logos/static/ot_company_logo.png",
-        "variant": "smallFeature",
-        "fit": "contain",
-        "description": "Company Logo",
-        "id": "c367"
-      },
-      {
-        "component": "Text",
-        "text": "**About Your Privacy**",
-        "id": "c368"
-      },
-      {
-        "component": "Text",
-        "text": "Read more about our Cookie Policy",
-        "id": "c369"
-      },
-      {
-        "component": "Button",
-        "child": "c369",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "https://soundcloud.com/pages/cookies"
-            }
-          }
-        },
-        "id": "c370"
-      },
-      {
-        "component": "Text",
-        "text": "Allow All",
-        "id": "c371"
-      },
-      {
-        "component": "Button",
-        "child": "c371",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "Allow All"
-            }
-          }
-        },
-        "id": "c372"
-      },
-      {
-        "component": "Text",
-        "text": "**Manage Consent Preferences**",
-        "id": "c373"
-      },
-      {
-        "component": "Text",
-        "text": "*Strictly Necessary Cookies*",
-        "id": "c374"
-      },
-      {
-        "component": "Text",
-        "text": "Always Active",
-        "id": "c375"
-      },
-      {
-        "component": "Text",
-        "text": "These cookies are necessary for the website to function and cannot be switched off in our systems. They are usually only set in response to actions made by you which amount to a request for services, such as setting your privacy preferences, logging in or filling in forms. You can set your browser to block these cookies, but some parts of the site will not then work.",
-        "id": "c376"
-      },
-      {
-        "component": "Text",
-        "text": "Cookies Details",
-        "id": "c377"
-      },
-      {
-        "component": "Button",
-        "child": "c377",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "Cookies Details"
-            }
-          }
-        },
-        "id": "c378"
-      },
-      {
-        "component": "Text",
-        "text": "*Functional Cookies*",
-        "id": "c379"
-      },
-      {
-        "value": {
-          "@path": "/fields/ot_group_id_C0003"
-        },
-        "component": "CheckBox",
-        "label": "ot-group-id-C0003",
-        "id": "c380"
-      },
-      {
-        "component": "Text",
-        "text": "Functional Cookies",
-        "id": "c381"
-      },
-      {
-        "component": "Text",
-        "text": "These cookies enable the website to provide enhanced functionality and personalisation. They may be set by us or by third party providers whose services we have added to our pages. If you do not allow these cookies then some or all of these services may not function properly.",
-        "id": "c382"
-      },
-      {
-        "component": "Text",
-        "text": "Cookies Details",
-        "id": "c383"
-      },
-      {
-        "component": "Button",
-        "child": "c383",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "Cookies Details"
-            }
-          }
-        },
-        "id": "c384"
-      },
-      {
-        "component": "Column",
-        "children": [
-          "c379",
-          "c380",
-          "c381",
-          "c382",
-          "c384"
-        ],
-        "id": "c385"
-      },
-      {
-        "component": "Text",
-        "text": "*Targeting Cookies*",
-        "id": "c386"
-      },
-      {
-        "value": {
-          "@path": "/fields/ot_group_id_C0004"
-        },
-        "component": "CheckBox",
-        "label": "ot-group-id-C0004",
-        "id": "c387"
-      },
-      {
-        "component": "Text",
-        "text": "Targeting Cookies",
-        "id": "c388"
-      },
-      {
-        "component": "Text",
-        "text": "These cookies may be set by us or by our advertising partners. They are used for targeted advertising or for other purposes related to our marketing efforts.",
-        "id": "c389"
-      },
-      {
-        "component": "Text",
-        "text": "Cookies Details",
-        "id": "c390"
-      },
-      {
-        "component": "Button",
-        "child": "c390",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "Cookies Details"
-            }
-          }
-        },
-        "id": "c391"
-      },
-      {
-        "component": "Column",
-        "children": [
-          "c386",
-          "c387",
-          "c388",
-          "c389",
-          "c391"
-        ],
-        "id": "c392"
-      },
-      {
-        "component": "Text",
-        "text": "*Performance Cookies*",
-        "id": "c393"
-      },
-      {
-        "value": {
-          "@path": "/fields/ot_group_id_C0002"
-        },
-        "component": "CheckBox",
-        "label": "ot-group-id-C0002",
-        "id": "c394"
-      },
-      {
-        "component": "Text",
-        "text": "Performance Cookies",
-        "id": "c395"
-      },
-      {
-        "component": "Text",
-        "text": "These cookies allow us to count unique visits and traffic sources so we can measure and improve the performance of our site. They help us to know which pages are the most and least popular and see how visitors move around the site.",
-        "id": "c396"
-      },
-      {
-        "component": "Text",
-        "text": "Cookies Details",
-        "id": "c397"
-      },
-      {
-        "component": "Button",
-        "child": "c397",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "Cookies Details"
-            }
-          }
-        },
-        "id": "c398"
-      },
-      {
-        "component": "Column",
-        "children": [
-          "c393",
-          "c394",
-          "c395",
-          "c396",
-          "c398"
-        ],
-        "id": "c399"
-      },
-      {
-        "component": "List",
-        "children": [
-          "c385",
-          "c392",
-          "c399"
-        ],
-        "id": "c400"
-      },
-      {
-        "component": "Text",
-        "text": "*Store and/or access information on a device 119 partners can use this purpose*",
-        "id": "c401"
-      },
-      {
-        "value": {
-          "@path": "/fields/ot_group_id_IAB2V2_1"
-        },
-        "component": "CheckBox",
-        "label": "ot-group-id-IAB2V2_1",
-        "id": "c402"
-      },
-      {
-        "component": "Text",
-        "text": "Store and/or access information on a device",
-        "id": "c403"
-      },
-      {
-        "component": "Text",
-        "text": "Cookies, device or similar online identifiers (e.g. login-based identifiers, randomly assigned identifiers, network based identifiers) together with other information (e.g. browser type and information, language, screen size, supported technologies etc.) can be stored or read on your device to recognise it each time it connects to an app or to a website, for one or several of the purposes presented here.",
-        "id": "c404"
-      },
-      {
-        "component": "Text",
-        "text": "List of IAB Vendors",
-        "id": "c405"
-      },
-      {
-        "component": "Button",
-        "child": "c405",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "List of IAB Vendors"
-            }
-          }
-        },
-        "id": "c406"
-      },
-      {
-        "component": "Text",
-        "text": "| View Full Legal Text",
-        "id": "c407"
-      },
-      {
-        "component": "Button",
-        "child": "c407",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "| View Full Legal Text"
-            }
-          }
-        },
-        "id": "c408"
-      },
-      {
-        "component": "Text",
-        "text": "*Personalised advertising and content, advertising and content measurement, audience research and services development 129 partners can use this purpose*",
-        "id": "c409"
-      },
-      {
-        "value": {
-          "@path": "/fields/ot_group_id_V2STACK42"
-        },
-        "component": "CheckBox",
-        "label": "ot-group-id-V2STACK42",
-        "id": "c410"
-      },
-      {
-        "component": "Text",
-        "text": "Personalised advertising and content, advertising and content measurement, audience research and services development",
-        "id": "c411"
-      },
-      {
-        "component": "Text",
-        "text": "*Use limited data to select advertising 101 partners can use this purpose*",
-        "id": "c412"
-      },
-      {
-        "value": {
-          "@path": "/fields/switch"
-        },
-        "component": "CheckBox",
-        "label": "Use limited data to select advertising",
-        "id": "c413"
-      },
-      {
-        "component": "Text",
-        "text": "Switch Label",
-        "id": "c414"
-      },
-      {
-        "component": "Text",
-        "text": "Advertising presented to you on this service can be based on limited data, such as the website or app you are using, your non-precise location, your device type or which content you are (or have been) interacting with (for example, to limit the number of times an ad is presented to you).",
-        "id": "c415"
-      },
-      {
-        "component": "Text",
-        "text": "View Full Legal Text",
-        "id": "c416"
-      },
-      {
-        "component": "Button",
-        "child": "c416",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "View Full Legal Text"
-            }
-          }
-        },
-        "id": "c417"
-      },
-      {
-        "component": "Text",
-        "text": "Object to Legitimate Interests",
-        "id": "c418"
-      },
-      {
-        "component": "Button",
-        "child": "c418",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "Object to Legitimate Interests"
-            }
-          }
-        },
-        "id": "c419"
-      },
-      {
-        "component": "Text",
-        "text": "Remove Objection",
-        "id": "c420"
-      },
-      {
-        "component": "Button",
-        "child": "c420",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "Remove Objection"
-            }
-          }
-        },
-        "id": "c421"
-      },
-      {
-        "component": "Text",
-        "text": "*Create profiles for personalised advertising 96 partners can use this purpose*",
-        "id": "c422"
-      },
-      {
-        "value": {
-          "@path": "/fields/switch_2"
-        },
-        "component": "CheckBox",
-        "label": "Create profiles for personalised advertising",
-        "id": "c423"
-      },
-      {
-        "component": "Text",
-        "text": "Switch Label",
-        "id": "c424"
-      },
-      {
-        "component": "Text",
-        "text": "Information about your activity on this service (such as forms you submit, content you look at) can be stored and combined with other information about you (for example, information from your previous activity on this service and other websites or apps) or similar users. This is then used to build or improve a profile about you (that might include possible interests and personal aspects). Your profile can be used (also later) to present advertising that appears more relevant based on your possible interests by this and other entities.",
-        "id": "c425"
-      },
-      {
-        "component": "Text",
-        "text": "View Full Legal Text",
-        "id": "c426"
-      },
-      {
-        "component": "Button",
-        "child": "c426",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "View Full Legal Text"
-            }
-          }
-        },
-        "id": "c427"
-      },
-      {
-        "component": "Column",
-        "children": [
-          "c422",
-          "c423",
-          "c424",
-          "c425",
-          "c427"
-        ],
-        "id": "c428"
-      },
-      {
-        "component": "Text",
-        "text": "*Use profiles to select personalised advertising 95 partners can use this purpose*",
-        "id": "c429"
-      },
-      {
-        "value": {
-          "@path": "/fields/switch_3"
-        },
-        "component": "CheckBox",
-        "label": "Use profiles to select personalised advertising",
-        "id": "c430"
-      },
-      {
-        "component": "Text",
-        "text": "Switch Label",
-        "id": "c431"
-      },
-      {
-        "component": "Text",
-        "text": "Advertising presented to you on this service can be based on your advertising profiles, which can reflect your activity on this service or other websites or apps (like the forms you submit, content you look at), possible interests and personal aspects.",
-        "id": "c432"
-      },
-      {
-        "component": "Text",
-        "text": "View Full Legal Text",
-        "id": "c433"
-      },
-      {
-        "component": "Button",
-        "child": "c433",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "View Full Legal Text"
-            }
-          }
-        },
-        "id": "c434"
-      },
-      {
-        "component": "Column",
-        "children": [
-          "c429",
-          "c430",
-          "c431",
-          "c432",
-          "c434"
-        ],
-        "id": "c435"
-      },
-      {
-        "component": "Text",
-        "text": "*Create profiles to personalise content 33 partners can use this purpose*",
-        "id": "c436"
-      },
-      {
-        "value": {
-          "@path": "/fields/switch_4"
-        },
-        "component": "CheckBox",
-        "label": "Create profiles to personalise content",
-        "id": "c437"
-      },
-      {
-        "component": "Text",
-        "text": "Switch Label",
-        "id": "c438"
-      },
-      {
-        "component": "Text",
-        "text": "Information about your activity on this service (for instance, forms you submit, non-advertising content you look at) can be stored and combined with other information about you (such as your previous activity on this service or other websites or apps) or similar users. This is then used to build or improve a profile about you (which might for example include possible interests and personal aspects). Your profile can be used (also later) to present content that appears more relevant based on your possible interests, such as by adapting the order in which content is shown to you, so that it is even easier for you to find content that matches your interests.",
-        "id": "c439"
-      },
-      {
-        "component": "Text",
-        "text": "View Full Legal Text",
-        "id": "c440"
-      },
-      {
-        "component": "Button",
-        "child": "c440",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "View Full Legal Text"
-            }
-          }
-        },
-        "id": "c441"
-      },
-      {
-        "component": "Column",
-        "children": [
-          "c436",
-          "c437",
-          "c438",
-          "c439",
-          "c441"
-        ],
-        "id": "c442"
-      },
-      {
-        "component": "Text",
-        "text": "*Use profiles to select personalised content 31 partners can use this purpose*",
-        "id": "c443"
-      },
-      {
-        "value": {
-          "@path": "/fields/switch_5"
-        },
-        "component": "CheckBox",
-        "label": "Use profiles to select personalised content",
-        "id": "c444"
-      },
-      {
-        "component": "Text",
-        "text": "Switch Label",
-        "id": "c445"
-      },
-      {
-        "component": "Text",
-        "text": "Content presented to you on this service can be based on your content personalisation profiles, which can reflect your activity on this or other services (for instance, the forms you submit, content you look at), possible interests and personal aspects. This can for example be used to adapt the order in which content is shown to you, so that it is even easier for you to find (non-advertising) content that matches your interests.",
-        "id": "c446"
-      },
-      {
-        "component": "Text",
-        "text": "View Full Legal Text",
-        "id": "c447"
-      },
-      {
-        "component": "Button",
-        "child": "c447",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "View Full Legal Text"
-            }
-          }
-        },
-        "id": "c448"
-      },
-      {
-        "component": "Column",
-        "children": [
-          "c443",
-          "c444",
-          "c445",
-          "c446",
-          "c448"
-        ],
-        "id": "c449"
-      },
-      {
-        "component": "List",
-        "children": [
-          "c428",
-          "c435",
-          "c442",
-          "c449"
-        ],
-        "id": "c450"
-      },
-      {
-        "component": "Text",
-        "text": "*Measure advertising performance 123 partners can use this purpose*",
-        "id": "c451"
-      },
-      {
-        "value": {
-          "@path": "/fields/switch_6"
-        },
-        "component": "CheckBox",
-        "label": "Measure advertising performance",
-        "id": "c452"
-      },
-      {
-        "component": "Text",
-        "text": "Switch Label",
-        "id": "c453"
-      },
-      {
-        "component": "Text",
-        "text": "Information regarding which advertising is presented to you and how you interact with it can be used to determine how well an advert has worked for you or other users and whether the goals of the advertising were reached. For instance, whether you saw an ad, whether you clicked on it, whether it led you to buy a product or visit a website, etc. This is very helpful to understand the relevance of advertising campaigns.",
-        "id": "c454"
-      },
-      {
-        "component": "Text",
-        "text": "View Full Legal Text",
-        "id": "c455"
-      },
-      {
-        "component": "Button",
-        "child": "c455",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "View Full Legal Text"
-            }
-          }
-        },
-        "id": "c456"
-      },
-      {
-        "component": "Text",
-        "text": "Object to Legitimate Interests",
-        "id": "c457"
-      },
-      {
-        "component": "Button",
-        "child": "c457",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "Object to Legitimate Interests"
-            }
-          }
-        },
-        "id": "c458"
-      },
-      {
-        "component": "Text",
-        "text": "Remove Objection",
-        "id": "c459"
-      },
-      {
-        "component": "Button",
-        "child": "c459",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "Remove Objection"
-            }
-          }
-        },
-        "id": "c460"
-      },
-      {
-        "component": "Column",
-        "children": [
-          "c451",
-          "c452",
-          "c453",
-          "c454",
-          "c456",
-          "c458",
-          "c460"
-        ],
-        "id": "c461"
-      },
-      {
-        "component": "Text",
-        "text": "*Measure content performance 52 partners can use this purpose*",
-        "id": "c462"
-      },
-      {
-        "value": {
-          "@path": "/fields/switch_7"
-        },
-        "component": "CheckBox",
-        "label": "Measure content performance",
-        "id": "c463"
-      },
-      {
-        "component": "Text",
-        "text": "Switch Label",
-        "id": "c464"
-      },
-      {
-        "component": "Text",
-        "text": "Information regarding which content is presented to you and how you interact with it can be used to determine whether the (non-advertising) content e.g. reached its intended audience and matched your interests. For instance, whether you read an article, watch a video, listen to a podcast or look at a product description, how long you spent on this service and the web pages you visit etc. This is very helpful to understand the relevance of (non-advertising) content that is shown to you.",
-        "id": "c465"
-      },
-      {
-        "component": "Text",
-        "text": "View Full Legal Text",
-        "id": "c466"
-      },
-      {
-        "component": "Button",
-        "child": "c466",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "View Full Legal Text"
-            }
-          }
-        },
-        "id": "c467"
-      },
-      {
-        "component": "Text",
-        "text": "Object to Legitimate Interests",
-        "id": "c468"
-      },
-      {
-        "component": "Button",
-        "child": "c468",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "Object to Legitimate Interests"
-            }
-          }
-        },
-        "id": "c469"
-      },
-      {
-        "component": "Text",
-        "text": "Remove Objection",
-        "id": "c470"
-      },
-      {
-        "component": "Button",
-        "child": "c470",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "Remove Objection"
-            }
-          }
-        },
-        "id": "c471"
-      },
-      {
-        "component": "Column",
-        "children": [
-          "c462",
-          "c463",
-          "c464",
-          "c465",
-          "c467",
-          "c469",
-          "c471"
-        ],
-        "id": "c472"
-      },
-      {
-        "component": "Text",
-        "text": "*Understand audiences through statistics or combinations of data from different sources 87 partners can use this purpose*",
-        "id": "c473"
-      },
-      {
-        "value": {
-          "@path": "/fields/switch_8"
-        },
-        "component": "CheckBox",
-        "label": "Understand audiences through statistics or combinations of data from different sources",
-        "id": "c474"
-      },
-      {
-        "component": "Text",
-        "text": "Switch Label",
-        "id": "c475"
-      },
-      {
-        "component": "Text",
-        "text": "Reports can be generated based on the combination of data sets (like user profiles, statistics, market research, analytics data) regarding your interactions and those of other users with advertising or (non-advertising) content to identify common characteristics (for instance, to determine which target audiences are more receptive to an ad campaign or to certain contents).",
-        "id": "c476"
-      },
-      {
-        "component": "Text",
-        "text": "View Full Legal Text",
-        "id": "c477"
-      },
-      {
-        "component": "Button",
-        "child": "c477",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "View Full Legal Text"
-            }
-          }
-        },
-        "id": "c478"
-      },
-      {
-        "component": "Text",
-        "text": "Object to Legitimate Interests",
-        "id": "c479"
-      },
-      {
-        "component": "Button",
-        "child": "c479",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "Object to Legitimate Interests"
-            }
-          }
-        },
-        "id": "c480"
-      },
-      {
-        "component": "Text",
-        "text": "Remove Objection",
-        "id": "c481"
-      },
-      {
-        "component": "Button",
-        "child": "c481",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "Remove Objection"
-            }
-          }
-        },
-        "id": "c482"
-      },
-      {
-        "component": "Column",
-        "children": [
-          "c473",
-          "c474",
-          "c475",
-          "c476",
-          "c478",
-          "c480",
-          "c482"
-        ],
-        "id": "c483"
-      },
-      {
-        "component": "Text",
-        "text": "*Develop and improve services 105 partners can use this purpose*",
-        "id": "c484"
-      },
-      {
-        "value": {
-          "@path": "/fields/switch_9"
-        },
-        "component": "CheckBox",
-        "label": "Develop and improve services",
-        "id": "c485"
-      },
-      {
-        "component": "Text",
-        "text": "Switch Label",
-        "id": "c486"
-      },
-      {
-        "component": "Text",
-        "text": "Information about your activity on this service, such as your interaction with ads or content, can be very helpful to improve products and services and to build new products and services based on user interactions, the type of audience, etc. This specific purpose does not include the development or improvement of user profiles and identifiers.",
-        "id": "c487"
-      },
-      {
-        "component": "Text",
-        "text": "View Full Legal Text",
-        "id": "c488"
-      },
-      {
-        "component": "Button",
-        "child": "c488",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "View Full Legal Text"
-            }
-          }
-        },
-        "id": "c489"
-      },
-      {
-        "component": "Text",
-        "text": "Object to Legitimate Interests",
-        "id": "c490"
-      },
-      {
-        "component": "Button",
-        "child": "c490",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "Object to Legitimate Interests"
-            }
-          }
-        },
-        "id": "c491"
-      },
-      {
-        "component": "Text",
-        "text": "Remove Objection",
-        "id": "c492"
-      },
-      {
-        "component": "Button",
-        "child": "c492",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "Remove Objection"
-            }
-          }
-        },
-        "id": "c493"
-      },
-      {
-        "component": "Column",
-        "children": [
-          "c484",
-          "c485",
-          "c486",
-          "c487",
-          "c489",
-          "c491",
-          "c493"
-        ],
-        "id": "c494"
-      },
-      {
-        "component": "Text",
-        "text": "*Use limited data to select content 21 partners can use this purpose*",
-        "id": "c495"
-      },
-      {
-        "value": {
-          "@path": "/fields/switch_10"
-        },
-        "component": "CheckBox",
-        "label": "Use limited data to select content",
-        "id": "c496"
-      },
-      {
-        "component": "Text",
-        "text": "Switch Label",
-        "id": "c497"
-      },
-      {
-        "component": "Text",
-        "text": "Content presented to you on this service can be based on limited data, such as the website or app you are using, your non-precise location, your device type, or which content you are (or have been) interacting with (for example, to limit the number of times a video or an article is presented to you).",
-        "id": "c498"
-      },
-      {
-        "component": "Text",
-        "text": "View Full Legal Text",
-        "id": "c499"
-      },
-      {
-        "component": "Button",
-        "child": "c499",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "View Full Legal Text"
-            }
-          }
-        },
-        "id": "c500"
-      },
-      {
-        "component": "Text",
-        "text": "Object to Legitimate Interests",
-        "id": "c501"
-      },
-      {
-        "component": "Button",
-        "child": "c501",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "Object to Legitimate Interests"
-            }
-          }
-        },
-        "id": "c502"
-      },
-      {
-        "component": "Text",
-        "text": "Remove Objection",
-        "id": "c503"
-      },
-      {
-        "component": "Button",
-        "child": "c503",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "Remove Objection"
-            }
-          }
-        },
-        "id": "c504"
-      },
-      {
-        "component": "Column",
-        "children": [
-          "c495",
-          "c496",
-          "c497",
-          "c498",
-          "c500",
-          "c502",
-          "c504"
-        ],
-        "id": "c505"
-      },
-      {
-        "component": "List",
-        "children": [
-          "c461",
-          "c472",
-          "c483",
-          "c494",
-          "c505"
-        ],
-        "id": "c506"
-      },
-      {
-        "component": "Text",
-        "text": "List of IAB Vendors",
-        "id": "c507"
-      },
-      {
-        "component": "Button",
-        "child": "c507",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "List of IAB Vendors"
-            }
-          }
-        },
-        "id": "c508"
-      },
-      {
-        "component": "Text",
-        "text": "*Use precise geolocation data 51 partners can use this special feature*",
-        "id": "c509"
-      },
-      {
-        "value": {
-          "@path": "/fields/ot_group_id_ISF2V2_1"
-        },
-        "component": "CheckBox",
-        "label": "ot-group-id-ISF2V2_1",
-        "id": "c510"
-      },
-      {
-        "component": "Text",
-        "text": "Use precise geolocation data",
-        "id": "c511"
-      },
-      {
-        "component": "Text",
-        "text": "With your acceptance, your precise location (within a radius of less than 500 metres) may be used in support of the purposes explained in this notice.",
-        "id": "c512"
-      },
-      {
-        "component": "Text",
-        "text": "List of IAB Vendors",
-        "id": "c513"
-      },
-      {
-        "component": "Button",
-        "child": "c513",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "List of IAB Vendors"
-            }
-          }
-        },
-        "id": "c514"
-      },
-      {
-        "component": "Text",
-        "text": "*Identify devices based on information actively requested 16 partners can use this special feature*",
-        "id": "c515"
-      },
-      {
-        "value": {
-          "@path": "/fields/ot_group_id_ISF2V2_2"
-        },
-        "component": "CheckBox",
-        "label": "ot-group-id-ISF2V2_2",
-        "id": "c516"
-      },
-      {
-        "component": "Text",
-        "text": "Identify devices based on information actively requested",
-        "id": "c517"
-      },
-      {
-        "component": "Text",
-        "text": "With your acceptance, certain characteristics specific to your device might be requested and used to distinguish it from other devices (such as the installed fonts or plugins, the resolution of your screen) in support of the purposes explained in this notice.",
-        "id": "c518"
-      },
-      {
-        "component": "Text",
-        "text": "List of IAB Vendors",
-        "id": "c519"
-      },
-      {
-        "component": "Button",
-        "child": "c519",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "List of IAB Vendors"
-            }
-          }
-        },
-        "id": "c520"
-      },
-      {
-        "component": "Text",
-        "text": "*Ensure security, prevent and detect fraud, and fix errors 100 partners can use this special purpose*",
-        "id": "c521"
-      },
-      {
-        "component": "Text",
-        "text": "Always Active",
-        "id": "c522"
-      },
-      {
-        "component": "Text",
-        "text": "Your data can be used to monitor for and prevent unusual and possibly fraudulent activity (for example, regarding advertising, ad clicks by bots), and ensure systems and processes work properly and securely. It can also be used to correct any problems you, the publisher or the advertiser may encounter in the delivery of content and ads and in your interaction with them.",
-        "id": "c523"
-      },
-      {
-        "component": "Text",
-        "text": "List of IAB Vendors",
-        "id": "c524"
-      },
-      {
-        "component": "Button",
-        "child": "c524",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "List of IAB Vendors"
-            }
-          }
-        },
-        "id": "c525"
-      },
-      {
-        "component": "Text",
-        "text": "| View Full Legal Text",
-        "id": "c526"
-      },
-      {
-        "component": "Button",
-        "child": "c526",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "| View Full Legal Text"
-            }
-          }
-        },
-        "id": "c527"
-      },
-      {
-        "component": "Text",
-        "text": "*Deliver and present advertising and content 92 partners can use this special purpose*",
-        "id": "c528"
-      },
-      {
-        "component": "Text",
-        "text": "Always Active",
-        "id": "c529"
-      },
-      {
-        "component": "Text",
-        "text": "Certain information (like an IP address or device capabilities) is used to ensure the technical compatibility of the content or advertising, and to facilitate the transmission of the content or ad to your device.",
-        "id": "c530"
-      },
-      {
-        "component": "Text",
-        "text": "List of IAB Vendors",
-        "id": "c531"
-      },
-      {
-        "component": "Button",
-        "child": "c531",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "List of IAB Vendors"
-            }
-          }
-        },
-        "id": "c532"
-      },
-      {
-        "component": "Text",
-        "text": "| View Full Legal Text",
-        "id": "c533"
-      },
-      {
-        "component": "Button",
-        "child": "c533",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "| View Full Legal Text"
-            }
-          }
-        },
-        "id": "c534"
-      },
-      {
-        "component": "Text",
-        "text": "*Match and combine data from other data sources 88 partners can use this feature*",
-        "id": "c535"
-      },
-      {
-        "component": "Text",
-        "text": "Always Active",
-        "id": "c536"
-      },
-      {
-        "component": "Text",
-        "text": "Information about your activity on this service may be matched and combined with other information relating to you and originating from various sources (for instance your activity on a separate online service, your use of a loyalty card in-store, or your answers to a survey), in support of the purposes explained in this notice.",
-        "id": "c537"
-      },
-      {
-        "component": "Text",
-        "text": "List of IAB Vendors",
-        "id": "c538"
-      },
-      {
-        "component": "Button",
-        "child": "c538",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "List of IAB Vendors"
-            }
-          }
-        },
-        "id": "c539"
-      },
-      {
-        "component": "Text",
-        "text": "| View Full Legal Text",
-        "id": "c540"
-      },
-      {
-        "component": "Button",
-        "child": "c540",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "| View Full Legal Text"
-            }
-          }
-        },
-        "id": "c541"
-      },
-      {
-        "component": "Text",
-        "text": "| Features",
-        "id": "c542"
-      },
-      {
-        "component": "Button",
-        "child": "c542",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "| Features"
-            }
-          }
-        },
-        "id": "c543"
-      },
-      {
-        "component": "Column",
-        "children": [
-          "c535",
-          "c536",
-          "c537",
-          "c539",
-          "c541",
-          "c543"
-        ],
-        "id": "c544"
-      },
-      {
-        "component": "Text",
-        "text": "*Link different devices 86 partners can use this feature*",
-        "id": "c545"
-      },
-      {
-        "component": "Text",
-        "text": "Always Active",
-        "id": "c546"
-      },
-      {
-        "component": "Text",
-        "text": "In support of the purposes explained in this notice, your device might be considered as likely linked to other devices that belong to you or your household (for instance because you are logged in to the same service on both your phone and your computer, or because you may use the same Internet connection on both devices).",
-        "id": "c547"
-      },
-      {
-        "component": "Text",
-        "text": "List of IAB Vendors",
-        "id": "c548"
-      },
-      {
-        "component": "Button",
-        "child": "c548",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "List of IAB Vendors"
-            }
-          }
-        },
-        "id": "c549"
-      },
-      {
-        "component": "Text",
-        "text": "| View Full Legal Text",
-        "id": "c550"
-      },
-      {
-        "component": "Button",
-        "child": "c550",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "| View Full Legal Text"
-            }
-          }
-        },
-        "id": "c551"
-      },
-      {
-        "component": "Text",
-        "text": "| Features",
-        "id": "c552"
-      },
-      {
-        "component": "Button",
-        "child": "c552",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "| Features"
-            }
-          }
-        },
-        "id": "c553"
-      },
-      {
-        "component": "Column",
-        "children": [
-          "c545",
-          "c546",
-          "c547",
-          "c549",
-          "c551",
-          "c553"
-        ],
-        "id": "c554"
-      },
-      {
-        "component": "Text",
-        "text": "*Identify devices based on information transmitted automatically 90 partners can use this feature*",
-        "id": "c555"
-      },
-      {
-        "component": "Text",
-        "text": "Always Active",
-        "id": "c556"
-      },
-      {
-        "component": "Text",
-        "text": "Your device might be distinguished from other devices based on information it automatically sends when accessing the Internet (for instance, the IP address of your Internet connection or the type of browser you are using) in support of the purposes exposed in this notice.",
-        "id": "c557"
-      },
-      {
-        "component": "Text",
-        "text": "List of IAB Vendors",
-        "id": "c558"
-      },
-      {
-        "component": "Button",
-        "child": "c558",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "List of IAB Vendors"
-            }
-          }
-        },
-        "id": "c559"
-      },
-      {
-        "component": "Text",
-        "text": "| View Full Legal Text",
-        "id": "c560"
-      },
-      {
-        "component": "Button",
-        "child": "c560",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "| View Full Legal Text"
-            }
-          }
-        },
-        "id": "c561"
-      },
-      {
-        "component": "Text",
-        "text": "| Features",
-        "id": "c562"
-      },
-      {
-        "component": "Button",
-        "child": "c562",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "| Features"
-            }
-          }
-        },
-        "id": "c563"
-      },
-      {
-        "component": "Column",
-        "children": [
-          "c555",
-          "c556",
-          "c557",
-          "c559",
-          "c561",
-          "c563"
-        ],
-        "id": "c564"
-      },
-      {
-        "component": "List",
-        "children": [
-          "c544",
-          "c554",
-          "c564"
-        ],
-        "id": "c565"
-      },
-      {
-        "component": "Text",
-        "text": "*Save and communicate privacy choices 80 partners can use this special purpose*",
-        "id": "c566"
-      },
-      {
-        "component": "Text",
-        "text": "Always Active",
-        "id": "c567"
-      },
-      {
-        "component": "Text",
-        "text": "The choices you make regarding the purposes and entities listed in this notice are saved and made available to those entities in the form of digital signals (such as a string of characters). This is necessary in order to enable both this service and those entities to respect such choices.",
-        "id": "c568"
-      },
-      {
-        "component": "Text",
-        "text": "List of IAB Vendors",
-        "id": "c569"
-      },
-      {
-        "component": "Button",
-        "child": "c569",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "List of IAB Vendors"
-            }
-          }
-        },
-        "id": "c570"
-      },
-      {
-        "component": "Text",
-        "text": "| View Full Legal Text",
-        "id": "c571"
-      },
-      {
-        "component": "Button",
-        "child": "c571",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "| View Full Legal Text"
-            }
-          }
-        },
-        "id": "c572"
-      },
-      {
-        "component": "Column",
-        "children": [
-          "c373",
-          "c374",
-          "c375",
-          "c376",
-          "c378",
-          "c400",
-          "c401",
-          "c402",
-          "c403",
-          "c404",
-          "c406",
-          "c408",
-          "c409",
-          "c410",
-          "c411",
-          "c412",
-          "c413",
-          "c414",
-          "c415",
-          "c417",
-          "c419",
-          "c421",
-          "c450",
-          "c506",
-          "c508",
-          "c509",
-          "c510",
-          "c511",
-          "c512",
-          "c514",
-          "c515",
-          "c516",
-          "c517",
-          "c518",
-          "c520",
-          "c521",
-          "c522",
-          "c523",
-          "c525",
-          "c527",
-          "c528",
-          "c529",
-          "c530",
-          "c532",
-          "c534",
-          "c565",
-          "c566",
-          "c567",
-          "c568",
-          "c570",
-          "c572"
-        ],
-        "id": "c573"
-      },
-      {
-        "component": "Text",
-        "text": "Back Button",
-        "id": "c574"
-      },
-      {
-        "component": "Button",
-        "child": "c574",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "Back Button"
-            }
-          }
-        },
-        "id": "c575"
-      },
-      {
-        "component": "Text",
-        "text": "**Cookie List**",
-        "id": "c576"
-      },
-      {
-        "value": {
-          "@path": "/fields/vendor_search_handler"
-        },
-        "component": "TextField",
-        "label": "Cookie list search",
-        "id": "c577"
-      },
-      {
-        "component": "Text",
-        "text": "Filter Icon",
-        "id": "c578"
-      },
-      {
-        "component": "Button",
-        "child": "c578",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "Filter Icon"
-            }
-          }
-        },
-        "id": "c579"
-      },
-      {
-        "component": "Text",
-        "text": "Clear",
-        "id": "c580"
-      },
-      {
-        "component": "Button",
-        "child": "c580",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "Clear"
-            }
-          }
-        },
-        "id": "c581"
-      },
-      {
-        "value": {
-          "@path": "/fields/field20"
-        },
-        "component": "CheckBox",
-        "label": "Field",
-        "id": "c582"
-      },
-      {
-        "component": "Text",
-        "text": "checkbox label",
-        "id": "c583"
-      },
-      {
-        "component": "Text",
-        "text": "label",
-        "id": "c584"
-      },
-      {
-        "component": "Text",
-        "text": "Apply",
-        "id": "c585"
-      },
-      {
-        "component": "Button",
-        "child": "c585",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "Apply"
-            }
-          }
-        },
-        "id": "c586"
-      },
-      {
-        "component": "Text",
-        "text": "Cancel",
-        "id": "c587"
-      },
-      {
-        "component": "Button",
-        "child": "c587",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "Cancel"
-            }
-          }
-        },
-        "id": "c588"
-      },
-      {
-        "component": "Column",
-        "children": [
-          "c581",
-          "c582",
-          "c583",
-          "c584",
-          "c586",
-          "c588"
-        ],
-        "id": "c589"
-      },
-      {
-        "component": "Text",
-        "text": "Consent",
-        "id": "c590"
-      },
-      {
-        "component": "Text",
-        "text": "Leg.Interest",
-        "id": "c591"
-      },
-      {
-        "value": {
-          "@path": "/fields/field21"
-        },
-        "component": "CheckBox",
-        "label": "Field",
-        "id": "c592"
-      },
-      {
-        "component": "Text",
-        "text": "checkbox label",
-        "id": "c593"
-      },
-      {
-        "component": "Text",
-        "text": "label",
-        "id": "c594"
-      },
-      {
-        "component": "Column",
-        "children": [
-          "c592",
-          "c593",
-          "c594"
-        ],
-        "id": "c595"
-      },
-      {
-        "value": {
-          "@path": "/fields/field22"
-        },
-        "component": "CheckBox",
-        "label": "Field",
-        "id": "c596"
-      },
-      {
-        "component": "Text",
-        "text": "checkbox label",
-        "id": "c597"
-      },
-      {
-        "component": "Text",
-        "text": "label",
-        "id": "c598"
-      },
-      {
-        "component": "Column",
-        "children": [
-          "c596",
-          "c597",
-          "c598"
-        ],
-        "id": "c599"
-      },
-      {
-        "value": {
-          "@path": "/fields/field23"
-        },
-        "component": "CheckBox",
-        "label": "Field",
-        "id": "c600"
-      },
-      {
-        "component": "Text",
-        "text": "checkbox label",
-        "id": "c601"
-      },
-      {
-        "component": "Text",
-        "text": "label",
-        "id": "c602"
-      },
-      {
-        "component": "Column",
-        "children": [
-          "c600",
-          "c601",
-          "c602"
-        ],
-        "id": "c603"
-      },
-      {
-        "component": "List",
-        "children": [
-          "c595",
-          "c599",
-          "c603"
-        ],
-        "id": "c604"
-      },
-      {
-        "component": "Column",
-        "children": [
-          "c590",
-          "c591",
-          "c604"
-        ],
-        "id": "c605"
-      },
-      {
-        "component": "Column",
-        "children": [
-          "c575",
-          "c576",
-          "c577",
-          "c579",
-          "c589",
-          "c605"
-        ],
-        "id": "c606"
-      },
-      {
-        "component": "Divider",
-        "id": "c607"
-      },
-      {
-        "component": "Text",
-        "text": "Reject All",
-        "id": "c608"
-      },
-      {
-        "component": "Button",
-        "child": "c608",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "Reject All"
-            }
-          }
-        },
-        "id": "c609"
-      },
-      {
-        "component": "Text",
-        "text": "Confirm My Choices",
-        "id": "c610"
-      },
-      {
-        "component": "Button",
-        "child": "c610",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "Confirm My Choices"
-            }
-          }
-        },
-        "id": "c611"
-      },
-      {
-        "component": "Image",
-        "url": "https://cdn.cookielaw.org/logos/static/powered_by_logo.svg",
-        "variant": "smallFeature",
-        "fit": "contain",
-        "description": "Powered by Onetrust",
-        "id": "c612"
-      },
-      {
-        "component": "Text",
-        "text": "Drop your files here",
-        "id": "c613"
-      },
-      {
-        "component": "Text",
-        "text": "After you sign in, your upload will start.",
-        "id": "c614"
-      },
-      {
-        "component": "Image",
-        "url": "//ams-pageview-public.s3.amazonaws.com/1x1-pixel.png?id=237ecab448e7",
-        "variant": "smallFeature",
-        "fit": "contain",
-        "description": ".",
-        "id": "c615"
       },
       {
         "id": "root",
         "component": "Column",
         "children": [
-          "c2",
-          "c27",
-          "c28",
-          "c29",
+          "c25",
+          "c32",
           "c31",
-          "c336",
-          "c353",
-          "c352",
-          "c354",
-          "c355",
-          "c357",
-          "c358",
-          "c360",
-          "c362",
-          "c364",
-          "c366",
-          "c367",
-          "c368",
-          "c370",
-          "c372",
-          "c573",
-          "c607",
-          "c606",
-          "c609",
-          "c611",
-          "c612",
-          "c613",
-          "c614",
-          "c615"
+          "c204",
+          "c203",
+          "c220",
+          "c219"
         ]
       }
     ],
@@ -5370,29 +1998,7 @@
         "title": "Discover the top streamed music and songs online on Soundcloud"
       },
       "fields": {
-        "q": "",
-        "ot_group_id_C0003": false,
-        "ot_group_id_C0004": false,
-        "ot_group_id_C0002": false,
-        "ot_group_id_IAB2V2_1": false,
-        "ot_group_id_V2STACK42": false,
-        "switch": false,
-        "switch_2": false,
-        "switch_3": false,
-        "switch_4": false,
-        "switch_5": false,
-        "switch_6": false,
-        "switch_7": false,
-        "switch_8": false,
-        "switch_9": false,
-        "switch_10": false,
-        "ot_group_id_ISF2V2_1": false,
-        "ot_group_id_ISF2V2_2": false,
-        "vendor_search_handler": "",
-        "field20": false,
-        "field21": false,
-        "field22": false,
-        "field23": false
+        "q": ""
       }
     }
   }
