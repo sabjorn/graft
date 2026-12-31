@@ -77,11 +77,38 @@ fn walk_children(parent: &web_sys::Node, depth: usize) -> Vec<RawNode> {
         let Some(child) = child_nodes.item(index) else {
             continue;
         };
-        if let Some(element) = child.dyn_ref::<web_sys::Element>() {
+        if let Some(element) = child.dyn_ref::<web_sys::Element>()
+            && is_rendered(element)
+        {
             children.push(walk_element_at(element, depth + 1));
         }
     }
     children
+}
+
+/// Whether an element is actually on the page.
+///
+/// Real sites keep a great deal of markup around that renders nothing: collapsed menus,
+/// unopened modals, inactive tab panels, `<template>`-like scaffolding. Bandcamp's album page
+/// carries its whole search dropdown — twenty genre links — in a `display: none` list, and
+/// extracting it put a hidden menu at the top of the page model, ahead of the album.
+///
+/// `display: none` and `visibility: hidden` both hide an element *and its descendants*, so
+/// skipping here skips the subtree. Deliberately not a zero-size test: `display: contents`
+/// elements have no box of their own while their children render perfectly well.
+fn is_rendered(element: &web_sys::Element) -> bool {
+    let Some(style) = computed_style(element) else {
+        return true;
+    };
+    let property = |name: &str| style.get_property_value(name).unwrap_or_default();
+    property("display") != "none" && property("visibility") != "hidden"
+}
+
+fn computed_style(element: &web_sys::Element) -> Option<web_sys::CssStyleDeclaration> {
+    web_sys::window()?
+        .get_computed_style(element)
+        .ok()
+        .flatten()
 }
 
 /// Text belonging directly to this element, excluding its descendants'.
@@ -152,7 +179,7 @@ fn measure(element: &web_sys::Element) -> Option<Layout> {
     }
 
     let window = web_sys::window()?;
-    let style = window.get_computed_style(element).ok().flatten();
+    let style = computed_style(element);
     let number = |property: &str| {
         style
             .as_ref()

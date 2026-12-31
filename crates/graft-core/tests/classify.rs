@@ -499,3 +499,60 @@ fn a_vertical_run_stays_vertical() {
     };
     assert_eq!(*flow, Flow::Vertical, "stacked items are not a row");
 }
+
+#[test]
+fn children_laid_out_side_by_side_become_an_inline_group() {
+    // A table row is the case that makes this matter: flatten it and a tracklist becomes one
+    // column of numbers, then titles, then durations.
+    let row = RawNode::new("tr")
+        .with_children(vec![
+            RawNode::new("td").with_text("1."),
+            RawNode::new("td").with_text("Same Reason"),
+            RawNode::new("td").with_text("05:59"),
+        ])
+        .with_layout(Layout {
+            children_inline: true,
+            ..laid_out(600.0, 30.0, 400.0)
+        });
+
+    let model = classify_body(&RawNode::new("body").with_children(vec![row]));
+    let Some(Block::Group { role, children }) = model.blocks.first() else {
+        panic!("expected a group, got {:?}", model.blocks);
+    };
+    assert_eq!(*role, GroupRole::Inline);
+    assert_eq!(children.len(), 3);
+}
+
+#[test]
+fn a_stacked_wrapper_still_dissolves() {
+    // Only the arrangement justifies keeping a meaningless wrapper; without it, the
+    // div-in-div of a real site would come back as nesting.
+    let model = classify_body(&RawNode::new("body").with_children(vec![RawNode::new("div")
+            .with_children(vec![
+                RawNode::new("p").with_text("one"),
+                RawNode::new("p").with_text("two"),
+            ])
+            .with_layout(laid_out(600.0, 80.0, 100.0))]));
+    assert!(
+        !matches!(model.blocks.first(), Some(Block::Group { .. })),
+        "a stacked wrapper carries no meaning: {:?}",
+        model.blocks
+    );
+}
+
+#[test]
+fn a_single_child_never_needs_an_inline_group() {
+    let model = classify_body(&RawNode::new("body").with_children(vec![RawNode::new("div")
+            .with_children(vec![RawNode::new("p").with_text("alone")])
+            .with_layout(Layout {
+                children_inline: true,
+                ..laid_out(600.0, 30.0, 100.0)
+            })]));
+    assert_eq!(
+        model.blocks,
+        vec![Block::Text {
+            text: "alone".into(),
+            role: TextRole::Body
+        }]
+    );
+}

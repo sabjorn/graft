@@ -56,6 +56,10 @@ pub enum GroupRole {
     Aside,
     /// A section with no stronger signal than "these belong together".
     Section,
+    /// Children that were laid out side by side rather than stacked — a table row, a toolbar,
+    /// a label beside its value. Carries no meaning beyond the arrangement, but losing it is
+    /// what turns a tracklist into one column of numbers, titles and durations.
+    Inline,
 }
 
 /// What an image is *for*, which decides how big it renders.

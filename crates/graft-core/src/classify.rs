@@ -223,7 +223,16 @@ fn classify_node(node: &RawNode, path: &mut Path, notes: &mut Vec<Note>) -> Vec<
         }],
         _ => match group_role(node) {
             Some(role) => vec![Block::Group { role, children }],
-            // A wrapper with no semantics of its own contributes nothing but its children.
+            // A wrapper with no semantics of its own contributes nothing but its children —
+            // unless the arrangement itself was the meaning. A table row, a toolbar or a
+            // label beside its value all read as one line, and flattening them stacks their
+            // parts into an unreadable column.
+            None if children.len() > 1 && laid_out_inline(node) => {
+                vec![Block::Group {
+                    role: GroupRole::Inline,
+                    children,
+                }]
+            }
             None => children,
         },
     }
@@ -314,6 +323,11 @@ fn field(node: &RawNode) -> Block {
             .map(ToOwned::to_owned),
         value: node.attr("value").map(ToOwned::to_owned),
     }
+}
+
+/// Whether this element put its children on one line.
+fn laid_out_inline(node: &RawNode) -> bool {
+    node.layout.is_some_and(|layout| layout.children_inline) || matches!(node.tag.as_str(), "tr")
 }
 
 fn group_role(node: &RawNode) -> Option<GroupRole> {

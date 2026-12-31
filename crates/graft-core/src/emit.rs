@@ -327,17 +327,14 @@ impl Builder {
         if ids.is_empty() {
             return None;
         }
-        // `Row` for navigation because a nav reads horizontally; everything else stacks.
-        let component = if role == GroupRole::Navigation {
-            "Row"
-        } else {
-            "Column"
-        };
+        // A nav reads horizontally, and so does anything the page itself laid out inline.
+        let horizontal = matches!(role, GroupRole::Navigation | GroupRole::Inline);
+        let component = if horizontal { "Row" } else { "Column" };
         let mut map = Map::new();
         map.insert("component".to_owned(), json!(component));
         map.insert("children".to_owned(), json!(ids));
-        if role == GroupRole::Navigation {
-            // A nav reads as a line of options, not a stretched bar of equal thirds.
+        if horizontal {
+            // A line of options or cells, not a stretched bar of equal thirds.
             map.insert("justify".to_owned(), json!("start"));
             map.insert("align".to_owned(), json!("center"));
         }
