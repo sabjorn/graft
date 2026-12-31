@@ -1,0 +1,17 @@
+[workspace]
+resolver = "3"
+members = [
+    "crates/graft-core",
+    "crates/graft-dom",
+    "crates/graft-extension",
+]
+
+[workspace.package]
+edition = "2024"
+license = "MIT"
+repository = "https://github.com/sabjorn/graft"
+rust-version = "1.99"
+
+[workspace.lints.clippy]
+# `priority = -1` so individual lints can be downgraded without fighting the group.
+pedantic = { level = "warn", priority = -1 }

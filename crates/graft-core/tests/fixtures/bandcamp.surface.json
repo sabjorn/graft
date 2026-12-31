@@ -1,0 +1,6066 @@
+{
+  "version": "1.0",
+  "createSurface": {
+    "surfaceId": "graft",
+    "catalogId": "https://a2ui.org/specification/v1_0/catalogs/basic/catalog.json",
+    "components": [
+      {
+        "component": "Text",
+        "text": "Skip to content",
+        "id": "c1"
+      },
+      {
+        "component": "Button",
+        "child": "c1",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "#content"
+            }
+          }
+        },
+        "id": "c2"
+      },
+      {
+        "component": "Text",
+        "text": "Bandcamp home",
+        "id": "c3"
+      },
+      {
+        "component": "Button",
+        "child": "c3",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://bandcamp.com/?from=menubar&ui_context=logo"
+            }
+          }
+        },
+        "id": "c4"
+      },
+      {
+        "component": "Text",
+        "text": "Search for artist, album or track",
+        "id": "c5"
+      },
+      {
+        "value": {
+          "@path": "/fields/field1"
+        },
+        "component": "TextField",
+        "label": "Search and discover music",
+        "id": "c6"
+      },
+      {
+        "component": "Text",
+        "text": "Search",
+        "id": "c7"
+      },
+      {
+        "component": "Button",
+        "child": "c7",
+        "action": {
+          "event": {
+            "name": "activate",
+            "context": {
+              "label": "Search"
+            }
+          }
+        },
+        "id": "c8"
+      },
+      {
+        "component": "Column",
+        "children": [
+          "c5",
+          "c6",
+          "c8"
+        ],
+        "id": "c9"
+      },
+      {
+        "component": "Text",
+        "text": "Sign up",
+        "id": "c10"
+      },
+      {
+        "component": "Button",
+        "child": "c10",
+        "action": {
+          "event": {
+            "name": "activate",
+            "context": {
+              "label": "Sign up"
+            }
+          }
+        },
+        "id": "c11"
+      },
+      {
+        "component": "Text",
+        "text": "Log in",
+        "id": "c12"
+      },
+      {
+        "component": "Button",
+        "child": "c12",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://bandcamp.com/login?from=menubar"
+            }
+          }
+        },
+        "id": "c13"
+      },
+      {
+        "component": "Row",
+        "children": [
+          "c4",
+          "c9",
+          "c11",
+          "c13"
+        ],
+        "justify": "start",
+        "align": "center",
+        "id": "c14"
+      },
+      {
+        "component": "Row",
+        "children": [
+          "c14"
+        ],
+        "justify": "start",
+        "align": "center",
+        "id": "c15"
+      },
+      {
+        "component": "Text",
+        "text": "Holiday Guide New",
+        "id": "c16"
+      },
+      {
+        "component": "Button",
+        "child": "c16",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://bandcamp.com/2026?from=menubar&ui_context=subnav"
+            }
+          }
+        },
+        "id": "c17"
+      },
+      {
+        "component": "Text",
+        "text": "Digital music",
+        "id": "c18"
+      },
+      {
+        "component": "Button",
+        "child": "c18",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://bandcamp.com/discover?from=menubar&ui_context=subnav"
+            }
+          }
+        },
+        "id": "c19"
+      },
+      {
+        "component": "Text",
+        "text": "Vinyl",
+        "id": "c20"
+      },
+      {
+        "component": "Button",
+        "child": "c20",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://bandcamp.com/discover/all/vinyl?from=menubar&ui_context=subnav"
+            }
+          }
+        },
+        "id": "c21"
+      },
+      {
+        "component": "Text",
+        "text": "Compact discs",
+        "id": "c22"
+      },
+      {
+        "component": "Button",
+        "child": "c22",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://bandcamp.com/discover/all/cd?from=menubar&ui_context=subnav"
+            }
+          }
+        },
+        "id": "c23"
+      },
+      {
+        "component": "Text",
+        "text": "Cassettes",
+        "id": "c24"
+      },
+      {
+        "component": "Button",
+        "child": "c24",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://bandcamp.com/discover/all/cassette?from=menubar&ui_context=subnav"
+            }
+          }
+        },
+        "id": "c25"
+      },
+      {
+        "component": "Text",
+        "text": "T-shirts",
+        "id": "c26"
+      },
+      {
+        "component": "Button",
+        "child": "c26",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://bandcamp.com/discover/all/tshirt?from=menubar&ui_context=subnav"
+            }
+          }
+        },
+        "id": "c27"
+      },
+      {
+        "component": "Text",
+        "text": "Gift cards",
+        "id": "c28"
+      },
+      {
+        "component": "Button",
+        "child": "c28",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://bandcamp.com/gift_cards?from=menubar&ui_context=subnav"
+            }
+          }
+        },
+        "id": "c29"
+      },
+      {
+        "component": "Text",
+        "text": "Editorial",
+        "id": "c30"
+      },
+      {
+        "component": "Button",
+        "child": "c30",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://daily.bandcamp.com/?from=menubar&ui_context=subnav"
+            }
+          }
+        },
+        "id": "c31"
+      },
+      {
+        "component": "Text",
+        "text": "Radio",
+        "id": "c32"
+      },
+      {
+        "component": "Button",
+        "child": "c32",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://bandcamp.com/radio?from=menubar&ui_context=subnav"
+            }
+          }
+        },
+        "id": "c33"
+      },
+      {
+        "component": "Row",
+        "children": [
+          "c17",
+          "c19",
+          "c21",
+          "c23",
+          "c25",
+          "c27",
+          "c29",
+          "c31",
+          "c33"
+        ],
+        "justify": "start",
+        "align": "center",
+        "id": "c34"
+      },
+      {
+        "component": "Row",
+        "children": [
+          "c34"
+        ],
+        "justify": "start",
+        "align": "center",
+        "id": "c35"
+      },
+      {
+        "component": "Column",
+        "children": [
+          "c15",
+          "c35"
+        ],
+        "id": "c36"
+      },
+      {
+        "component": "Text",
+        "text": "**Fans have paid artists using Bandcamp, and yesterday alone bought records. $1.85 billion 103,648**",
+        "id": "c37"
+      },
+      {
+        "component": "Column",
+        "children": [
+          "c37"
+        ],
+        "id": "c38"
+      },
+      {
+        "component": "Text",
+        "text": "selling right now",
+        "id": "c39"
+      },
+      {
+        "component": "Text",
+        "text": "pause",
+        "id": "c40"
+      },
+      {
+        "component": "Button",
+        "child": "c40",
+        "action": {
+          "event": {
+            "name": "activate",
+            "context": {
+              "label": "pause"
+            }
+          }
+        },
+        "id": "c41"
+      },
+      {
+        "component": "Row",
+        "children": [
+          "c39",
+          "c41"
+        ],
+        "justify": "start",
+        "align": "center",
+        "id": "c42"
+      },
+      {
+        "component": "Text",
+        "text": "Sold for \u20ac1 13 seconds ago",
+        "id": "c43"
+      },
+      {
+        "component": "Button",
+        "child": "c43",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://davidduriez.bandcamp.com/track/house-ya?from=salesfeed"
+            }
+          }
+        },
+        "id": "c44"
+      },
+      {
+        "component": "Text",
+        "text": "Sold for \u00a31.50 14 seconds ago",
+        "id": "c45"
+      },
+      {
+        "component": "Button",
+        "child": "c45",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://typhooon.bandcamp.com/track/play-that-funky-music-ino-extended-remix?from=salesfeed"
+            }
+          }
+        },
+        "id": "c46"
+      },
+      {
+        "component": "Text",
+        "text": "Sold for \u20ac1 16 seconds ago",
+        "id": "c47"
+      },
+      {
+        "component": "Button",
+        "child": "c47",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://d3mor.bandcamp.com/track/tu-ta-louco?from=salesfeed"
+            }
+          }
+        },
+        "id": "c48"
+      },
+      {
+        "component": "Text",
+        "text": "Sold for \u20ac8 17 seconds ago",
+        "id": "c49"
+      },
+      {
+        "component": "Button",
+        "child": "c49",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://terenceterry.bandcamp.com/album/ultrafex-dans-la-ville-1997?from=salesfeed"
+            }
+          }
+        },
+        "id": "c50"
+      },
+      {
+        "component": "Text",
+        "text": "Sold for \u00a30.60 18 seconds ago",
+        "id": "c51"
+      },
+      {
+        "component": "Button",
+        "child": "c51",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://diskojunkie.bandcamp.com/track/aint-nobody-extended-dub-mix?from=salesfeed"
+            }
+          }
+        },
+        "id": "c52"
+      },
+      {
+        "component": "Text",
+        "text": "Sold for \u20ac7 18 seconds ago",
+        "id": "c53"
+      },
+      {
+        "component": "Button",
+        "child": "c53",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://pooledmusic.bandcamp.com/album/higgledy-piggledy-ep?from=salesfeed"
+            }
+          }
+        },
+        "id": "c54"
+      },
+      {
+        "component": "Text",
+        "text": "Sold for $28 18 seconds ago",
+        "id": "c55"
+      },
+      {
+        "component": "Button",
+        "child": "c55",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://robynhitchcockofficial.bandcamp.com/album/the-confuser-2?from=salesfeed"
+            }
+          }
+        },
+        "id": "c56"
+      },
+      {
+        "component": "Text",
+        "text": "Sold for $33 18 seconds ago",
+        "id": "c57"
+      },
+      {
+        "component": "Button",
+        "child": "c57",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://robynhitchcockofficial.bandcamp.com/album/globe-of-frogs-2026-remaster?from=salesfeed"
+            }
+          }
+        },
+        "id": "c58"
+      },
+      {
+        "component": "Text",
+        "text": "Sold for $30 18 seconds ago",
+        "id": "c59"
+      },
+      {
+        "component": "Button",
+        "child": "c59",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://robynhitchcockofficial.bandcamp.com/album/syd?from=salesfeed"
+            }
+          }
+        },
+        "id": "c60"
+      },
+      {
+        "component": "Text",
+        "text": "Sold for \u20ac1.10 19 seconds ago",
+        "id": "c61"
+      },
+      {
+        "component": "Button",
+        "child": "c61",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://glukkon.bandcamp.com/track/cest-lamour?from=salesfeed"
+            }
+          }
+        },
+        "id": "c62"
+      },
+      {
+        "component": "Text",
+        "text": "Sold for \u20ac10 20 seconds ago",
+        "id": "c63"
+      },
+      {
+        "component": "Button",
+        "child": "c63",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://roberthenke.bandcamp.com/album/hongkong-2?from=salesfeed"
+            }
+          }
+        },
+        "id": "c64"
+      },
+      {
+        "component": "Text",
+        "text": "Sold for \u00a31.70 21 seconds ago",
+        "id": "c65"
+      },
+      {
+        "component": "Button",
+        "child": "c65",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://dhcrecords.bandcamp.com/track/luther-vandross-never-too-much-robbie-downes-dream-dub-mix?from=salesfeed"
+            }
+          }
+        },
+        "id": "c66"
+      },
+      {
+        "component": "Text",
+        "text": "Sold for $0.99 21 seconds ago",
+        "id": "c67"
+      },
+      {
+        "component": "Button",
+        "child": "c67",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://socialmusic707.bandcamp.com/track/80s-party-love-shack-mony-mony-i-would-die-4-u-party-all-the-time-sickmix-intro-clean?from=salesfeed"
+            }
+          }
+        },
+        "id": "c68"
+      },
+      {
+        "component": "Text",
+        "text": "Sold for $11.99 21 seconds ago",
+        "id": "c69"
+      },
+      {
+        "component": "Button",
+        "child": "c69",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://machetecore.bandcamp.com/album/tamunangue?from=salesfeed"
+            }
+          }
+        },
+        "id": "c70"
+      },
+      {
+        "component": "Text",
+        "text": "Sold for \u00a33 22 seconds ago",
+        "id": "c71"
+      },
+      {
+        "component": "Button",
+        "child": "c71",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://shadeleafmusic.bandcamp.com/album/sm-16-dj-applejac-the-adinkra-ep?from=salesfeed"
+            }
+          }
+        },
+        "id": "c72"
+      },
+      {
+        "component": "Text",
+        "text": "Sold for \u20ac2.50 24 seconds ago",
+        "id": "c73"
+      },
+      {
+        "component": "Button",
+        "child": "c73",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://shinedoe1.bandcamp.com/track/shinedoe-dillema-gregor-tresher-remix?from=salesfeed"
+            }
+          }
+        },
+        "id": "c74"
+      },
+      {
+        "component": "Text",
+        "text": "Sold for \u20ac2.99 25 seconds ago",
+        "id": "c75"
+      },
+      {
+        "component": "Button",
+        "child": "c75",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://livefromearth.bandcamp.com/album/40-de-fiebre-2?from=salesfeed"
+            }
+          }
+        },
+        "id": "c76"
+      },
+      {
+        "component": "Text",
+        "text": "Sold for $5 27 seconds ago",
+        "id": "c77"
+      },
+      {
+        "component": "Button",
+        "child": "c77",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://jackfolkner.bandcamp.com/album/white-knuckle?from=salesfeed"
+            }
+          }
+        },
+        "id": "c78"
+      },
+      {
+        "component": "Text",
+        "text": "Sold for 15 DKK 27 seconds ago",
+        "id": "c79"
+      },
+      {
+        "component": "Button",
+        "child": "c79",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://williamwinding.bandcamp.com/track/bilancia-vero-dance-mix?from=salesfeed"
+            }
+          }
+        },
+        "id": "c80"
+      },
+      {
+        "component": "Text",
+        "text": "Sold for \u20ac1 33 seconds ago",
+        "id": "c81"
+      },
+      {
+        "component": "Button",
+        "child": "c81",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://echoberyl.bandcamp.com/track/a-prey-gyp-remix-2?from=salesfeed"
+            }
+          }
+        },
+        "id": "c82"
+      },
+      {
+        "component": "List",
+        "children": [
+          "c44",
+          "c46",
+          "c48",
+          "c50",
+          "c52",
+          "c54",
+          "c56",
+          "c58",
+          "c60",
+          "c62",
+          "c64",
+          "c66",
+          "c68",
+          "c70",
+          "c72",
+          "c74",
+          "c76",
+          "c78",
+          "c80",
+          "c82"
+        ],
+        "direction": "horizontal",
+        "align": "start",
+        "id": "c83"
+      },
+      {
+        "component": "Column",
+        "children": [
+          "c42",
+          "c83"
+        ],
+        "id": "c84"
+      },
+      {
+        "component": "Column",
+        "children": [
+          "c84"
+        ],
+        "id": "c85"
+      },
+      {
+        "component": "Text",
+        "text": "**Bandcamp Daily**",
+        "id": "c86"
+      },
+      {
+        "component": "Text",
+        "text": "Read articles on the latest releases, learn about niche genres, and explore global music scenes.",
+        "id": "c87"
+      },
+      {
+        "component": "Text",
+        "text": "Explore more editorial",
+        "id": "c88"
+      },
+      {
+        "component": "Button",
+        "child": "c88",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://daily.bandcamp.com/?from=homepage&ui_context=featured_editorial"
+            }
+          }
+        },
+        "id": "c89"
+      },
+      {
+        "component": "Row",
+        "children": [
+          "c87",
+          "c89"
+        ],
+        "justify": "start",
+        "align": "center",
+        "id": "c90"
+      },
+      {
+        "component": "Column",
+        "children": [
+          "c86",
+          "c90"
+        ],
+        "id": "c91"
+      },
+      {
+        "component": "Text",
+        "text": "December 7, 2026",
+        "id": "c92"
+      },
+      {
+        "component": "Text",
+        "text": "The Best Albums of 2026",
+        "id": "c93"
+      },
+      {
+        "component": "Button",
+        "child": "c93",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://daily.bandcamp.com/best-of-2026/the-best-albums-of-2026?from=homepage&ui_context=featured_editorial"
+            }
+          }
+        },
+        "id": "c94"
+      },
+      {
+        "component": "Text",
+        "text": "Here are the most crucial albums of the past 12 months.",
+        "id": "c95"
+      },
+      {
+        "component": "Text",
+        "text": "by Bandcamp Daily Staff",
+        "id": "c96"
+      },
+      {
+        "component": "Text",
+        "text": "The Best Video Game Music of 2026",
+        "id": "c97"
+      },
+      {
+        "component": "Button",
+        "child": "c97",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://daily.bandcamp.com/best-of-2026/the-best-video-game-music-of-2026?from=homepage&ui_context=featured_editorial"
+            }
+          }
+        },
+        "id": "c98"
+      },
+      {
+        "component": "Text",
+        "text": "The Best Ambient Music of 2026",
+        "id": "c99"
+      },
+      {
+        "component": "Button",
+        "child": "c99",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://daily.bandcamp.com/best-of-2026/the-best-ambient-music-of-2026?from=homepage&ui_context=featured_editorial"
+            }
+          }
+        },
+        "id": "c100"
+      },
+      {
+        "component": "Text",
+        "text": "Other Notable Albums of 2026",
+        "id": "c101"
+      },
+      {
+        "component": "Button",
+        "child": "c101",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://daily.bandcamp.com/best-of-2026/other-notable-albums-of-2026?from=homepage&ui_context=featured_editorial"
+            }
+          }
+        },
+        "id": "c102"
+      },
+      {
+        "component": "List",
+        "children": [
+          "c98",
+          "c100",
+          "c102"
+        ],
+        "id": "c103"
+      },
+      {
+        "component": "Row",
+        "children": [
+          "c92",
+          "c94",
+          "c95",
+          "c96",
+          "c103"
+        ],
+        "justify": "start",
+        "align": "center",
+        "id": "c104"
+      },
+      {
+        "component": "Column",
+        "children": [
+          "c91",
+          "c104"
+        ],
+        "id": "c105"
+      },
+      {
+        "component": "Text",
+        "text": "**Playlists in fan collections**",
+        "id": "c106"
+      },
+      {
+        "component": "Text",
+        "text": "Discover playlists curated by fans.",
+        "id": "c107"
+      },
+      {
+        "component": "Text",
+        "text": "Learn more about playlists",
+        "id": "c108"
+      },
+      {
+        "component": "Button",
+        "child": "c108",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://bandcamp.com/about_playlists?from=homepage&ui_context=whats_new"
+            }
+          }
+        },
+        "id": "c109"
+      },
+      {
+        "component": "Row",
+        "children": [
+          "c107",
+          "c109"
+        ],
+        "justify": "start",
+        "align": "center",
+        "id": "c110"
+      },
+      {
+        "component": "Column",
+        "children": [
+          "c106",
+          "c110"
+        ],
+        "id": "c111"
+      },
+      {
+        "component": "Image",
+        "url": "https://f4.bcbits.com/img/49319071_4x3t_500.webp",
+        "variant": "mediumFeature",
+        "fit": "contain",
+        "id": "c112"
+      },
+      {
+        "component": "Text",
+        "text": "Run as One 161 tracks, 11 hours 25 minutes",
+        "id": "c113"
+      },
+      {
+        "component": "Button",
+        "child": "c113",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://bandcamp.com/akeembalogun/playlist/run-as-one?from=homepage&ui_context=whats_new"
+            }
+          }
+        },
+        "id": "c114"
+      },
+      {
+        "component": "Text",
+        "text": "These tracks fuel countless runs, but this isn't only a playlist to pound the ground to; have a listen for whatever purpose. Updated often and at random.",
+        "variant": "caption",
+        "id": "c115"
+      },
+      {
+        "component": "Image",
+        "url": "https://f4.bcbits.com/img/0039123484_42.jpg",
+        "variant": "avatar",
+        "fit": "contain",
+        "id": "c116"
+      },
+      {
+        "component": "Image",
+        "url": "https://f4.bcbits.com/img/49157591_4x3t_500.webp",
+        "variant": "mediumFeature",
+        "fit": "contain",
+        "id": "c117"
+      },
+      {
+        "component": "Text",
+        "text": "memorex (12 December 2026) 23 tracks, 1 hour 29 minutes",
+        "id": "c118"
+      },
+      {
+        "component": "Button",
+        "child": "c118",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://bandcamp.com/robbie/playlist/memorex-12-december-2026?from=homepage&ui_context=whats_new"
+            }
+          }
+        },
+        "id": "c119"
+      },
+      {
+        "component": "Text",
+        "text": "humbly submitted every week without genre except kinda fun (Previous issues over here: https://bandcamp.com/robbie/playlists)",
+        "variant": "caption",
+        "id": "c120"
+      },
+      {
+        "component": "Image",
+        "url": "https://f4.bcbits.com/img/0020595342_42.jpg",
+        "variant": "avatar",
+        "fit": "contain",
+        "id": "c121"
+      },
+      {
+        "component": "Image",
+        "url": "https://f4.bcbits.com/img/48562590_4x3t_500.webp",
+        "variant": "mediumFeature",
+        "fit": "contain",
+        "id": "c122"
+      },
+      {
+        "component": "Text",
+        "text": "ambient reading 267 tracks, 24 hours 46 minutes",
+        "id": "c123"
+      },
+      {
+        "component": "Button",
+        "child": "c123",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://bandcamp.com/funkentechno/playlist/ambient-reading?from=homepage&ui_context=whats_new"
+            }
+          }
+        },
+        "id": "c124"
+      },
+      {
+        "component": "Image",
+        "url": "https://f4.bcbits.com/img/0037856494_42.jpg",
+        "variant": "avatar",
+        "fit": "contain",
+        "id": "c125"
+      },
+      {
+        "component": "Image",
+        "url": "https://f4.bcbits.com/img/46372919_4x3t_500.webp",
+        "variant": "mediumFeature",
+        "fit": "contain",
+        "id": "c126"
+      },
+      {
+        "component": "Text",
+        "text": "FolkMyLife 20 tracks, 1 hour 14 minutes",
+        "id": "c127"
+      },
+      {
+        "component": "Button",
+        "child": "c127",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://bandcamp.com/folkmylife_blog/playlist/folkmylife?from=homepage&ui_context=whats_new"
+            }
+          }
+        },
+        "id": "c128"
+      },
+      {
+        "component": "Text",
+        "text": "This is my \u201chidden gems\u201d play list for Cambridge Folk Festival 2026 !!! Get swiping to find out my 20 best picks for the festival you might not of heard of. I hope you fall in love with something.",
+        "variant": "caption",
+        "id": "c129"
+      },
+      {
+        "component": "Image",
+        "url": "https://f4.bcbits.com/img/0040199158_42.jpg",
+        "variant": "avatar",
+        "fit": "contain",
+        "id": "c130"
+      },
+      {
+        "component": "Column",
+        "children": [
+          "c126",
+          "c128",
+          "c129",
+          "c130"
+        ],
+        "id": "c131"
+      },
+      {
+        "component": "Image",
+        "url": "https://f4.bcbits.com/img/45772347_4x3t_500.webp",
+        "variant": "mediumFeature",
+        "fit": "contain",
+        "id": "c132"
+      },
+      {
+        "component": "Text",
+        "text": "snorkeling music 50 tracks, 5 hours 13 minutes",
+        "id": "c133"
+      },
+      {
+        "component": "Button",
+        "child": "c133",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://bandcamp.com/slabman/playlist/snorkeling-music?from=homepage&ui_context=whats_new"
+            }
+          }
+        },
+        "id": "c134"
+      },
+      {
+        "component": "Text",
+        "text": "Immersive yet shallow; fun until it\u2019s not. Was the water this hot last year?",
+        "variant": "caption",
+        "id": "c135"
+      },
+      {
+        "component": "Image",
+        "url": "https://f4.bcbits.com/img/0035681228_42.jpg",
+        "variant": "avatar",
+        "fit": "contain",
+        "id": "c136"
+      },
+      {
+        "component": "Column",
+        "children": [
+          "c132",
+          "c134",
+          "c135",
+          "c136"
+        ],
+        "id": "c137"
+      },
+      {
+        "component": "Image",
+        "url": "https://f4.bcbits.com/img/45203314_4x3t_500.webp",
+        "variant": "mediumFeature",
+        "fit": "contain",
+        "id": "c138"
+      },
+      {
+        "component": "Text",
+        "text": "fly azure sky 20 tracks, 1 hour 18 minutes",
+        "id": "c139"
+      },
+      {
+        "component": "Button",
+        "child": "c139",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://bandcamp.com/djhaka/playlist/fly-azure-sky?from=homepage&ui_context=whats_new"
+            }
+          }
+        },
+        "id": "c140"
+      },
+      {
+        "component": "Text",
+        "text": "\u201canything can happen in the next half hour!\u201d - commander shore, stingray. a voyage across genre. a hike through moods.",
+        "variant": "caption",
+        "id": "c141"
+      },
+      {
+        "component": "Image",
+        "url": "https://f4.bcbits.com/img/0003341955_42.jpg",
+        "variant": "avatar",
+        "fit": "contain",
+        "id": "c142"
+      },
+      {
+        "component": "Column",
+        "children": [
+          "c138",
+          "c140",
+          "c141",
+          "c142"
+        ],
+        "id": "c143"
+      },
+      {
+        "component": "List",
+        "children": [
+          "c131",
+          "c137",
+          "c143"
+        ],
+        "direction": "horizontal",
+        "align": "start",
+        "id": "c144"
+      },
+      {
+        "component": "Image",
+        "url": "https://f4.bcbits.com/img/44789378_4x3t_500.webp",
+        "variant": "mediumFeature",
+        "fit": "contain",
+        "id": "c145"
+      },
+      {
+        "component": "Text",
+        "text": "Reading Room 22 tracks, 1 hour 41 minutes",
+        "id": "c146"
+      },
+      {
+        "component": "Button",
+        "child": "c146",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://bandcamp.com/ocean_everything/playlist/reading-room?from=homepage&ui_context=whats_new"
+            }
+          }
+        },
+        "id": "c147"
+      },
+      {
+        "component": "Image",
+        "url": "https://f4.bcbits.com/img/0036784507_42.jpg",
+        "variant": "avatar",
+        "fit": "contain",
+        "id": "c148"
+      },
+      {
+        "component": "Image",
+        "url": "https://f4.bcbits.com/img/44148877_4x3t_500.webp",
+        "variant": "mediumFeature",
+        "fit": "contain",
+        "id": "c149"
+      },
+      {
+        "component": "Text",
+        "text": "Skeleton Mage & Other Projects 21 tracks, 1 hour 23 minutes",
+        "id": "c150"
+      },
+      {
+        "component": "Button",
+        "child": "c150",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://bandcamp.com/skeletonmage/playlist/skeleton-mage-other-projects?from=homepage&ui_context=whats_new"
+            }
+          }
+        },
+        "id": "c151"
+      },
+      {
+        "component": "Text",
+        "text": "Songs by Skeleton Mage and my other Dungeon Synth projects.",
+        "variant": "caption",
+        "id": "c152"
+      },
+      {
+        "component": "Image",
+        "url": "https://f4.bcbits.com/img/0046506231_42.jpg",
+        "variant": "avatar",
+        "fit": "contain",
+        "id": "c153"
+      },
+      {
+        "component": "Image",
+        "url": "https://f4.bcbits.com/img/44161073_4x3t_500.webp",
+        "variant": "mediumFeature",
+        "fit": "contain",
+        "id": "c154"
+      },
+      {
+        "component": "Text",
+        "text": "Canadian Post Punk 16 tracks, 58 minutes",
+        "id": "c155"
+      },
+      {
+        "component": "Button",
+        "child": "c155",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://bandcamp.com/charlesawesome/playlist/canadian-post-punk?from=homepage&ui_context=whats_new"
+            }
+          }
+        },
+        "id": "c156"
+      },
+      {
+        "component": "Image",
+        "url": "https://f4.bcbits.com/img/0001674700_42.jpg",
+        "variant": "avatar",
+        "fit": "contain",
+        "id": "c157"
+      },
+      {
+        "component": "Image",
+        "url": "https://f4.bcbits.com/img/44147992_4x3t_500.webp",
+        "variant": "mediumFeature",
+        "fit": "contain",
+        "id": "c158"
+      },
+      {
+        "component": "Text",
+        "text": "Defrostatica Offroad 14 tracks, 1 hour 10 minutes",
+        "id": "c159"
+      },
+      {
+        "component": "Button",
+        "child": "c159",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://bandcamp.com/djbooga/playlist/defrostatica-offroad?from=homepage&ui_context=whats_new"
+            }
+          }
+        },
+        "id": "c160"
+      },
+      {
+        "component": "Text",
+        "text": "Defrostatica has specialized in releasing footwork jungle tekno. Here, we celebrate the outliers: from electro, breaks to house.",
+        "variant": "caption",
+        "id": "c161"
+      },
+      {
+        "component": "Image",
+        "url": "https://f4.bcbits.com/img/0042425201_42.jpg",
+        "variant": "avatar",
+        "fit": "contain",
+        "id": "c162"
+      },
+      {
+        "component": "Image",
+        "url": "https://f4.bcbits.com/img/44127680_4x3t_500.webp",
+        "variant": "mediumFeature",
+        "fit": "contain",
+        "id": "c163"
+      },
+      {
+        "component": "Text",
+        "text": "\u201cno skips\u201d top albums of 2025 31 tracks, 2 hours 17 minutes",
+        "id": "c164"
+      },
+      {
+        "component": "Button",
+        "child": "c164",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://bandcamp.com/ajf070287/playlist/no-skips-top-albums-of-2025?from=homepage&ui_context=whats_new"
+            }
+          }
+        },
+        "id": "c165"
+      },
+      {
+        "component": "Image",
+        "url": "https://f4.bcbits.com/img/0039839491_42.jpg",
+        "variant": "avatar",
+        "fit": "contain",
+        "id": "c166"
+      },
+      {
+        "component": "Image",
+        "url": "https://f4.bcbits.com/img/38768519_4x3t_500.webp",
+        "variant": "mediumFeature",
+        "fit": "contain",
+        "id": "c167"
+      },
+      {
+        "component": "Text",
+        "text": "Ramsgate Radio: The Bandcamp Show Ep.1 14 tracks, 50 minutes",
+        "id": "c168"
+      },
+      {
+        "component": "Button",
+        "child": "c168",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://bandcamp.com/lydia_ltung/playlist/ramsgate-radio-the-bandcamp-show-ep1?from=homepage&ui_context=whats_new"
+            }
+          }
+        },
+        "id": "c169"
+      },
+      {
+        "component": "Text",
+        "text": "We dive deep into the world of Bandcamp to uncover a hugely eclectic range of music, from soundtracks, to glitch, to hip hop, to indie. Although the selections travel across the globe, we dedicate each episode to bring you the music that exists right under our noses. You\u2019ll undoubtedly be surprised with just how many music treasures are right here on Ramsgate\u2019s doorstep. Photo credit: Dean Scutt",
+        "variant": "caption",
+        "id": "c170"
+      },
+      {
+        "component": "Image",
+        "url": "https://f4.bcbits.com/img/0038830299_42.jpg",
+        "variant": "avatar",
+        "fit": "contain",
+        "id": "c171"
+      },
+      {
+        "component": "Row",
+        "children": [
+          "c112",
+          "c114",
+          "c115",
+          "c116",
+          "c117",
+          "c119",
+          "c120",
+          "c121",
+          "c122",
+          "c124",
+          "c125",
+          "c144",
+          "c145",
+          "c147",
+          "c148",
+          "c149",
+          "c151",
+          "c152",
+          "c153",
+          "c154",
+          "c156",
+          "c157",
+          "c158",
+          "c160",
+          "c161",
+          "c162",
+          "c163",
+          "c165",
+          "c166",
+          "c167",
+          "c169",
+          "c170",
+          "c171"
+        ],
+        "justify": "start",
+        "align": "center",
+        "id": "c172"
+      },
+      {
+        "component": "Column",
+        "children": [
+          "c111",
+          "c172"
+        ],
+        "id": "c173"
+      },
+      {
+        "component": "Column",
+        "children": [
+          "c173"
+        ],
+        "id": "c174"
+      },
+      {
+        "component": "Text",
+        "text": "**Bandcamp Radio**",
+        "id": "c175"
+      },
+      {
+        "component": "Text",
+        "text": "Tune in weekly to hear new music and artist interviews.",
+        "id": "c176"
+      },
+      {
+        "component": "Text",
+        "text": "View all shows",
+        "id": "c177"
+      },
+      {
+        "component": "Button",
+        "child": "c177",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://bandcamp.com/radio?from=homepage&ui_context=bcradio"
+            }
+          }
+        },
+        "id": "c178"
+      },
+      {
+        "component": "Row",
+        "children": [
+          "c176",
+          "c178"
+        ],
+        "justify": "start",
+        "align": "center",
+        "id": "c179"
+      },
+      {
+        "component": "Column",
+        "children": [
+          "c175",
+          "c179"
+        ],
+        "id": "c180"
+      },
+      {
+        "component": "Image",
+        "url": "https://f4.bcbits.com/img/0048961522_170.jpg",
+        "variant": "mediumFeature",
+        "fit": "contain",
+        "id": "c181"
+      },
+      {
+        "component": "Text",
+        "text": "December 18, 2026 Assumption The Metal Show",
+        "id": "c182"
+      },
+      {
+        "component": "Button",
+        "child": "c182",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://bandcamp.com/radio/the-metal-show/1028?from=homepage&ui_context=bcradio"
+            }
+          }
+        },
+        "id": "c183"
+      },
+      {
+        "component": "Text",
+        "text": "Our jam-packed Best of 2026 edition of The Metal Show features an interview with Assumption's Giorgio Trombino, plus selections from Brad's favorite albums of the year.",
+        "variant": "caption",
+        "id": "c184"
+      },
+      {
+        "component": "Text",
+        "text": "Brad Sanders",
+        "id": "c185"
+      },
+      {
+        "component": "Button",
+        "child": "c185",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://daily.bandcamp.com/contributors/brad-sanders"
+            }
+          }
+        },
+        "id": "c186"
+      },
+      {
+        "component": "Text",
+        "text": "Assumption",
+        "id": "c187"
+      },
+      {
+        "component": "Button",
+        "child": "c187",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://20buckspin.bandcamp.com/album/paradox-of-the-arrow"
+            }
+          }
+        },
+        "id": "c188"
+      },
+      {
+        "component": "Row",
+        "children": [
+          "c186",
+          "c188"
+        ],
+        "justify": "start",
+        "align": "center",
+        "id": "c189"
+      },
+      {
+        "component": "Row",
+        "children": [
+          "c181",
+          "c183",
+          "c184",
+          "c189"
+        ],
+        "justify": "start",
+        "align": "center",
+        "id": "c190"
+      },
+      {
+        "component": "Image",
+        "url": "https://f4.bcbits.com/img/0049245760_170.jpg",
+        "variant": "mediumFeature",
+        "fit": "contain",
+        "id": "c191"
+      },
+      {
+        "component": "Text",
+        "text": "December 16, 2026 Best of the year Bandcamp Electronic",
+        "id": "c192"
+      },
+      {
+        "component": "Button",
+        "child": "c192",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://bandcamp.com/radio/bandcamp-electronic/1031?from=homepage&ui_context=bcradio"
+            }
+          }
+        },
+        "id": "c193"
+      },
+      {
+        "component": "Text",
+        "text": "Emily Dust picks some of her favourite releases from an incredible year of music.",
+        "variant": "caption",
+        "id": "c194"
+      },
+      {
+        "component": "Row",
+        "children": [
+          "c191",
+          "c193",
+          "c194"
+        ],
+        "justify": "start",
+        "align": "center",
+        "id": "c195"
+      },
+      {
+        "component": "Image",
+        "url": "https://f4.bcbits.com/img/0048962235_170.jpg",
+        "variant": "mediumFeature",
+        "fit": "contain",
+        "id": "c196"
+      },
+      {
+        "component": "Text",
+        "text": "December 11, 2026 Best Of 2026",
+        "id": "c197"
+      },
+      {
+        "component": "Button",
+        "child": "c197",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://bandcamp.com/radio/1034?from=homepage&ui_context=bcradio"
+            }
+          }
+        },
+        "id": "c198"
+      },
+      {
+        "component": "Text",
+        "text": "For the last episode of the year, Stoney recaps 2026 on The Hip Hop Show, spinning some of the year's best albums, songs, and highlight features.",
+        "variant": "caption",
+        "id": "c199"
+      },
+      {
+        "component": "Text",
+        "text": "Stoney Creation",
+        "id": "c200"
+      },
+      {
+        "component": "Button",
+        "child": "c200",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://stoneycreation.bandcamp.com/music"
+            }
+          }
+        },
+        "id": "c201"
+      },
+      {
+        "component": "Row",
+        "children": [
+          "c196",
+          "c198",
+          "c199",
+          "c201"
+        ],
+        "justify": "start",
+        "align": "center",
+        "id": "c202"
+      },
+      {
+        "component": "Image",
+        "url": "https://f4.bcbits.com/img/0048961900_170.jpg",
+        "variant": "mediumFeature",
+        "fit": "contain",
+        "id": "c203"
+      },
+      {
+        "component": "Text",
+        "text": "December 9, 2026 Mariana's Favorite Songs of 2026 The Indie Show",
+        "id": "c204"
+      },
+      {
+        "component": "Button",
+        "child": "c204",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://bandcamp.com/radio/the-indie-show/1033?from=homepage&ui_context=bcradio"
+            }
+          }
+        },
+        "id": "c205"
+      },
+      {
+        "component": "Text",
+        "text": "Mariana Timony plays her favorite tracks from 2026.",
+        "variant": "caption",
+        "id": "c206"
+      },
+      {
+        "component": "Text",
+        "text": "Mariana Timony",
+        "id": "c207"
+      },
+      {
+        "component": "Button",
+        "child": "c207",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://bandcamp.com/marianatimony"
+            }
+          }
+        },
+        "id": "c208"
+      },
+      {
+        "component": "Row",
+        "children": [
+          "c203",
+          "c205",
+          "c206",
+          "c208"
+        ],
+        "justify": "start",
+        "align": "center",
+        "id": "c209"
+      },
+      {
+        "component": "Image",
+        "url": "https://f4.bcbits.com/img/0049068039_170.jpg",
+        "variant": "mediumFeature",
+        "fit": "contain",
+        "id": "c210"
+      },
+      {
+        "component": "Text",
+        "text": "December 7, 2026 Best of 2026",
+        "id": "c211"
+      },
+      {
+        "component": "Button",
+        "child": "c211",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://bandcamp.com/radio/1037?from=homepage&ui_context=bcradio"
+            }
+          }
+        },
+        "id": "c212"
+      },
+      {
+        "component": "Text",
+        "text": "Tina Edwards picks some of the best Bandcamp releases of 2026.",
+        "variant": "caption",
+        "id": "c213"
+      },
+      {
+        "component": "Row",
+        "children": [
+          "c210",
+          "c212",
+          "c213"
+        ],
+        "justify": "start",
+        "align": "center",
+        "id": "c214"
+      },
+      {
+        "component": "Image",
+        "url": "https://f4.bcbits.com/img/0048896636_170.jpg",
+        "variant": "mediumFeature",
+        "fit": "contain",
+        "id": "c215"
+      },
+      {
+        "component": "Text",
+        "text": "December 4, 2026 Rosetta The Metal Show",
+        "id": "c216"
+      },
+      {
+        "component": "Button",
+        "child": "c216",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://bandcamp.com/radio/the-metal-show/1032?from=homepage&ui_context=bcradio"
+            }
+          }
+        },
+        "id": "c217"
+      },
+      {
+        "component": "Text",
+        "text": "Matt Weed and Eric Jernigan send their long-running post-metal band Rosetta off into the sunset with one final album, the deeply moving grief meditation 'Temporal Lapse.'",
+        "variant": "caption",
+        "id": "c218"
+      },
+      {
+        "component": "Text",
+        "text": "Brad Sanders",
+        "id": "c219"
+      },
+      {
+        "component": "Button",
+        "child": "c219",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://daily.bandcamp.com/contributors/brad-sanders"
+            }
+          }
+        },
+        "id": "c220"
+      },
+      {
+        "component": "Text",
+        "text": "Rosetta",
+        "id": "c221"
+      },
+      {
+        "component": "Button",
+        "child": "c221",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://rosettaband.com/album/temporal-lapse-3"
+            }
+          }
+        },
+        "id": "c222"
+      },
+      {
+        "component": "Row",
+        "children": [
+          "c220",
+          "c222"
+        ],
+        "justify": "start",
+        "align": "center",
+        "id": "c223"
+      },
+      {
+        "component": "Row",
+        "children": [
+          "c215",
+          "c217",
+          "c218",
+          "c223"
+        ],
+        "justify": "start",
+        "align": "center",
+        "id": "c224"
+      },
+      {
+        "component": "List",
+        "children": [
+          "c190",
+          "c195",
+          "c202",
+          "c209",
+          "c214",
+          "c224"
+        ],
+        "direction": "horizontal",
+        "align": "start",
+        "id": "c225"
+      },
+      {
+        "component": "Column",
+        "children": [
+          "c180",
+          "c225"
+        ],
+        "id": "c226"
+      },
+      {
+        "component": "Text",
+        "text": "**New and Notable**",
+        "id": "c227"
+      },
+      {
+        "component": "Text",
+        "text": "Explore the latest music releases, hand-selected by the Bandcamp editorial team.",
+        "id": "c228"
+      },
+      {
+        "component": "Column",
+        "children": [
+          "c227",
+          "c228"
+        ],
+        "id": "c229"
+      },
+      {
+        "component": "Image",
+        "url": "https://f4.bcbits.com/img/a3408088194_2.jpg",
+        "variant": "mediumFeature",
+        "fit": "contain",
+        "id": "c230"
+      },
+      {
+        "component": "Text",
+        "text": "Rock",
+        "variant": "caption",
+        "id": "c231"
+      },
+      {
+        "component": "Text",
+        "text": "Christmas Lights by Trevor Beld Jimenez",
+        "id": "c232"
+      },
+      {
+        "component": "Button",
+        "child": "c232",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://trevorbeldjimenez.bandcamp.com/track/christmas-lights?from=homepage&ui_context=new_and_notable"
+            }
+          }
+        },
+        "id": "c233"
+      },
+      {
+        "component": "Text",
+        "text": "Get into the holiday spirit with a lovely, Laurel Canyon-ish Christmas original from the California songwriter.",
+        "variant": "caption",
+        "id": "c234"
+      },
+      {
+        "component": "Column",
+        "children": [
+          "c230",
+          "c231",
+          "c233",
+          "c234"
+        ],
+        "id": "c235"
+      },
+      {
+        "component": "Image",
+        "url": "https://f4.bcbits.com/img/a3874227422_2.jpg",
+        "variant": "mediumFeature",
+        "fit": "contain",
+        "id": "c236"
+      },
+      {
+        "component": "Text",
+        "text": "Pop",
+        "variant": "caption",
+        "id": "c237"
+      },
+      {
+        "component": "Text",
+        "text": "Things Of Heaven by Phil Keaggy - Deluxe Studio vocal albums",
+        "id": "c238"
+      },
+      {
+        "component": "Button",
+        "child": "c238",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://pk-deluxestudiovocalalbums.bandcamp.com/album/things-of-heaven?from=homepage&ui_context=new_and_notable"
+            }
+          }
+        },
+        "id": "c239"
+      },
+      {
+        "component": "Text",
+        "text": "Legendary guitarist Phil Keaggy returns with another helping of sparking Beatle-esque pop.",
+        "variant": "caption",
+        "id": "c240"
+      },
+      {
+        "component": "Column",
+        "children": [
+          "c236",
+          "c237",
+          "c239",
+          "c240"
+        ],
+        "id": "c241"
+      },
+      {
+        "component": "Image",
+        "url": "https://f4.bcbits.com/img/a0322719604_2.jpg",
+        "variant": "mediumFeature",
+        "fit": "contain",
+        "id": "c242"
+      },
+      {
+        "component": "Text",
+        "text": "Experimental",
+        "variant": "caption",
+        "id": "c243"
+      },
+      {
+        "component": "Text",
+        "text": "non om (reprise) by ICICl",
+        "id": "c244"
+      },
+      {
+        "component": "Button",
+        "child": "c244",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://flowersounds.bandcamp.com/album/non-om-reprise?from=homepage&ui_context=new_and_notable"
+            }
+          }
+        },
+        "id": "c245"
+      },
+      {
+        "component": "Text",
+        "text": "flower sounds LPs drop in tiny batches limited to 100; the latest electronic dazzler from ICICl is a must.",
+        "variant": "caption",
+        "id": "c246"
+      },
+      {
+        "component": "Column",
+        "children": [
+          "c242",
+          "c243",
+          "c245",
+          "c246"
+        ],
+        "id": "c247"
+      },
+      {
+        "component": "Image",
+        "url": "https://f4.bcbits.com/img/a1912012902_2.jpg",
+        "variant": "mediumFeature",
+        "fit": "contain",
+        "id": "c248"
+      },
+      {
+        "component": "Text",
+        "text": "Hip-Hop/Rap",
+        "variant": "caption",
+        "id": "c249"
+      },
+      {
+        "component": "Text",
+        "text": "10x Approx. by cropscropscrops & pty",
+        "id": "c250"
+      },
+      {
+        "component": "Button",
+        "child": "c250",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://cropscropscrops.bandcamp.com/album/10x-approx?from=homepage&ui_context=new_and_notable"
+            }
+          }
+        },
+        "id": "c251"
+      },
+      {
+        "component": "Text",
+        "text": "Low-lit art rap from this Ohio rapper, a seamless blend of hallucinogenic production and conversational delivery.",
+        "variant": "caption",
+        "id": "c252"
+      },
+      {
+        "component": "Column",
+        "children": [
+          "c248",
+          "c249",
+          "c251",
+          "c252"
+        ],
+        "id": "c253"
+      },
+      {
+        "component": "List",
+        "children": [
+          "c235",
+          "c241",
+          "c247",
+          "c253"
+        ],
+        "direction": "horizontal",
+        "align": "start",
+        "id": "c254"
+      },
+      {
+        "component": "Image",
+        "url": "https://f4.bcbits.com/img/a1564510763_2.jpg",
+        "variant": "mediumFeature",
+        "fit": "contain",
+        "id": "c255"
+      },
+      {
+        "component": "Text",
+        "text": "Hit The North Pole (Vol. 3): A Festive Charity Compilation for the Palestine Children's Relief Fund by Hit The North Records",
+        "id": "c256"
+      },
+      {
+        "component": "Button",
+        "child": "c256",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://hitthenorthrecords.bandcamp.com/album/hit-the-north-pole-vol-3-a-festive-charity-compilation-for-the-palestine-childrens-relief-fund?from=homepage&ui_context=new_and_notable"
+            }
+          }
+        },
+        "id": "c257"
+      },
+      {
+        "component": "Text",
+        "text": "A gorgeous Christmas comp from Hit the North, with 100% of proceeds going directly to the PCRF.",
+        "variant": "caption",
+        "id": "c258"
+      },
+      {
+        "component": "Image",
+        "url": "https://f4.bcbits.com/img/a3682604880_2.jpg",
+        "variant": "mediumFeature",
+        "fit": "contain",
+        "id": "c259"
+      },
+      {
+        "component": "Text",
+        "text": "DaMetalMessiah x FABRICLIVE. by Various Artists",
+        "id": "c260"
+      },
+      {
+        "component": "Button",
+        "child": "c260",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://fabriclive.bandcamp.com/album/dametalmessiah-x-fabriclive?from=homepage&ui_context=new_and_notable"
+            }
+          }
+        },
+        "id": "c261"
+      },
+      {
+        "component": "Text",
+        "text": "A 12-track compilation exploring the different directions grime can take, from raw MC-led cuts to experimental sounds.",
+        "variant": "caption",
+        "id": "c262"
+      },
+      {
+        "component": "Image",
+        "url": "https://f4.bcbits.com/img/a0344320240_2.jpg",
+        "variant": "mediumFeature",
+        "fit": "contain",
+        "id": "c263"
+      },
+      {
+        "component": "Text",
+        "text": "Electronic",
+        "variant": "caption",
+        "id": "c264"
+      },
+      {
+        "component": "Text",
+        "text": "Delusional Biomes by Various Artists",
+        "id": "c265"
+      },
+      {
+        "component": "Button",
+        "child": "c265",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://delusionalrecordscompilations.bandcamp.com/album/delusional-biomes?from=homepage&ui_context=new_and_notable"
+            }
+          }
+        },
+        "id": "c266"
+      },
+      {
+        "component": "Text",
+        "text": "Bass-forward, leftfield club sounds distilled from the untamed sonic wilds of the natural world.",
+        "variant": "caption",
+        "id": "c267"
+      },
+      {
+        "component": "Image",
+        "url": "https://f4.bcbits.com/img/a1873756569_2.jpg",
+        "variant": "mediumFeature",
+        "fit": "contain",
+        "id": "c268"
+      },
+      {
+        "component": "Text",
+        "text": "Resurrected Bells by Little Skull",
+        "id": "c269"
+      },
+      {
+        "component": "Button",
+        "child": "c269",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://digitalregress.bandcamp.com/album/resurrected-bells?from=homepage&ui_context=new_and_notable"
+            }
+          }
+        },
+        "id": "c270"
+      },
+      {
+        "component": "Text",
+        "text": "Pastoral soundscapes made of guitar, organ, violin, piano, banjo, tape loops, and percussion.",
+        "variant": "caption",
+        "id": "c271"
+      },
+      {
+        "component": "Image",
+        "url": "https://f4.bcbits.com/img/a3697105810_2.jpg",
+        "variant": "mediumFeature",
+        "fit": "contain",
+        "id": "c272"
+      },
+      {
+        "component": "Text",
+        "text": "Ambient",
+        "variant": "caption",
+        "id": "c273"
+      },
+      {
+        "component": "Text",
+        "text": "Beyond by Isaiah Mitchell",
+        "id": "c274"
+      },
+      {
+        "component": "Button",
+        "child": "c274",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://isaiahmitchell.bandcamp.com/album/beyond?from=homepage&ui_context=new_and_notable"
+            }
+          }
+        },
+        "id": "c275"
+      },
+      {
+        "component": "Text",
+        "text": "The Earthless guitarist makes a solo foray into expansive ambient electronic compositions.",
+        "variant": "caption",
+        "id": "c276"
+      },
+      {
+        "component": "Row",
+        "children": [
+          "c254",
+          "c255",
+          "c257",
+          "c258",
+          "c259",
+          "c261",
+          "c262",
+          "c263",
+          "c264",
+          "c266",
+          "c267",
+          "c268",
+          "c270",
+          "c271",
+          "c272",
+          "c273",
+          "c275",
+          "c276"
+        ],
+        "justify": "start",
+        "align": "center",
+        "id": "c277"
+      },
+      {
+        "component": "Column",
+        "children": [
+          "c229",
+          "c277"
+        ],
+        "id": "c278"
+      },
+      {
+        "component": "Text",
+        "text": "**Album of the Day**",
+        "id": "c279"
+      },
+      {
+        "component": "Text",
+        "text": "A deeper dive on an album we love.",
+        "id": "c280"
+      },
+      {
+        "component": "Text",
+        "text": "View more albums",
+        "id": "c281"
+      },
+      {
+        "component": "Button",
+        "child": "c281",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://daily.bandcamp.com/album-of-the-day?from=homepage&ui_context=album_of_the_day"
+            }
+          }
+        },
+        "id": "c282"
+      },
+      {
+        "component": "Row",
+        "children": [
+          "c280",
+          "c282"
+        ],
+        "justify": "start",
+        "align": "center",
+        "id": "c283"
+      },
+      {
+        "component": "Column",
+        "children": [
+          "c279",
+          "c283"
+        ],
+        "id": "c284"
+      },
+      {
+        "component": "Image",
+        "url": "https://f4.bcbits.com/img/a2068031160_2.jpg",
+        "variant": "mediumFeature",
+        "fit": "contain",
+        "id": "c285"
+      },
+      {
+        "component": "Text",
+        "text": "Electronic",
+        "variant": "caption",
+        "id": "c286"
+      },
+      {
+        "component": "Text",
+        "text": "December 11, 2026 Justice, \u201cGrand Theft Auto VI: Original Score\u201d",
+        "id": "c287"
+      },
+      {
+        "component": "Button",
+        "child": "c287",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://daily.bandcamp.com/album-of-the-day/justice-grand-theft-auto-vi-original-score-review?from=homepage&ui_context=album_of_the_day"
+            }
+          }
+        },
+        "id": "c288"
+      },
+      {
+        "component": "Text",
+        "text": "The GTA VI score\u2019s most exciting moments find the French duo on the outer edges of their stylistic comfort zone.",
+        "variant": "caption",
+        "id": "c289"
+      },
+      {
+        "component": "Text",
+        "text": "Written by Casey Jarman",
+        "id": "c290"
+      },
+      {
+        "component": "Button",
+        "child": "c290",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://daily.bandcamp.com/contributors/casey-jarman"
+            }
+          }
+        },
+        "id": "c291"
+      },
+      {
+        "component": "Row",
+        "children": [
+          "c285",
+          "c286",
+          "c288",
+          "c289",
+          "c291"
+        ],
+        "justify": "start",
+        "align": "center",
+        "id": "c292"
+      },
+      {
+        "component": "Image",
+        "url": "https://f4.bcbits.com/img/a1039462308_2.jpg",
+        "variant": "mediumFeature",
+        "fit": "contain",
+        "id": "c293"
+      },
+      {
+        "component": "Text",
+        "text": "Folk",
+        "variant": "caption",
+        "id": "c294"
+      },
+      {
+        "component": "Text",
+        "text": "December 10, 2026 Shane Butler, \u201cHeavy Debt\u201d",
+        "id": "c295"
+      },
+      {
+        "component": "Button",
+        "child": "c295",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://daily.bandcamp.com/album-of-the-day/shane-butler-heavy-debt-review?from=homepage&ui_context=album_of_the_day"
+            }
+          }
+        },
+        "id": "c296"
+      },
+      {
+        "component": "Text",
+        "text": "On his first solo outing, the ex-Quilt member adds ambient minimalism and meditative drones to his swirling folk-rock and psychedelia.",
+        "variant": "caption",
+        "id": "c297"
+      },
+      {
+        "component": "Text",
+        "text": "Written by Jim Allen",
+        "id": "c298"
+      },
+      {
+        "component": "Button",
+        "child": "c298",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://daily.bandcamp.com/contributors/jim-allen"
+            }
+          }
+        },
+        "id": "c299"
+      },
+      {
+        "component": "Row",
+        "children": [
+          "c293",
+          "c294",
+          "c296",
+          "c297",
+          "c299"
+        ],
+        "justify": "start",
+        "align": "center",
+        "id": "c300"
+      },
+      {
+        "component": "Image",
+        "url": "https://f4.bcbits.com/img/a2488044148_2.jpg",
+        "variant": "mediumFeature",
+        "fit": "contain",
+        "id": "c301"
+      },
+      {
+        "component": "Text",
+        "text": "Hip-Hop/Rap",
+        "variant": "caption",
+        "id": "c302"
+      },
+      {
+        "component": "Text",
+        "text": "December 9, 2026 PENPALS, \u201cPENP4LS\u201d",
+        "id": "c303"
+      },
+      {
+        "component": "Button",
+        "child": "c303",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://daily.bandcamp.com/album-of-the-day/penpals-penp4ls-review?from=homepage&ui_context=album_of_the_day"
+            }
+          }
+        },
+        "id": "c304"
+      },
+      {
+        "component": "Text",
+        "text": "Dope bars, steady beats, kickback vibes: The New York hip-hop mainstays never miss.",
+        "variant": "caption",
+        "id": "c305"
+      },
+      {
+        "component": "Text",
+        "text": "Written by Dylan Green",
+        "id": "c306"
+      },
+      {
+        "component": "Button",
+        "child": "c306",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://daily.bandcamp.com/contributors/dylan-green"
+            }
+          }
+        },
+        "id": "c307"
+      },
+      {
+        "component": "Row",
+        "children": [
+          "c301",
+          "c302",
+          "c304",
+          "c305",
+          "c307"
+        ],
+        "justify": "start",
+        "align": "center",
+        "id": "c308"
+      },
+      {
+        "component": "Image",
+        "url": "https://f4.bcbits.com/img/a3095121181_2.jpg",
+        "variant": "mediumFeature",
+        "fit": "contain",
+        "id": "c309"
+      },
+      {
+        "component": "Text",
+        "text": "Electronic",
+        "variant": "caption",
+        "id": "c310"
+      },
+      {
+        "component": "Text",
+        "text": "December 8, 2026 Scotch Rolex, \u201c\u5d29\u308c\u305f\u8a18\u9332 Kuzureta Kiroku\u201d",
+        "id": "c311"
+      },
+      {
+        "component": "Button",
+        "child": "c311",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://daily.bandcamp.com/album-of-the-day/scotch-rolex-kuzureta-kiroku-review?from=homepage&ui_context=album_of_the_day"
+            }
+          }
+        },
+        "id": "c312"
+      },
+      {
+        "component": "Text",
+        "text": "A dramatic departure for the typically irreverent producer, the album finds menace and majesty in its spartan arrangements.",
+        "variant": "caption",
+        "id": "c313"
+      },
+      {
+        "component": "Text",
+        "text": "Written by Joseph Francis",
+        "id": "c314"
+      },
+      {
+        "component": "Button",
+        "child": "c314",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://daily.bandcamp.com/contributors/joseph-francis"
+            }
+          }
+        },
+        "id": "c315"
+      },
+      {
+        "component": "Row",
+        "children": [
+          "c309",
+          "c310",
+          "c312",
+          "c313",
+          "c315"
+        ],
+        "justify": "start",
+        "align": "center",
+        "id": "c316"
+      },
+      {
+        "component": "Image",
+        "url": "https://f4.bcbits.com/img/a1639906579_2.jpg",
+        "variant": "mediumFeature",
+        "fit": "contain",
+        "id": "c317"
+      },
+      {
+        "component": "Text",
+        "text": "Alternative",
+        "variant": "caption",
+        "id": "c318"
+      },
+      {
+        "component": "Text",
+        "text": "December 4, 2026 Morphine, \u201cCocoon\u201d",
+        "id": "c319"
+      },
+      {
+        "component": "Button",
+        "child": "c319",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://daily.bandcamp.com/album-of-the-day/morphine-cocoon-review?from=homepage&ui_context=album_of_the_day"
+            }
+          }
+        },
+        "id": "c320"
+      },
+      {
+        "component": "Text",
+        "text": "Recorded in the late \u201990s and later shelved, this \"lost\" album is a long-awaited denouement in the Boston band's career.",
+        "variant": "caption",
+        "id": "c321"
+      },
+      {
+        "component": "Text",
+        "text": "Written by Shaun Brady",
+        "id": "c322"
+      },
+      {
+        "component": "Button",
+        "child": "c322",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://daily.bandcamp.com/contributors/shaun-brady"
+            }
+          }
+        },
+        "id": "c323"
+      },
+      {
+        "component": "Row",
+        "children": [
+          "c317",
+          "c318",
+          "c320",
+          "c321",
+          "c323"
+        ],
+        "justify": "start",
+        "align": "center",
+        "id": "c324"
+      },
+      {
+        "component": "Image",
+        "url": "https://f4.bcbits.com/img/a0051682153_2.jpg",
+        "variant": "mediumFeature",
+        "fit": "contain",
+        "id": "c325"
+      },
+      {
+        "component": "Text",
+        "text": "Jazz",
+        "variant": "caption",
+        "id": "c326"
+      },
+      {
+        "component": "Text",
+        "text": "December 3, 2026 Damon Locks & D-Composed, \u201cDawning\u201d",
+        "id": "c327"
+      },
+      {
+        "component": "Button",
+        "child": "c327",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://daily.bandcamp.com/album-of-the-day/damon-locks-d-composed-dawning-review?from=homepage&ui_context=album_of_the_day"
+            }
+          }
+        },
+        "id": "c328"
+      },
+      {
+        "component": "Text",
+        "text": "Damon Locks and D-Composed dismantle the traditional relationship between strings and samples, building something exhilarating in its place.",
+        "variant": "caption",
+        "id": "c329"
+      },
+      {
+        "component": "Text",
+        "text": "Written by Harry Levin",
+        "id": "c330"
+      },
+      {
+        "component": "Button",
+        "child": "c330",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://daily.bandcamp.com/contributors/harry-levin"
+            }
+          }
+        },
+        "id": "c331"
+      },
+      {
+        "component": "Row",
+        "children": [
+          "c325",
+          "c326",
+          "c328",
+          "c329",
+          "c331"
+        ],
+        "justify": "start",
+        "align": "center",
+        "id": "c332"
+      },
+      {
+        "component": "Image",
+        "url": "https://f4.bcbits.com/img/a3279719779_2.jpg",
+        "variant": "mediumFeature",
+        "fit": "contain",
+        "id": "c333"
+      },
+      {
+        "component": "Text",
+        "text": "World",
+        "variant": "caption",
+        "id": "c334"
+      },
+      {
+        "component": "Text",
+        "text": "December 2, 2026 Various Artists, \u201cSound City Joburg: South Africa\u2019s Township Soul 1969-1981\u201d",
+        "id": "c335"
+      },
+      {
+        "component": "Button",
+        "child": "c335",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://daily.bandcamp.com/album-of-the-day/various-artists-sound-city-joburg-south-africas-township-soul-1969-1981-review?from=homepage&ui_context=album_of_the_day"
+            }
+          }
+        },
+        "id": "c336"
+      },
+      {
+        "component": "Text",
+        "text": "Analog Africa celebrates the shape-shifting grooves\u2014and indomitable spirit\u2014of Johannesburg's townships under apartheid.",
+        "variant": "caption",
+        "id": "c337"
+      },
+      {
+        "component": "Text",
+        "text": "Written by Megan Iacobini de Fazio",
+        "id": "c338"
+      },
+      {
+        "component": "Button",
+        "child": "c338",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://daily.bandcamp.com/contributors/megan-iacobini-de-fazio"
+            }
+          }
+        },
+        "id": "c339"
+      },
+      {
+        "component": "Row",
+        "children": [
+          "c333",
+          "c334",
+          "c336",
+          "c337",
+          "c339"
+        ],
+        "justify": "start",
+        "align": "center",
+        "id": "c340"
+      },
+      {
+        "component": "Image",
+        "url": "https://f4.bcbits.com/img/a3955049455_2.jpg",
+        "variant": "mediumFeature",
+        "fit": "contain",
+        "id": "c341"
+      },
+      {
+        "component": "Text",
+        "text": "Experimental",
+        "variant": "caption",
+        "id": "c342"
+      },
+      {
+        "component": "Text",
+        "text": "December 1, 2026 Anton Anishchanka, \u201cIM\u0160ARA\u201d",
+        "id": "c343"
+      },
+      {
+        "component": "Button",
+        "child": "c343",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://daily.bandcamp.com/album-of-the-day/anton-anishchanka-imsara-review?from=homepage&ui_context=album_of_the_day"
+            }
+          }
+        },
+        "id": "c344"
+      },
+      {
+        "component": "Text",
+        "text": "The Minsk-based sound artist weaves together experimental jazz, field recordings, and ethnography to explore the social significance of the Belarusian wetlands.",
+        "variant": "caption",
+        "id": "c345"
+      },
+      {
+        "component": "Text",
+        "text": "Written by Michal Wieczorek",
+        "id": "c346"
+      },
+      {
+        "component": "Button",
+        "child": "c346",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://daily.bandcamp.com/contributors/michal-wieczorek"
+            }
+          }
+        },
+        "id": "c347"
+      },
+      {
+        "component": "Row",
+        "children": [
+          "c341",
+          "c342",
+          "c344",
+          "c345",
+          "c347"
+        ],
+        "justify": "start",
+        "align": "center",
+        "id": "c348"
+      },
+      {
+        "component": "Image",
+        "url": "https://f4.bcbits.com/img/a3189830201_2.jpg",
+        "variant": "mediumFeature",
+        "fit": "contain",
+        "id": "c349"
+      },
+      {
+        "component": "Text",
+        "text": "Alternative",
+        "variant": "caption",
+        "id": "c350"
+      },
+      {
+        "component": "Text",
+        "text": "November 30, 2026 Saba Lou, \u201cNothing But Love\u201d",
+        "id": "c351"
+      },
+      {
+        "component": "Button",
+        "child": "c351",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://daily.bandcamp.com/album-of-the-day/saba-lou-nothing-but-love?from=homepage&ui_context=album_of_the_day"
+            }
+          }
+        },
+        "id": "c352"
+      },
+      {
+        "component": "Text",
+        "text": "The Berlin-based artist summons flashes of early-2010s twee with quirky lyrics and a willingness to play.",
+        "variant": "caption",
+        "id": "c353"
+      },
+      {
+        "component": "Text",
+        "text": "Written by Elle Carroll",
+        "id": "c354"
+      },
+      {
+        "component": "Button",
+        "child": "c354",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://daily.bandcamp.com/contributors/elle-carroll"
+            }
+          }
+        },
+        "id": "c355"
+      },
+      {
+        "component": "Row",
+        "children": [
+          "c349",
+          "c350",
+          "c352",
+          "c353",
+          "c355"
+        ],
+        "justify": "start",
+        "align": "center",
+        "id": "c356"
+      },
+      {
+        "component": "Image",
+        "url": "https://f4.bcbits.com/img/a1972141178_2.jpg",
+        "variant": "mediumFeature",
+        "fit": "contain",
+        "id": "c357"
+      },
+      {
+        "component": "Text",
+        "text": "Alternative",
+        "variant": "caption",
+        "id": "c358"
+      },
+      {
+        "component": "Text",
+        "text": "November 25, 2026 Purple Pilgrims, \u201cGiven To The Night\u201d",
+        "id": "c359"
+      },
+      {
+        "component": "Button",
+        "child": "c359",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://daily.bandcamp.com/album-of-the-day/purple-pilgrims-given-to-the-night-review?from=homepage&ui_context=album_of_the_day"
+            }
+          }
+        },
+        "id": "c360"
+      },
+      {
+        "component": "Text",
+        "text": "A back-to-nature record from the NZ siblings results in mystic dream pop.",
+        "variant": "caption",
+        "id": "c361"
+      },
+      {
+        "component": "Text",
+        "text": "Written by April Clare Welsh",
+        "id": "c362"
+      },
+      {
+        "component": "Button",
+        "child": "c362",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://daily.bandcamp.com/contributors/april-clare-welsh"
+            }
+          }
+        },
+        "id": "c363"
+      },
+      {
+        "component": "Row",
+        "children": [
+          "c357",
+          "c358",
+          "c360",
+          "c361",
+          "c363"
+        ],
+        "justify": "start",
+        "align": "center",
+        "id": "c364"
+      },
+      {
+        "component": "List",
+        "children": [
+          "c292",
+          "c300",
+          "c308",
+          "c316",
+          "c324",
+          "c332",
+          "c340",
+          "c348",
+          "c356",
+          "c364"
+        ],
+        "direction": "horizontal",
+        "align": "start",
+        "id": "c365"
+      },
+      {
+        "component": "Column",
+        "children": [
+          "c284",
+          "c365"
+        ],
+        "id": "c366"
+      },
+      {
+        "component": "Text",
+        "text": "**Get the best of Bandcamp Daily**",
+        "id": "c367"
+      },
+      {
+        "component": "Text",
+        "text": "Delivered every Friday.",
+        "id": "c368"
+      },
+      {
+        "component": "Column",
+        "children": [
+          "c367",
+          "c368"
+        ],
+        "id": "c369"
+      },
+      {
+        "component": "Text",
+        "text": "Email address",
+        "id": "c370"
+      },
+      {
+        "value": {
+          "@path": "/fields/field2"
+        },
+        "component": "TextField",
+        "label": "Email address",
+        "id": "c371"
+      },
+      {
+        "component": "Text",
+        "text": "Sign up",
+        "id": "c372"
+      },
+      {
+        "component": "Button",
+        "child": "c372",
+        "action": {
+          "event": {
+            "name": "activate",
+            "context": {
+              "label": "Sign up"
+            }
+          }
+        },
+        "id": "c373"
+      },
+      {
+        "component": "Column",
+        "children": [
+          "c370",
+          "c371",
+          "c373"
+        ],
+        "id": "c374"
+      },
+      {
+        "component": "Column",
+        "children": [
+          "c369",
+          "c374"
+        ],
+        "id": "c375"
+      },
+      {
+        "component": "Row",
+        "children": [
+          "c366",
+          "c375"
+        ],
+        "justify": "start",
+        "align": "center",
+        "id": "c376"
+      },
+      {
+        "component": "Column",
+        "children": [
+          "c376"
+        ],
+        "id": "c377"
+      },
+      {
+        "component": "Text",
+        "text": "**Discover music by genre and location**",
+        "id": "c378"
+      },
+      {
+        "component": "Text",
+        "text": "Dig into genres, sub-genres and scenes from around the world.",
+        "id": "c379"
+      },
+      {
+        "component": "Text",
+        "text": "Explore more genres",
+        "id": "c380"
+      },
+      {
+        "component": "Button",
+        "child": "c380",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://bandcamp.com/discover?from=homepage&ui_context=discover_tags"
+            }
+          }
+        },
+        "id": "c381"
+      },
+      {
+        "component": "Row",
+        "children": [
+          "c379",
+          "c381"
+        ],
+        "justify": "start",
+        "align": "center",
+        "id": "c382"
+      },
+      {
+        "component": "Column",
+        "children": [
+          "c378",
+          "c382"
+        ],
+        "id": "c383"
+      },
+      {
+        "component": "Text",
+        "text": "electronic",
+        "id": "c384"
+      },
+      {
+        "component": "Button",
+        "child": "c384",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://bandcamp.com/discover/electronic?from=homepage&ui_context=discover_tags"
+            }
+          }
+        },
+        "id": "c385"
+      },
+      {
+        "component": "Card",
+        "child": "c385",
+        "id": "c386"
+      },
+      {
+        "component": "Text",
+        "text": "experimental",
+        "id": "c387"
+      },
+      {
+        "component": "Button",
+        "child": "c387",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://bandcamp.com/discover/experimental?from=homepage&ui_context=discover_tags"
+            }
+          }
+        },
+        "id": "c388"
+      },
+      {
+        "component": "Card",
+        "child": "c388",
+        "id": "c389"
+      },
+      {
+        "component": "Text",
+        "text": "alternative",
+        "id": "c390"
+      },
+      {
+        "component": "Button",
+        "child": "c390",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://bandcamp.com/discover/alternative?from=homepage&ui_context=discover_tags"
+            }
+          }
+        },
+        "id": "c391"
+      },
+      {
+        "component": "Card",
+        "child": "c391",
+        "id": "c392"
+      },
+      {
+        "component": "Text",
+        "text": "rock",
+        "id": "c393"
+      },
+      {
+        "component": "Button",
+        "child": "c393",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://bandcamp.com/discover/rock?from=homepage&ui_context=discover_tags"
+            }
+          }
+        },
+        "id": "c394"
+      },
+      {
+        "component": "Card",
+        "child": "c394",
+        "id": "c395"
+      },
+      {
+        "component": "Text",
+        "text": "ambient",
+        "id": "c396"
+      },
+      {
+        "component": "Button",
+        "child": "c396",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://bandcamp.com/discover/ambient?from=homepage&ui_context=discover_tags"
+            }
+          }
+        },
+        "id": "c397"
+      },
+      {
+        "component": "Card",
+        "child": "c397",
+        "id": "c398"
+      },
+      {
+        "component": "Text",
+        "text": "hip-hop/rap",
+        "id": "c399"
+      },
+      {
+        "component": "Button",
+        "child": "c399",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://bandcamp.com/discover/hip-hop-rap?from=homepage&ui_context=discover_tags"
+            }
+          }
+        },
+        "id": "c400"
+      },
+      {
+        "component": "Card",
+        "child": "c400",
+        "id": "c401"
+      },
+      {
+        "component": "Text",
+        "text": "metal",
+        "id": "c402"
+      },
+      {
+        "component": "Button",
+        "child": "c402",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://bandcamp.com/discover/metal?from=homepage&ui_context=discover_tags"
+            }
+          }
+        },
+        "id": "c403"
+      },
+      {
+        "component": "Card",
+        "child": "c403",
+        "id": "c404"
+      },
+      {
+        "component": "Text",
+        "text": "punk",
+        "id": "c405"
+      },
+      {
+        "component": "Button",
+        "child": "c405",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://bandcamp.com/discover/punk?from=homepage&ui_context=discover_tags"
+            }
+          }
+        },
+        "id": "c406"
+      },
+      {
+        "component": "Card",
+        "child": "c406",
+        "id": "c407"
+      },
+      {
+        "component": "Text",
+        "text": "techno",
+        "id": "c408"
+      },
+      {
+        "component": "Button",
+        "child": "c408",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://bandcamp.com/discover/techno?from=homepage&ui_context=discover_tags"
+            }
+          }
+        },
+        "id": "c409"
+      },
+      {
+        "component": "Card",
+        "child": "c409",
+        "id": "c410"
+      },
+      {
+        "component": "Text",
+        "text": "noise",
+        "id": "c411"
+      },
+      {
+        "component": "Button",
+        "child": "c411",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://bandcamp.com/discover/noise?from=homepage&ui_context=discover_tags"
+            }
+          }
+        },
+        "id": "c412"
+      },
+      {
+        "component": "Card",
+        "child": "c412",
+        "id": "c413"
+      },
+      {
+        "component": "Text",
+        "text": "indie",
+        "id": "c414"
+      },
+      {
+        "component": "Button",
+        "child": "c414",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://bandcamp.com/discover/indie?from=homepage&ui_context=discover_tags"
+            }
+          }
+        },
+        "id": "c415"
+      },
+      {
+        "component": "Card",
+        "child": "c415",
+        "id": "c416"
+      },
+      {
+        "component": "Text",
+        "text": "jazz",
+        "id": "c417"
+      },
+      {
+        "component": "Button",
+        "child": "c417",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://bandcamp.com/discover/jazz?from=homepage&ui_context=discover_tags"
+            }
+          }
+        },
+        "id": "c418"
+      },
+      {
+        "component": "Card",
+        "child": "c418",
+        "id": "c419"
+      },
+      {
+        "component": "Text",
+        "text": "instrumental",
+        "id": "c420"
+      },
+      {
+        "component": "Button",
+        "child": "c420",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://bandcamp.com/discover/instrumental?from=homepage&ui_context=discover_tags"
+            }
+          }
+        },
+        "id": "c421"
+      },
+      {
+        "component": "Card",
+        "child": "c421",
+        "id": "c422"
+      },
+      {
+        "component": "Text",
+        "text": "folk",
+        "id": "c423"
+      },
+      {
+        "component": "Button",
+        "child": "c423",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://bandcamp.com/discover/folk?from=homepage&ui_context=discover_tags"
+            }
+          }
+        },
+        "id": "c424"
+      },
+      {
+        "component": "Card",
+        "child": "c424",
+        "id": "c425"
+      },
+      {
+        "component": "Text",
+        "text": "pop",
+        "id": "c426"
+      },
+      {
+        "component": "Button",
+        "child": "c426",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://bandcamp.com/discover/pop?from=homepage&ui_context=discover_tags"
+            }
+          }
+        },
+        "id": "c427"
+      },
+      {
+        "component": "Card",
+        "child": "c427",
+        "id": "c428"
+      },
+      {
+        "component": "Text",
+        "text": "techno",
+        "id": "c429"
+      },
+      {
+        "component": "Button",
+        "child": "c429",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://bandcamp.com/discover/techno?from=homepage&ui_context=discover_tags"
+            }
+          }
+        },
+        "id": "c430"
+      },
+      {
+        "component": "Card",
+        "child": "c430",
+        "id": "c431"
+      },
+      {
+        "component": "Text",
+        "text": "funk",
+        "id": "c432"
+      },
+      {
+        "component": "Button",
+        "child": "c432",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://bandcamp.com/discover/funk?from=homepage&ui_context=discover_tags"
+            }
+          }
+        },
+        "id": "c433"
+      },
+      {
+        "component": "Card",
+        "child": "c433",
+        "id": "c434"
+      },
+      {
+        "component": "Text",
+        "text": "post-rock",
+        "id": "c435"
+      },
+      {
+        "component": "Button",
+        "child": "c435",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://bandcamp.com/discover/post-rock?from=homepage&ui_context=discover_tags"
+            }
+          }
+        },
+        "id": "c436"
+      },
+      {
+        "component": "Card",
+        "child": "c436",
+        "id": "c437"
+      },
+      {
+        "component": "List",
+        "children": [
+          "c386",
+          "c389",
+          "c392",
+          "c395",
+          "c398",
+          "c401",
+          "c404",
+          "c407",
+          "c410",
+          "c413",
+          "c416",
+          "c419",
+          "c422",
+          "c425",
+          "c428",
+          "c431",
+          "c434",
+          "c437"
+        ],
+        "direction": "horizontal",
+        "align": "start",
+        "id": "c438"
+      },
+      {
+        "component": "Text",
+        "text": "house",
+        "id": "c439"
+      },
+      {
+        "component": "Button",
+        "child": "c439",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://bandcamp.com/discover/house?from=homepage&ui_context=discover_tags"
+            }
+          }
+        },
+        "id": "c440"
+      },
+      {
+        "component": "Card",
+        "child": "c440",
+        "id": "c441"
+      },
+      {
+        "component": "Text",
+        "text": "lo-fi",
+        "id": "c442"
+      },
+      {
+        "component": "Button",
+        "child": "c442",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://bandcamp.com/discover/lo-fi?from=homepage&ui_context=discover_tags"
+            }
+          }
+        },
+        "id": "c443"
+      },
+      {
+        "component": "Card",
+        "child": "c443",
+        "id": "c444"
+      },
+      {
+        "component": "Text",
+        "text": "indie pop",
+        "id": "c445"
+      },
+      {
+        "component": "Button",
+        "child": "c445",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://bandcamp.com/discover/indie-pop?from=homepage&ui_context=discover_tags"
+            }
+          }
+        },
+        "id": "c446"
+      },
+      {
+        "component": "Card",
+        "child": "c446",
+        "id": "c447"
+      },
+      {
+        "component": "Text",
+        "text": "shoegaze",
+        "id": "c448"
+      },
+      {
+        "component": "Button",
+        "child": "c448",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://bandcamp.com/discover/shoegaze?from=homepage&ui_context=discover_tags"
+            }
+          }
+        },
+        "id": "c449"
+      },
+      {
+        "component": "Card",
+        "child": "c449",
+        "id": "c450"
+      },
+      {
+        "component": "Text",
+        "text": "synthwave",
+        "id": "c451"
+      },
+      {
+        "component": "Button",
+        "child": "c451",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://bandcamp.com/discover/synthwave?from=homepage&ui_context=discover_tags"
+            }
+          }
+        },
+        "id": "c452"
+      },
+      {
+        "component": "Card",
+        "child": "c452",
+        "id": "c453"
+      },
+      {
+        "component": "Text",
+        "text": "underground hip hop",
+        "id": "c454"
+      },
+      {
+        "component": "Button",
+        "child": "c454",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://bandcamp.com/discover/underground-hip-hop?from=homepage&ui_context=discover_tags"
+            }
+          }
+        },
+        "id": "c455"
+      },
+      {
+        "component": "Card",
+        "child": "c455",
+        "id": "c456"
+      },
+      {
+        "component": "Text",
+        "text": "dream pop",
+        "id": "c457"
+      },
+      {
+        "component": "Button",
+        "child": "c457",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://bandcamp.com/discover/dream-pop?from=homepage&ui_context=discover_tags"
+            }
+          }
+        },
+        "id": "c458"
+      },
+      {
+        "component": "Card",
+        "child": "c458",
+        "id": "c459"
+      },
+      {
+        "component": "Text",
+        "text": "breakcore",
+        "id": "c460"
+      },
+      {
+        "component": "Button",
+        "child": "c460",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://bandcamp.com/discover/breakcore?from=homepage&ui_context=discover_tags"
+            }
+          }
+        },
+        "id": "c461"
+      },
+      {
+        "component": "Card",
+        "child": "c461",
+        "id": "c462"
+      },
+      {
+        "component": "Text",
+        "text": "bedroom pop",
+        "id": "c463"
+      },
+      {
+        "component": "Button",
+        "child": "c463",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://bandcamp.com/discover/bedroom-pop?from=homepage&ui_context=discover_tags"
+            }
+          }
+        },
+        "id": "c464"
+      },
+      {
+        "component": "Card",
+        "child": "c464",
+        "id": "c465"
+      },
+      {
+        "component": "Text",
+        "text": "ambient + field recordings",
+        "id": "c466"
+      },
+      {
+        "component": "Button",
+        "child": "c466",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://bandcamp.com/discover/ambient+field-recordings?from=homepage&ui_context=discover_tags"
+            }
+          }
+        },
+        "id": "c467"
+      },
+      {
+        "component": "Card",
+        "child": "c467",
+        "id": "c468"
+      },
+      {
+        "component": "Text",
+        "text": "beat tape",
+        "id": "c469"
+      },
+      {
+        "component": "Button",
+        "child": "c469",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://bandcamp.com/discover/beat-tape?from=homepage&ui_context=discover_tags"
+            }
+          }
+        },
+        "id": "c470"
+      },
+      {
+        "component": "Card",
+        "child": "c470",
+        "id": "c471"
+      },
+      {
+        "component": "Text",
+        "text": "afrobeats",
+        "id": "c472"
+      },
+      {
+        "component": "Button",
+        "child": "c472",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://bandcamp.com/discover/afrobeat?from=homepage&ui_context=discover_tags"
+            }
+          }
+        },
+        "id": "c473"
+      },
+      {
+        "component": "Card",
+        "child": "c473",
+        "id": "c474"
+      },
+      {
+        "component": "Text",
+        "text": "future funk",
+        "id": "c475"
+      },
+      {
+        "component": "Button",
+        "child": "c475",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://bandcamp.com/discover/future-funk?from=homepage&ui_context=discover_tags"
+            }
+          }
+        },
+        "id": "c476"
+      },
+      {
+        "component": "Card",
+        "child": "c476",
+        "id": "c477"
+      },
+      {
+        "component": "Text",
+        "text": "broken beat",
+        "id": "c478"
+      },
+      {
+        "component": "Button",
+        "child": "c478",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://bandcamp.com/discover/broken-beat?from=homepage&ui_context=discover_tags"
+            }
+          }
+        },
+        "id": "c479"
+      },
+      {
+        "component": "Card",
+        "child": "c479",
+        "id": "c480"
+      },
+      {
+        "component": "List",
+        "children": [
+          "c441",
+          "c444",
+          "c447",
+          "c450",
+          "c453",
+          "c456",
+          "c459",
+          "c462",
+          "c465",
+          "c468",
+          "c471",
+          "c474",
+          "c477",
+          "c480"
+        ],
+        "direction": "horizontal",
+        "align": "start",
+        "id": "c481"
+      },
+      {
+        "component": "Text",
+        "text": "Los Angeles",
+        "id": "c482"
+      },
+      {
+        "component": "Button",
+        "child": "c482",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://bandcamp.com/discover?from=homepage&ui_context=discover_tags&loc=5368361"
+            }
+          }
+        },
+        "id": "c483"
+      },
+      {
+        "component": "Card",
+        "child": "c483",
+        "id": "c484"
+      },
+      {
+        "component": "Text",
+        "text": "Berlin",
+        "id": "c485"
+      },
+      {
+        "component": "Button",
+        "child": "c485",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://bandcamp.com/discover?from=homepage&ui_context=discover_tags&loc=2950159"
+            }
+          }
+        },
+        "id": "c486"
+      },
+      {
+        "component": "Card",
+        "child": "c486",
+        "id": "c487"
+      },
+      {
+        "component": "Text",
+        "text": "Paris",
+        "id": "c488"
+      },
+      {
+        "component": "Button",
+        "child": "c488",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://bandcamp.com/discover?from=homepage&ui_context=discover_tags&loc=2988507"
+            }
+          }
+        },
+        "id": "c489"
+      },
+      {
+        "component": "Card",
+        "child": "c489",
+        "id": "c490"
+      },
+      {
+        "component": "Text",
+        "text": "Tokyo",
+        "id": "c491"
+      },
+      {
+        "component": "Button",
+        "child": "c491",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://bandcamp.com/discover?from=homepage&ui_context=discover_tags&loc=1850144"
+            }
+          }
+        },
+        "id": "c492"
+      },
+      {
+        "component": "Card",
+        "child": "c492",
+        "id": "c493"
+      },
+      {
+        "component": "Text",
+        "text": "San Francisco",
+        "id": "c494"
+      },
+      {
+        "component": "Button",
+        "child": "c494",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://bandcamp.com/discover?from=homepage&ui_context=discover_tags&loc=5391959"
+            }
+          }
+        },
+        "id": "c495"
+      },
+      {
+        "component": "Card",
+        "child": "c495",
+        "id": "c496"
+      },
+      {
+        "component": "Text",
+        "text": "Detroit",
+        "id": "c497"
+      },
+      {
+        "component": "Button",
+        "child": "c497",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://bandcamp.com/discover?from=homepage&ui_context=discover_tags&loc=4990729"
+            }
+          }
+        },
+        "id": "c498"
+      },
+      {
+        "component": "Card",
+        "child": "c498",
+        "id": "c499"
+      },
+      {
+        "component": "Text",
+        "text": "S\u00e3o Paulo",
+        "id": "c500"
+      },
+      {
+        "component": "Button",
+        "child": "c500",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://bandcamp.com/discover?from=homepage&ui_context=discover_tags&loc=3448439"
+            }
+          }
+        },
+        "id": "c501"
+      },
+      {
+        "component": "Card",
+        "child": "c501",
+        "id": "c502"
+      },
+      {
+        "component": "Text",
+        "text": "Hamburg",
+        "id": "c503"
+      },
+      {
+        "component": "Button",
+        "child": "c503",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://bandcamp.com/discover?from=homepage&ui_context=discover_tags&loc=2911297"
+            }
+          }
+        },
+        "id": "c504"
+      },
+      {
+        "component": "Card",
+        "child": "c504",
+        "id": "c505"
+      },
+      {
+        "component": "Text",
+        "text": "Lisbon",
+        "id": "c506"
+      },
+      {
+        "component": "Button",
+        "child": "c506",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://bandcamp.com/discover?from=homepage&ui_context=discover_tags&loc=2267056"
+            }
+          }
+        },
+        "id": "c507"
+      },
+      {
+        "component": "Card",
+        "child": "c507",
+        "id": "c508"
+      },
+      {
+        "component": "Text",
+        "text": "Singapore",
+        "id": "c509"
+      },
+      {
+        "component": "Button",
+        "child": "c509",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://bandcamp.com/discover?from=homepage&ui_context=discover_tags&loc=1880251"
+            }
+          }
+        },
+        "id": "c510"
+      },
+      {
+        "component": "Card",
+        "child": "c510",
+        "id": "c511"
+      },
+      {
+        "component": "Text",
+        "text": "Buenos Aires",
+        "id": "c512"
+      },
+      {
+        "component": "Button",
+        "child": "c512",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://bandcamp.com/discover?from=homepage&ui_context=discover_tags&loc=3435907"
+            }
+          }
+        },
+        "id": "c513"
+      },
+      {
+        "component": "Card",
+        "child": "c513",
+        "id": "c514"
+      },
+      {
+        "component": "Text",
+        "text": "Barcelona",
+        "id": "c515"
+      },
+      {
+        "component": "Button",
+        "child": "c515",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://bandcamp.com/discover?from=homepage&ui_context=discover_tags&loc=3128760"
+            }
+          }
+        },
+        "id": "c516"
+      },
+      {
+        "component": "Card",
+        "child": "c516",
+        "id": "c517"
+      },
+      {
+        "component": "Text",
+        "text": "Vietnam",
+        "id": "c518"
+      },
+      {
+        "component": "Button",
+        "child": "c518",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://bandcamp.com/discover?from=homepage&ui_context=discover_tags&loc=1562822"
+            }
+          }
+        },
+        "id": "c519"
+      },
+      {
+        "component": "Card",
+        "child": "c519",
+        "id": "c520"
+      },
+      {
+        "component": "Text",
+        "text": "Mexico City",
+        "id": "c521"
+      },
+      {
+        "component": "Button",
+        "child": "c521",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://bandcamp.com/discover?from=homepage&ui_context=discover_tags&loc=3530597"
+            }
+          }
+        },
+        "id": "c522"
+      },
+      {
+        "component": "Card",
+        "child": "c522",
+        "id": "c523"
+      },
+      {
+        "component": "Text",
+        "text": "Lima",
+        "id": "c524"
+      },
+      {
+        "component": "Button",
+        "child": "c524",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://bandcamp.com/discover?from=homepage&ui_context=discover_tags&loc=3936452"
+            }
+          }
+        },
+        "id": "c525"
+      },
+      {
+        "component": "Card",
+        "child": "c525",
+        "id": "c526"
+      },
+      {
+        "component": "Text",
+        "text": "Egypt",
+        "id": "c527"
+      },
+      {
+        "component": "Button",
+        "child": "c527",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://bandcamp.com/discover?from=homepage&ui_context=discover_tags&loc=357994"
+            }
+          }
+        },
+        "id": "c528"
+      },
+      {
+        "component": "Card",
+        "child": "c528",
+        "id": "c529"
+      },
+      {
+        "component": "List",
+        "children": [
+          "c484",
+          "c487",
+          "c490",
+          "c493",
+          "c496",
+          "c499",
+          "c502",
+          "c505",
+          "c508",
+          "c511",
+          "c514",
+          "c517",
+          "c520",
+          "c523",
+          "c526",
+          "c529"
+        ],
+        "direction": "horizontal",
+        "align": "start",
+        "id": "c530"
+      },
+      {
+        "component": "Row",
+        "children": [
+          "c438",
+          "c481",
+          "c530"
+        ],
+        "justify": "start",
+        "align": "center",
+        "id": "c531"
+      },
+      {
+        "component": "Column",
+        "children": [
+          "c383",
+          "c531"
+        ],
+        "id": "c532"
+      },
+      {
+        "component": "Text",
+        "text": "**Discover merch**",
+        "id": "c533"
+      },
+      {
+        "component": "Column",
+        "children": [
+          "c533"
+        ],
+        "id": "c534"
+      },
+      {
+        "component": "Text",
+        "text": "Vinyl",
+        "id": "c535"
+      },
+      {
+        "component": "Button",
+        "child": "c535",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://bandcamp.com/discover/all/vinyl?from=homepage&ui_context=discover_categories"
+            }
+          }
+        },
+        "id": "c536"
+      },
+      {
+        "component": "Text",
+        "text": "CDs",
+        "id": "c537"
+      },
+      {
+        "component": "Button",
+        "child": "c537",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://bandcamp.com/discover/all/cd?from=homepage&ui_context=discover_categories"
+            }
+          }
+        },
+        "id": "c538"
+      },
+      {
+        "component": "Text",
+        "text": "Cassettes",
+        "id": "c539"
+      },
+      {
+        "component": "Button",
+        "child": "c539",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://bandcamp.com/discover/all/cassette?from=homepage&ui_context=discover_categories"
+            }
+          }
+        },
+        "id": "c540"
+      },
+      {
+        "component": "Text",
+        "text": "T-Shirts",
+        "id": "c541"
+      },
+      {
+        "component": "Button",
+        "child": "c541",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://bandcamp.com/discover/all/tshirt?from=homepage&ui_context=discover_categories"
+            }
+          }
+        },
+        "id": "c542"
+      },
+      {
+        "component": "List",
+        "children": [
+          "c536",
+          "c538",
+          "c540",
+          "c542"
+        ],
+        "direction": "horizontal",
+        "align": "start",
+        "id": "c543"
+      },
+      {
+        "component": "Column",
+        "children": [
+          "c534",
+          "c543"
+        ],
+        "id": "c544"
+      },
+      {
+        "component": "Text",
+        "text": "**Upcoming Listening Parties**",
+        "id": "c545"
+      },
+      {
+        "component": "Text",
+        "text": "Catch an artist\u2019s Listening Party to celebrate their latest release.",
+        "id": "c546"
+      },
+      {
+        "component": "Text",
+        "text": "View more events",
+        "id": "c547"
+      },
+      {
+        "component": "Button",
+        "child": "c547",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://bandcamp.com/live?from=homepage&ui_context=live_carousel"
+            }
+          }
+        },
+        "id": "c548"
+      },
+      {
+        "component": "Row",
+        "children": [
+          "c546",
+          "c548"
+        ],
+        "justify": "start",
+        "align": "center",
+        "id": "c549"
+      },
+      {
+        "component": "Column",
+        "children": [
+          "c545",
+          "c549"
+        ],
+        "id": "c550"
+      },
+      {
+        "component": "Image",
+        "url": "https://f4.bcbits.com/img/a1303385688_2.jpg",
+        "variant": "smallFeature",
+        "fit": "contain",
+        "id": "c551"
+      },
+      {
+        "component": "Text",
+        "text": "January 1, 2027 at 1:00 PM EST Meditations Listening Party by Ervald",
+        "id": "c552"
+      },
+      {
+        "component": "Button",
+        "child": "c552",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://ervald.bandcamp.com/merch/meditations-listening-party?from=homepage&ui_context=live_carousel"
+            }
+          }
+        },
+        "id": "c553"
+      },
+      {
+        "component": "Text",
+        "text": "Come join for a listening party on release day!",
+        "variant": "caption",
+        "id": "c554"
+      },
+      {
+        "component": "Text",
+        "text": "Free",
+        "variant": "caption",
+        "id": "c555"
+      },
+      {
+        "component": "Column",
+        "children": [
+          "c551",
+          "c553",
+          "c554",
+          "c555"
+        ],
+        "id": "c556"
+      },
+      {
+        "component": "Image",
+        "url": "https://f4.bcbits.com/img/a1266307863_2.jpg",
+        "variant": "smallFeature",
+        "fit": "contain",
+        "id": "c557"
+      },
+      {
+        "component": "Text",
+        "text": "January 5, 2027 at 7:00 PM GMT+0 Corydalis Listening Party by Anne-Marie Sanderson",
+        "id": "c558"
+      },
+      {
+        "component": "Button",
+        "child": "c558",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://annemariesanderson.bandcamp.com/merch/corydalis-listening-party?from=homepage&ui_context=live_carousel"
+            }
+          }
+        },
+        "id": "c559"
+      },
+      {
+        "component": "Text",
+        "text": "Join me, Anne-Marie Sanderson, for a free online listening party for my new album, Corydalis. Come along to listen to the album with me and chat about the making of it. I can't wait to share it with you! Live tour dates are also coming up - do check out my gig listings and see if I might be playing near you!",
+        "variant": "caption",
+        "id": "c560"
+      },
+      {
+        "component": "Text",
+        "text": "Free",
+        "variant": "caption",
+        "id": "c561"
+      },
+      {
+        "component": "Column",
+        "children": [
+          "c557",
+          "c559",
+          "c560",
+          "c561"
+        ],
+        "id": "c562"
+      },
+      {
+        "component": "Image",
+        "url": "https://f4.bcbits.com/img/a3190440692_2.jpg",
+        "variant": "smallFeature",
+        "fit": "contain",
+        "id": "c563"
+      },
+      {
+        "component": "Text",
+        "text": "January 6, 2027 at 7:00 PM EST The Black Fire Series: aphid \"narcose\" (ALRN180) Listening Party by Alrealon Musique",
+        "id": "c564"
+      },
+      {
+        "component": "Button",
+        "child": "c564",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://alrealonmusique.bandcamp.com/merch/the-black-fire-series-aphid-narcose-alrn180-listening-party?from=homepage&ui_context=live_carousel"
+            }
+          }
+        },
+        "id": "c565"
+      },
+      {
+        "component": "Text",
+        "text": "Please join us for the first \"The Black Fire Series\" event to listen to aphid's \"narcose\".",
+        "variant": "caption",
+        "id": "c566"
+      },
+      {
+        "component": "Text",
+        "text": "Free",
+        "variant": "caption",
+        "id": "c567"
+      },
+      {
+        "component": "Column",
+        "children": [
+          "c563",
+          "c565",
+          "c566",
+          "c567"
+        ],
+        "id": "c568"
+      },
+      {
+        "component": "Image",
+        "url": "https://f4.bcbits.com/img/a3406811086_2.jpg",
+        "variant": "smallFeature",
+        "fit": "contain",
+        "id": "c569"
+      },
+      {
+        "component": "Text",
+        "text": "January 7, 2027 at 10:00 PM GMT+1 Modern! Album Listening Party by Modulators",
+        "id": "c570"
+      },
+      {
+        "component": "Button",
+        "child": "c570",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://modulators.bandcamp.com/merch/modern-album-listening-party?from=homepage&ui_context=live_carousel"
+            }
+          }
+        },
+        "id": "c571"
+      },
+      {
+        "component": "Text",
+        "text": "Join us on January 7, 2027 for the world premiere of \"Modern,\" a previously unreleased full-length album by the Modulators, the precursor band to FEX, best known for creating The Most Mysterious Song on the Internet. Recorded in four sessions between summer 1981 and spring 1982, the album features 14 songs.",
+        "variant": "caption",
+        "id": "c572"
+      },
+      {
+        "component": "Text",
+        "text": "Free",
+        "variant": "caption",
+        "id": "c573"
+      },
+      {
+        "component": "Column",
+        "children": [
+          "c569",
+          "c571",
+          "c572",
+          "c573"
+        ],
+        "id": "c574"
+      },
+      {
+        "component": "Image",
+        "url": "https://f4.bcbits.com/img/a0090372449_2.jpg",
+        "variant": "smallFeature",
+        "fit": "contain",
+        "id": "c575"
+      },
+      {
+        "component": "Text",
+        "text": "January 8, 2027 at 7:00 PM GMT+1 Before The Strings Listening Party by Modern Obscure Music",
+        "id": "c576"
+      },
+      {
+        "component": "Button",
+        "child": "c576",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://modernobscuremusic.bandcamp.com/merch/before-the-strings-listening-party?from=homepage&ui_context=live_carousel"
+            }
+          }
+        },
+        "id": "c577"
+      },
+      {
+        "component": "Text",
+        "text": "Join us for a free listening party with Pedro Vian. The album will be offcially released on January 15, 2027.",
+        "variant": "caption",
+        "id": "c578"
+      },
+      {
+        "component": "Text",
+        "text": "Free",
+        "variant": "caption",
+        "id": "c579"
+      },
+      {
+        "component": "Column",
+        "children": [
+          "c575",
+          "c577",
+          "c578",
+          "c579"
+        ],
+        "id": "c580"
+      },
+      {
+        "component": "Image",
+        "url": "https://f4.bcbits.com/img/a1126911419_2.jpg",
+        "variant": "smallFeature",
+        "fit": "contain",
+        "id": "c581"
+      },
+      {
+        "component": "Text",
+        "text": "January 13, 2027 at 11:00 AM PST Join us for a listening party celebrating rites of spring by ellipses",
+        "id": "c582"
+      },
+      {
+        "component": "Button",
+        "child": "c582",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://ellipses-music.bandcamp.com/merch/join-us-for-a-listening-party-celebrating-rites-of-spring?from=homepage&ui_context=live_carousel"
+            }
+          }
+        },
+        "id": "c583"
+      },
+      {
+        "component": "Text",
+        "text": "Join us for a listening party of \u201crites of spring\u201d by ellipses. Built from field recordings, augmented by various forms of digital and analog processing, rites of spring returns to the nature-driven approach they had moved away from on recent releases. Artist ellipses and DER housefather Yann Novak will host the event.",
+        "variant": "caption",
+        "id": "c584"
+      },
+      {
+        "component": "Text",
+        "text": "Free",
+        "variant": "caption",
+        "id": "c585"
+      },
+      {
+        "component": "Column",
+        "children": [
+          "c581",
+          "c583",
+          "c584",
+          "c585"
+        ],
+        "id": "c586"
+      },
+      {
+        "component": "Image",
+        "url": "https://f4.bcbits.com/img/a2051245070_2.jpg",
+        "variant": "smallFeature",
+        "fit": "contain",
+        "id": "c587"
+      },
+      {
+        "component": "Text",
+        "text": "January 16, 2027 at 10:00 PM GMT+2 PIANIKA - Lune (Deluxe) + Vinyl Celebration Listening Party by Stereofox Records",
+        "id": "c588"
+      },
+      {
+        "component": "Button",
+        "child": "c588",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://wearestereofox.bandcamp.com/merch/pianika-lune-deluxe-vinyl-celebration-listening-party?from=homepage&ui_context=live_carousel"
+            }
+          }
+        },
+        "id": "c589"
+      },
+      {
+        "component": "Text",
+        "text": "A glorious day for everyone who loves dwelling in the space of ambient / chill house. New Zealand-based producer and classically trained musician PIANIKA invites us back into her tranquil sonic universe with Lune (Deluxe Edition), bringing together her original Lune EP and its dreamy Ambient Reworks in one extended collection. Alongside the digital edition comes a special vinyl release, uniting both chapters of the project for the first time on vinyl. We're celebrating all of that together with PIANIKA in a cool live listening experience. Come join :)",
+        "variant": "caption",
+        "id": "c590"
+      },
+      {
+        "component": "Text",
+        "text": "Free",
+        "variant": "caption",
+        "id": "c591"
+      },
+      {
+        "component": "Column",
+        "children": [
+          "c587",
+          "c589",
+          "c590",
+          "c591"
+        ],
+        "id": "c592"
+      },
+      {
+        "component": "Image",
+        "url": "https://f4.bcbits.com/img/a4099921103_2.jpg",
+        "variant": "smallFeature",
+        "fit": "contain",
+        "id": "c593"
+      },
+      {
+        "component": "Text",
+        "text": "January 19, 2027 at 9:00 PM GMT+1 Arandel \u2013 Cosmogonies du Silence | Bandcamp Listening Party by Arandel",
+        "id": "c594"
+      },
+      {
+        "component": "Button",
+        "child": "c594",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://arandel.bandcamp.com/merch/arandel-cosmogonies-du-silence-bandcamp-listening-party?from=homepage&ui_context=live_carousel"
+            }
+          }
+        },
+        "id": "c595"
+      },
+      {
+        "component": "Text",
+        "text": "Join us on January 19 at 9 PM (Paris time) for an exclusive listening party of Arandel\u2019s new album Cosmogonies du Silence, ahead of its release on InFin\u00e9 on January 22, 2027. French composer and producer Arandel extends the dream that has haunted electronic music since its occult inception. Traversed by spectral Baroque motifs, whispers, analogue machines and the ghosts of the dance floor, Cosmogonies du Silence brings together guest vocalists Ben Shemie (Suuns), Meryem Aboulouafa, Douglas Dare and F\u00e9lix Maritaud. Arandel will be joining us live in the Bandcamp chat to share insights into the album, answer your questions and connect with everyone listening. Come listen with us, meet the artist and discover the album together before its official release!",
+        "variant": "caption",
+        "id": "c596"
+      },
+      {
+        "component": "Text",
+        "text": "Free",
+        "variant": "caption",
+        "id": "c597"
+      },
+      {
+        "component": "Column",
+        "children": [
+          "c593",
+          "c595",
+          "c596",
+          "c597"
+        ],
+        "id": "c598"
+      },
+      {
+        "component": "Image",
+        "url": "https://f4.bcbits.com/img/a1670545684_2.jpg",
+        "variant": "smallFeature",
+        "fit": "contain",
+        "id": "c599"
+      },
+      {
+        "component": "Text",
+        "text": "January 20, 2027 at 2:00 PM EST Liturgies Of Erosion And Return Listening Party by Past Inside the Present",
+        "id": "c600"
+      },
+      {
+        "component": "Button",
+        "child": "c600",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://pitp.bandcamp.com/merch/liturgies-of-erosion-and-return-listening-party?from=homepage&ui_context=live_carousel"
+            }
+          }
+        },
+        "id": "c601"
+      },
+      {
+        "component": "Text",
+        "text": "Liturgies Of Erosion And Return is Kenneth James Gibson\u2019s eighth album released under his given name, and his first solo release for Past Inside the Present. Bring on 2027!",
+        "variant": "caption",
+        "id": "c602"
+      },
+      {
+        "component": "Text",
+        "text": "Free",
+        "variant": "caption",
+        "id": "c603"
+      },
+      {
+        "component": "Column",
+        "children": [
+          "c599",
+          "c601",
+          "c602",
+          "c603"
+        ],
+        "id": "c604"
+      },
+      {
+        "component": "Image",
+        "url": "https://f4.bcbits.com/img/a1223558457_2.jpg",
+        "variant": "smallFeature",
+        "fit": "contain",
+        "id": "c605"
+      },
+      {
+        "component": "Text",
+        "text": "January 27, 2027 at 8:00 PM GMT+1 Care Wa Doko? Listening Party by Aili & Orson",
+        "id": "c606"
+      },
+      {
+        "component": "Button",
+        "child": "c606",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://aili-orson.bandcamp.com/merch/care-wa-doko-listening-party?from=homepage&ui_context=live_carousel"
+            }
+          }
+        },
+        "id": "c607"
+      },
+      {
+        "component": "Text",
+        "text": "Fancy being two days ahead of the rest of the world? Join Aili & Orson for an early listen of new album Care Wa Doko?. The band will be hanging out in the chat, so it's basically a listening party with the artists included. Very exclusive. Very little dress code.",
+        "variant": "caption",
+        "id": "c608"
+      },
+      {
+        "component": "Text",
+        "text": "Free",
+        "variant": "caption",
+        "id": "c609"
+      },
+      {
+        "component": "Column",
+        "children": [
+          "c605",
+          "c607",
+          "c608",
+          "c609"
+        ],
+        "id": "c610"
+      },
+      {
+        "component": "List",
+        "children": [
+          "c556",
+          "c562",
+          "c568",
+          "c574",
+          "c580",
+          "c586",
+          "c592",
+          "c598",
+          "c604",
+          "c610"
+        ],
+        "direction": "horizontal",
+        "align": "start",
+        "id": "c611"
+      },
+      {
+        "component": "Column",
+        "children": [
+          "c550",
+          "c611"
+        ],
+        "id": "c612"
+      },
+      {
+        "component": "Column",
+        "children": [
+          "c38",
+          "c85",
+          "c105",
+          "c174",
+          "c226",
+          "c278",
+          "c377",
+          "c532",
+          "c544",
+          "c612"
+        ],
+        "id": "c613"
+      },
+      {
+        "component": "Divider",
+        "id": "c614"
+      },
+      {
+        "component": "Text",
+        "text": "**Player**",
+        "id": "c615"
+      },
+      {
+        "component": "Column",
+        "children": [
+          "c615"
+        ],
+        "id": "c616"
+      },
+      {
+        "component": "Column",
+        "children": [
+          "c616"
+        ],
+        "id": "c617"
+      },
+      {
+        "component": "Divider",
+        "id": "c618"
+      },
+      {
+        "component": "Text",
+        "text": "**Bandcamp Daily your guide to the world of Bandcamp**",
+        "id": "c619"
+      },
+      {
+        "component": "Text",
+        "text": "The Best Latin Music of 2026",
+        "id": "c620"
+      },
+      {
+        "component": "Button",
+        "child": "c620",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://daily.bandcamp.com/best-of-2026/the-best-latin-music-of-2026?from=footer&ui_context=editorial_recommendations"
+            }
+          }
+        },
+        "id": "c621"
+      },
+      {
+        "component": "Text",
+        "text": "Prog Is a State of Mind #5",
+        "id": "c622"
+      },
+      {
+        "component": "Button",
+        "child": "c622",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://daily.bandcamp.com/best-of-2026/prog-is-a-state-of-mind-5?from=footer&ui_context=editorial_recommendations"
+            }
+          }
+        },
+        "id": "c623"
+      },
+      {
+        "component": "Text",
+        "text": "The Best Electronic Music of 2026",
+        "id": "c624"
+      },
+      {
+        "component": "Button",
+        "child": "c624",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://daily.bandcamp.com/best-of-2026/the-best-electronic-music-of-2026?from=footer&ui_context=editorial_recommendations"
+            }
+          }
+        },
+        "id": "c625"
+      },
+      {
+        "component": "List",
+        "children": [
+          "c621",
+          "c623",
+          "c625"
+        ],
+        "direction": "horizontal",
+        "align": "start",
+        "id": "c626"
+      },
+      {
+        "component": "Text",
+        "text": "**On Bandcamp Radio**",
+        "id": "c627"
+      },
+      {
+        "component": "Image",
+        "url": "https://f4.bcbits.com/img/0048961522_33.jpg",
+        "variant": "smallFeature",
+        "fit": "contain",
+        "id": "c628"
+      },
+      {
+        "component": "Text",
+        "text": "Assumption's Giorgio Trombino joins a jam-packed Best of 2026 edition of the Metal Show.",
+        "id": "c629"
+      },
+      {
+        "component": "Button",
+        "child": "c629",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://bandcamp.com/radio?show=1028&play=1&from=footer&ui_context=editorial_recommendations"
+            }
+          }
+        },
+        "id": "c630"
+      },
+      {
+        "component": "Text",
+        "text": "Listen now",
+        "id": "c631"
+      },
+      {
+        "component": "Button",
+        "child": "c631",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://bandcamp.com/radio?show=1028&play=1&from=footer&ui_context=editorial_recommendations"
+            }
+          }
+        },
+        "id": "c632"
+      },
+      {
+        "component": "Row",
+        "children": [
+          "c628",
+          "c630",
+          "c632"
+        ],
+        "justify": "start",
+        "align": "center",
+        "id": "c633"
+      },
+      {
+        "component": "Row",
+        "children": [
+          "c619",
+          "c626",
+          "c627",
+          "c633"
+        ],
+        "justify": "start",
+        "align": "center",
+        "id": "c634"
+      },
+      {
+        "component": "Text",
+        "text": "About",
+        "id": "c635"
+      },
+      {
+        "component": "Button",
+        "child": "c635",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://bandcamp.com/about?from=footer"
+            }
+          }
+        },
+        "id": "c636"
+      },
+      {
+        "component": "Text",
+        "text": "Buttons/Logos",
+        "id": "c637"
+      },
+      {
+        "component": "Button",
+        "child": "c637",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://bandcamp.com/buttons?from=footer"
+            }
+          }
+        },
+        "id": "c638"
+      },
+      {
+        "component": "Text",
+        "text": "Bandcamp Daily",
+        "id": "c639"
+      },
+      {
+        "component": "Button",
+        "child": "c639",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://daily.bandcamp.com/?from=footer"
+            }
+          }
+        },
+        "id": "c640"
+      },
+      {
+        "component": "Text",
+        "text": "Gift Cards",
+        "id": "c641"
+      },
+      {
+        "component": "Button",
+        "child": "c641",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://bandcamp.com/gift_cards?from=footer"
+            }
+          }
+        },
+        "id": "c642"
+      },
+      {
+        "component": "Text",
+        "text": "Bandcamp Merch",
+        "id": "c643"
+      },
+      {
+        "component": "Button",
+        "child": "c643",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://store.bandcamp.com/?from=footer"
+            }
+          }
+        },
+        "id": "c644"
+      },
+      {
+        "component": "Text",
+        "text": "Help",
+        "id": "c645"
+      },
+      {
+        "component": "Button",
+        "child": "c645",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://get.bandcamp.help/?from=footer"
+            }
+          }
+        },
+        "id": "c646"
+      },
+      {
+        "component": "Text",
+        "text": "Jobs",
+        "id": "c647"
+      },
+      {
+        "component": "Button",
+        "child": "c647",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://bandcamp.com/jobs?from=footer"
+            }
+          }
+        },
+        "id": "c648"
+      },
+      {
+        "component": "Text",
+        "text": "Press",
+        "id": "c649"
+      },
+      {
+        "component": "Button",
+        "child": "c649",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://bandcamp.com/about?from=footer#press"
+            }
+          }
+        },
+        "id": "c650"
+      },
+      {
+        "component": "List",
+        "children": [
+          "c636",
+          "c638",
+          "c640",
+          "c642",
+          "c644",
+          "c646",
+          "c648",
+          "c650"
+        ],
+        "id": "c651"
+      },
+      {
+        "component": "Text",
+        "text": "Bluesky",
+        "id": "c652"
+      },
+      {
+        "component": "Button",
+        "child": "c652",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://bsky.app/profile/bandcamp.com"
+            }
+          }
+        },
+        "id": "c653"
+      },
+      {
+        "component": "Text",
+        "text": "Facebook",
+        "id": "c654"
+      },
+      {
+        "component": "Button",
+        "child": "c654",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://www.facebook.com/Bandcamp"
+            }
+          }
+        },
+        "id": "c655"
+      },
+      {
+        "component": "Text",
+        "text": "Instagram",
+        "id": "c656"
+      },
+      {
+        "component": "Button",
+        "child": "c656",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://www.instagram.com/bandcamp"
+            }
+          }
+        },
+        "id": "c657"
+      },
+      {
+        "component": "Text",
+        "text": "TikTok",
+        "id": "c658"
+      },
+      {
+        "component": "Button",
+        "child": "c658",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://www.tiktok.com/@bandcamp"
+            }
+          }
+        },
+        "id": "c659"
+      },
+      {
+        "component": "List",
+        "children": [
+          "c653",
+          "c655",
+          "c657",
+          "c659"
+        ],
+        "id": "c660"
+      },
+      {
+        "component": "Text",
+        "text": "Acceptable Use & Moderation Policy",
+        "id": "c661"
+      },
+      {
+        "component": "Button",
+        "child": "c661",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://get.bandcamp.help/articles/15263124-bandcamp-s-acceptable-use-and-moderation-policy?from=footer"
+            }
+          }
+        },
+        "id": "c662"
+      },
+      {
+        "component": "Text",
+        "text": "Fair Trade Music Policy",
+        "id": "c663"
+      },
+      {
+        "component": "Button",
+        "child": "c663",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://bandcamp.com/fair_trade_music_policy?from=footer"
+            }
+          }
+        },
+        "id": "c664"
+      },
+      {
+        "component": "Text",
+        "text": "Copyright",
+        "id": "c665"
+      },
+      {
+        "component": "Button",
+        "child": "c665",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://bandcamp.com/copyright?from=footer"
+            }
+          }
+        },
+        "id": "c666"
+      },
+      {
+        "component": "Text",
+        "text": "Privacy",
+        "id": "c667"
+      },
+      {
+        "component": "Button",
+        "child": "c667",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://bandcamp.com/privacy?from=footer"
+            }
+          }
+        },
+        "id": "c668"
+      },
+      {
+        "component": "Text",
+        "text": "Terms of Use",
+        "id": "c669"
+      },
+      {
+        "component": "Button",
+        "child": "c669",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://bandcamp.com/terms_of_use?from=footer"
+            }
+          }
+        },
+        "id": "c670"
+      },
+      {
+        "component": "List",
+        "children": [
+          "c662",
+          "c664",
+          "c666",
+          "c668",
+          "c670"
+        ],
+        "id": "c671"
+      },
+      {
+        "component": "Text",
+        "text": "Cookie Settings",
+        "id": "c672"
+      },
+      {
+        "component": "Button",
+        "child": "c672",
+        "action": {
+          "event": {
+            "name": "activate",
+            "context": {
+              "label": "Cookie Settings"
+            }
+          }
+        },
+        "id": "c673"
+      },
+      {
+        "component": "Row",
+        "children": [
+          "c651",
+          "c660",
+          "c671",
+          "c673"
+        ],
+        "justify": "start",
+        "align": "center",
+        "id": "c674"
+      },
+      {
+        "component": "Text",
+        "text": "Bandcamp for Artists",
+        "id": "c675"
+      },
+      {
+        "component": "Button",
+        "child": "c675",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://bandcamp.com/artists?from=footer"
+            }
+          }
+        },
+        "id": "c676"
+      },
+      {
+        "component": "Text",
+        "text": "Bandcamp for Fans",
+        "id": "c677"
+      },
+      {
+        "component": "Button",
+        "child": "c677",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://bandcamp.com/fans?from=footer"
+            }
+          }
+        },
+        "id": "c678"
+      },
+      {
+        "component": "Text",
+        "text": "Bandcamp for Labels",
+        "id": "c679"
+      },
+      {
+        "component": "Button",
+        "child": "c679",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://bandcamp.com/labels?from=footer"
+            }
+          }
+        },
+        "id": "c680"
+      },
+      {
+        "component": "List",
+        "children": [
+          "c676",
+          "c678",
+          "c680"
+        ],
+        "id": "c681"
+      },
+      {
+        "component": "Text",
+        "text": "Apps:",
+        "id": "c682"
+      },
+      {
+        "component": "Text",
+        "text": "Android",
+        "id": "c683"
+      },
+      {
+        "component": "Button",
+        "child": "c683",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://play.google.com/store/apps/details?id=com.bandcamp.android"
+            }
+          }
+        },
+        "id": "c684"
+      },
+      {
+        "component": "Text",
+        "text": "iOS",
+        "id": "c685"
+      },
+      {
+        "component": "Button",
+        "child": "c685",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://itunes.apple.com/us/app/bandcamp/id706408639?mt=8"
+            }
+          }
+        },
+        "id": "c686"
+      },
+      {
+        "component": "Row",
+        "children": [
+          "c684",
+          "c686"
+        ],
+        "justify": "start",
+        "align": "center",
+        "id": "c687"
+      },
+      {
+        "component": "Row",
+        "children": [
+          "c682",
+          "c687"
+        ],
+        "justify": "start",
+        "align": "center",
+        "id": "c688"
+      },
+      {
+        "component": "Text",
+        "text": "Language: English",
+        "id": "c689"
+      },
+      {
+        "component": "Button",
+        "child": "c689",
+        "action": {
+          "event": {
+            "name": "activate",
+            "context": {
+              "label": "Language: English"
+            }
+          }
+        },
+        "id": "c690"
+      },
+      {
+        "component": "Row",
+        "children": [
+          "c674",
+          "c681",
+          "c688",
+          "c690"
+        ],
+        "justify": "start",
+        "align": "center",
+        "id": "c691"
+      },
+      {
+        "component": "Text",
+        "text": "Bandcamp home",
+        "id": "c692"
+      },
+      {
+        "component": "Button",
+        "child": "c692",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://bandcamp.com/?from=footer&ui_context=logo"
+            }
+          }
+        },
+        "id": "c693"
+      },
+      {
+        "component": "Column",
+        "children": [
+          "c634",
+          "c691",
+          "c693"
+        ],
+        "id": "c694"
+      },
+      {
+        "component": "Divider",
+        "id": "c695"
+      },
+      {
+        "id": "root",
+        "component": "Column",
+        "children": [
+          "c2",
+          "c36",
+          "c614",
+          "c613",
+          "c618",
+          "c617",
+          "c695",
+          "c694"
+        ]
+      }
+    ],
+    "dataModel": {
+      "page": {
+        "url": "https://bandcamp.com/",
+        "title": "Bandcamp"
+      },
+      "fields": {
+        "field1": "",
+        "field2": ""
+      }
+    }
+  }
+}

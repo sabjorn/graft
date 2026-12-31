@@ -1,0 +1,44 @@
+repos:
+  - repo: https://github.com/pre-commit/pre-commit-hooks
+    rev: v5.0.0
+    hooks:
+      - id: trailing-whitespace
+      - id: end-of-file-fixer
+      - id: check-yaml
+      - id: check-added-large-files
+      - id: check-merge-conflict
+
+  - repo: local
+    hooks:
+      - id: cargo-fmt
+        name: cargo fmt
+        entry: cargo fmt --all -- --check
+        language: system
+        types: [rust]
+        pass_filenames: false
+
+      - id: cargo-clippy
+        name: cargo clippy
+        entry: cargo clippy --workspace --all-targets -- -D warnings
+        language: system
+        types: [rust]
+        pass_filenames: false
+
+      # The renderer and extractor are wasm32-gated, so a host-only clippy run never
+      # type-checks them.
+      - id: cargo-check-wasm
+        name: cargo check (wasm32)
+        entry: cargo check --workspace --target wasm32-unknown-unknown
+        language: system
+        types: [rust]
+        pass_filenames: false
+
+      # H25: WebMCP is flag-gated and has moved before. Keeping every reference to it in one
+      # file is what makes the next spec change a single-file edit, so it is enforced rather
+      # than left as a convention.
+      - id: webmcp-in-one-file
+        name: WebMCP stays in webmcp.rs
+        entry: scripts/check-webmcp-boundary.sh
+        language: system
+        types: [rust]
+        pass_filenames: false

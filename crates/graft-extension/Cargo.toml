@@ -1,0 +1,60 @@
+# wasm-pack 0.9.1 cannot resolve workspace inheritance for `license`/`repository`/
+# `description`, so those three are spelled out here rather than inherited.
+[package]
+name = "graft-extension"
+version = "0.1.0"
+edition.workspace = true
+license = "MIT"
+repository = "https://github.com/sabjorn/graft"
+rust-version.workspace = true
+description = "Graft browser extension: re-skins any website using A2UI."
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[lints]
+workspace = true
+
+[dependencies]
+graft-core = { path = "../graft-core" }
+graft-dom = { path = "../graft-dom" }
+
+[target.'cfg(target_arch = "wasm32")'.dependencies]
+console_error_panic_hook = "0.1"
+wasm-bindgen = "0.2"
+# Pinned to match a2ui-leptos 0.5.2, which itself depends on `leptos =0.8.23`.
+leptos = { version = "=0.8.23", default-features = false, features = ["csr"] }
+a2ui-catalog-basic = "0.5.2"
+a2ui-leptos = "0.5.2"
+a2ui-runtime = "0.5.2"
+idb = { version = "0.6", features = ["futures"] }
+js-sys = "0.3"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+serde-wasm-bindgen = "0.6"
+wasm-bindgen-futures = "0.4"
+
+[target.'cfg(target_arch = "wasm32")'.dependencies.web-sys]
+version = "0.3"
+features = [
+    "console",
+    "CssStyleDeclaration",
+    "Document",
+    "DomTokenList",
+    "Element",
+    "HtmlElement",
+    "HtmlHeadElement",
+    "Location",
+    "Blob",
+    "BlobPropertyBag",
+    "File",
+    "FileList",
+    "HtmlAnchorElement",
+    "HtmlInputElement",
+    "MouseEvent",
+    "Url",
+    "EventTarget",
+    "Node",
+    "NodeList",
+    "Window",
+]

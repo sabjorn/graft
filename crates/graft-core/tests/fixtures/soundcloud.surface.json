@@ -1,0 +1,2005 @@
+{
+  "version": "1.0",
+  "createSurface": {
+    "surfaceId": "graft",
+    "catalogId": "https://a2ui.org/specification/v1_0/catalogs/basic/catalog.json",
+    "components": [
+      {
+        "component": "Text",
+        "text": "SoundCloud",
+        "id": "c1"
+      },
+      {
+        "component": "Button",
+        "child": "c1",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "/"
+            }
+          }
+        },
+        "id": "c2"
+      },
+      {
+        "component": "Text",
+        "text": "Home",
+        "id": "c3"
+      },
+      {
+        "component": "Button",
+        "child": "c3",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "/discover"
+            }
+          }
+        },
+        "id": "c4"
+      },
+      {
+        "component": "Text",
+        "text": "Feed",
+        "id": "c5"
+      },
+      {
+        "component": "Button",
+        "child": "c5",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "/feed"
+            }
+          }
+        },
+        "id": "c6"
+      },
+      {
+        "component": "Text",
+        "text": "Library",
+        "id": "c7"
+      },
+      {
+        "component": "Button",
+        "child": "c7",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "/you/library"
+            }
+          }
+        },
+        "id": "c8"
+      },
+      {
+        "component": "List",
+        "children": [
+          "c4",
+          "c6",
+          "c8"
+        ],
+        "direction": "horizontal",
+        "align": "start",
+        "id": "c9"
+      },
+      {
+        "component": "Row",
+        "children": [
+          "c9"
+        ],
+        "justify": "start",
+        "align": "center",
+        "id": "c10"
+      },
+      {
+        "value": {
+          "@path": "/fields/q"
+        },
+        "component": "TextField",
+        "label": "Search",
+        "id": "c11"
+      },
+      {
+        "component": "Text",
+        "text": "Search",
+        "id": "c12"
+      },
+      {
+        "component": "Button",
+        "child": "c12",
+        "action": {
+          "event": {
+            "name": "activate",
+            "context": {
+              "label": "Search"
+            }
+          }
+        },
+        "id": "c13"
+      },
+      {
+        "component": "Column",
+        "children": [
+          "c11",
+          "c13"
+        ],
+        "id": "c14"
+      },
+      {
+        "component": "Text",
+        "text": "Sign in",
+        "id": "c15"
+      },
+      {
+        "component": "Button",
+        "child": "c15",
+        "action": {
+          "event": {
+            "name": "activate",
+            "context": {
+              "label": "Sign in"
+            }
+          }
+        },
+        "id": "c16"
+      },
+      {
+        "component": "Text",
+        "text": "Create account",
+        "id": "c17"
+      },
+      {
+        "component": "Button",
+        "child": "c17",
+        "action": {
+          "event": {
+            "name": "activate",
+            "context": {
+              "label": "Create account"
+            }
+          }
+        },
+        "id": "c18"
+      },
+      {
+        "component": "Text",
+        "text": "Upload",
+        "id": "c19"
+      },
+      {
+        "component": "Button",
+        "child": "c19",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "/upload"
+            }
+          }
+        },
+        "id": "c20"
+      },
+      {
+        "component": "Text",
+        "text": "Settings and more",
+        "id": "c21"
+      },
+      {
+        "component": "Button",
+        "child": "c21",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": ""
+            }
+          }
+        },
+        "id": "c22"
+      },
+      {
+        "component": "Row",
+        "children": [
+          "c16",
+          "c18",
+          "c20",
+          "c22"
+        ],
+        "justify": "start",
+        "align": "center",
+        "id": "c23"
+      },
+      {
+        "component": "Row",
+        "children": [
+          "c2",
+          "c10",
+          "c14",
+          "c23"
+        ],
+        "justify": "start",
+        "align": "center",
+        "id": "c24"
+      },
+      {
+        "component": "Column",
+        "children": [
+          "c24"
+        ],
+        "id": "c25"
+      },
+      {
+        "component": "Image",
+        "url": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgZmlsbD0ibm9uZSI+PHBhdGggZmlsbD0iIzZDMTJEMiIgZD0ibTguMzgzIDItNiAxMmg1LjM4bC0xLjg4IDguNzc2TDIzLjYzMSA3aC02Ljg2NGwzLTVIOC4zODNaIi8+PC9zdmc+",
+        "variant": "icon",
+        "fit": "contain",
+        "id": "c26"
+      },
+      {
+        "component": "Text",
+        "text": "Now available:",
+        "id": "c27"
+      },
+      {
+        "component": "Text",
+        "text": "Learn More",
+        "id": "c28"
+      },
+      {
+        "component": "Button",
+        "child": "c28",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://checkout.soundcloud.com/artist?ref=t375#planPicker"
+            }
+          }
+        },
+        "id": "c29"
+      },
+      {
+        "component": "Row",
+        "children": [
+          "c27",
+          "c29"
+        ],
+        "justify": "start",
+        "align": "center",
+        "id": "c30"
+      },
+      {
+        "component": "Row",
+        "children": [
+          "c26",
+          "c30"
+        ],
+        "justify": "start",
+        "align": "center",
+        "id": "c31"
+      },
+      {
+        "component": "Divider",
+        "id": "c32"
+      },
+      {
+        "component": "Text",
+        "text": "**Discover Tracks and Playlists**",
+        "id": "c33"
+      },
+      {
+        "component": "Text",
+        "text": "**Artists to watch out for**",
+        "id": "c34"
+      },
+      {
+        "component": "Text",
+        "text": "Buzzing Mexico",
+        "id": "c35"
+      },
+      {
+        "component": "Button",
+        "child": "c35",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "/buzzing-playlists/sets/buzzing-mexico"
+            }
+          }
+        },
+        "id": "c36"
+      },
+      {
+        "component": "Text",
+        "text": "New!",
+        "id": "c37"
+      },
+      {
+        "component": "Button",
+        "child": "c37",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "/buzzing-playlists"
+            }
+          }
+        },
+        "id": "c38"
+      },
+      {
+        "component": "Column",
+        "children": [
+          "c36",
+          "c38"
+        ],
+        "id": "c39"
+      },
+      {
+        "component": "Text",
+        "text": "Buzzing Electronic",
+        "id": "c40"
+      },
+      {
+        "component": "Button",
+        "child": "c40",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "/buzzing-playlists/sets/buzzing-electronic"
+            }
+          }
+        },
+        "id": "c41"
+      },
+      {
+        "component": "Text",
+        "text": "New!",
+        "id": "c42"
+      },
+      {
+        "component": "Button",
+        "child": "c42",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "/buzzing-playlists"
+            }
+          }
+        },
+        "id": "c43"
+      },
+      {
+        "component": "Column",
+        "children": [
+          "c41",
+          "c43"
+        ],
+        "id": "c44"
+      },
+      {
+        "component": "Text",
+        "text": "Buzzing Hip Hop & Rap",
+        "id": "c45"
+      },
+      {
+        "component": "Button",
+        "child": "c45",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "/buzzing-playlists/sets/buzzing-hip-hop"
+            }
+          }
+        },
+        "id": "c46"
+      },
+      {
+        "component": "Text",
+        "text": "New!",
+        "id": "c47"
+      },
+      {
+        "component": "Button",
+        "child": "c47",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "/buzzing-playlists"
+            }
+          }
+        },
+        "id": "c48"
+      },
+      {
+        "component": "Column",
+        "children": [
+          "c46",
+          "c48"
+        ],
+        "id": "c49"
+      },
+      {
+        "component": "Text",
+        "text": "Buzzing Pop",
+        "id": "c50"
+      },
+      {
+        "component": "Button",
+        "child": "c50",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "/buzzing-playlists/sets/buzzing-pop"
+            }
+          }
+        },
+        "id": "c51"
+      },
+      {
+        "component": "Text",
+        "text": "New!",
+        "id": "c52"
+      },
+      {
+        "component": "Button",
+        "child": "c52",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "/buzzing-playlists"
+            }
+          }
+        },
+        "id": "c53"
+      },
+      {
+        "component": "Column",
+        "children": [
+          "c51",
+          "c53"
+        ],
+        "id": "c54"
+      },
+      {
+        "component": "Text",
+        "text": "Buzzing R&B",
+        "id": "c55"
+      },
+      {
+        "component": "Button",
+        "child": "c55",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "/buzzing-playlists/sets/buzzing-r-b"
+            }
+          }
+        },
+        "id": "c56"
+      },
+      {
+        "component": "Text",
+        "text": "New!",
+        "id": "c57"
+      },
+      {
+        "component": "Button",
+        "child": "c57",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "/buzzing-playlists"
+            }
+          }
+        },
+        "id": "c58"
+      },
+      {
+        "component": "Column",
+        "children": [
+          "c56",
+          "c58"
+        ],
+        "id": "c59"
+      },
+      {
+        "component": "List",
+        "children": [
+          "c39",
+          "c44",
+          "c49",
+          "c54",
+          "c59"
+        ],
+        "direction": "horizontal",
+        "align": "start",
+        "id": "c60"
+      },
+      {
+        "component": "Text",
+        "text": "**Curated by SoundCloud**",
+        "id": "c61"
+      },
+      {
+        "component": "Text",
+        "text": "Emerging Indie: Dreams",
+        "id": "c62"
+      },
+      {
+        "component": "Button",
+        "child": "c62",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "/soundcloud-scenes/sets/dreams-emerging-indie"
+            }
+          }
+        },
+        "id": "c63"
+      },
+      {
+        "component": "Text",
+        "text": "Scenes: Indie",
+        "id": "c64"
+      },
+      {
+        "component": "Button",
+        "child": "c64",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "/soundcloud-scenes"
+            }
+          }
+        },
+        "id": "c65"
+      },
+      {
+        "component": "Column",
+        "children": [
+          "c63",
+          "c65"
+        ],
+        "id": "c66"
+      },
+      {
+        "component": "Text",
+        "text": "New Techno Now: Techno",
+        "id": "c67"
+      },
+      {
+        "component": "Button",
+        "child": "c67",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "/soundcloud-mainroom/sets/techno-new-techno-now"
+            }
+          }
+        },
+        "id": "c68"
+      },
+      {
+        "component": "Text",
+        "text": "Main Room: Dance",
+        "id": "c69"
+      },
+      {
+        "component": "Button",
+        "child": "c69",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "/soundcloud-mainroom"
+            }
+          }
+        },
+        "id": "c70"
+      },
+      {
+        "component": "Column",
+        "children": [
+          "c68",
+          "c70"
+        ],
+        "id": "c71"
+      },
+      {
+        "component": "Text",
+        "text": "New Plugg Music: Plugg",
+        "id": "c72"
+      },
+      {
+        "component": "Button",
+        "child": "c72",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "/hustleraphiphop/sets/new-plugg-music-plugg"
+            }
+          }
+        },
+        "id": "c73"
+      },
+      {
+        "component": "Text",
+        "text": "Hustle: Rap & Hip-Hop \u2611\ufe0f",
+        "id": "c74"
+      },
+      {
+        "component": "Button",
+        "child": "c74",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "/hustleraphiphop"
+            }
+          }
+        },
+        "id": "c75"
+      },
+      {
+        "component": "Column",
+        "children": [
+          "c73",
+          "c75"
+        ],
+        "id": "c76"
+      },
+      {
+        "component": "Text",
+        "text": "Tomorrow's Rap Hits: The Lookout",
+        "id": "c77"
+      },
+      {
+        "component": "Button",
+        "child": "c77",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "/soundcloud-hustle/sets/the-lookout-tomorrows-rap-hits"
+            }
+          }
+        },
+        "id": "c78"
+      },
+      {
+        "component": "Text",
+        "text": "Hustle: Rap & Hip-Hop",
+        "id": "c79"
+      },
+      {
+        "component": "Button",
+        "child": "c79",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "/soundcloud-hustle"
+            }
+          }
+        },
+        "id": "c80"
+      },
+      {
+        "component": "Column",
+        "children": [
+          "c78",
+          "c80"
+        ],
+        "id": "c81"
+      },
+      {
+        "component": "Text",
+        "text": "New African Pop: Giants",
+        "id": "c82"
+      },
+      {
+        "component": "Button",
+        "child": "c82",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "/soundcloud-vibrations/sets/giants-new-african-pop"
+            }
+          }
+        },
+        "id": "c83"
+      },
+      {
+        "component": "Text",
+        "text": "Vibrations: Global Rhythm",
+        "id": "c84"
+      },
+      {
+        "component": "Button",
+        "child": "c84",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "/soundcloud-vibrations"
+            }
+          }
+        },
+        "id": "c85"
+      },
+      {
+        "component": "Column",
+        "children": [
+          "c83",
+          "c85"
+        ],
+        "id": "c86"
+      },
+      {
+        "component": "List",
+        "children": [
+          "c66",
+          "c71",
+          "c76",
+          "c81",
+          "c86"
+        ],
+        "direction": "horizontal",
+        "align": "start",
+        "id": "c87"
+      },
+      {
+        "component": "Text",
+        "text": "**NYE Party Essentials**",
+        "id": "c88"
+      },
+      {
+        "component": "Text",
+        "text": "Club Party Bangers 2026",
+        "id": "c89"
+      },
+      {
+        "component": "Button",
+        "child": "c89",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "/soundcloud-stories/sets/club-party-bangers-2026"
+            }
+          }
+        },
+        "id": "c90"
+      },
+      {
+        "component": "Text",
+        "text": "SoundCloud Stories",
+        "id": "c91"
+      },
+      {
+        "component": "Button",
+        "child": "c91",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "/soundcloud-stories"
+            }
+          }
+        },
+        "id": "c92"
+      },
+      {
+        "component": "Column",
+        "children": [
+          "c90",
+          "c92"
+        ],
+        "id": "c93"
+      },
+      {
+        "component": "Text",
+        "text": "Pop Party Bangers",
+        "id": "c94"
+      },
+      {
+        "component": "Button",
+        "child": "c94",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "/soundcloud-stories/sets/pop-party-bangers-2026"
+            }
+          }
+        },
+        "id": "c95"
+      },
+      {
+        "component": "Text",
+        "text": "SoundCloud Stories",
+        "id": "c96"
+      },
+      {
+        "component": "Button",
+        "child": "c96",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "/soundcloud-stories"
+            }
+          }
+        },
+        "id": "c97"
+      },
+      {
+        "component": "Column",
+        "children": [
+          "c95",
+          "c97"
+        ],
+        "id": "c98"
+      },
+      {
+        "component": "Text",
+        "text": "Piano House",
+        "id": "c99"
+      },
+      {
+        "component": "Button",
+        "child": "c99",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "/soundcloud-stories/sets/piano-house"
+            }
+          }
+        },
+        "id": "c100"
+      },
+      {
+        "component": "Text",
+        "text": "SoundCloud Stories",
+        "id": "c101"
+      },
+      {
+        "component": "Button",
+        "child": "c101",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "/soundcloud-stories"
+            }
+          }
+        },
+        "id": "c102"
+      },
+      {
+        "component": "Column",
+        "children": [
+          "c100",
+          "c102"
+        ],
+        "id": "c103"
+      },
+      {
+        "component": "Text",
+        "text": "Stutter House",
+        "id": "c104"
+      },
+      {
+        "component": "Button",
+        "child": "c104",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "/soundcloud-stories/sets/stutter-house"
+            }
+          }
+        },
+        "id": "c105"
+      },
+      {
+        "component": "Text",
+        "text": "SoundCloud Stories",
+        "id": "c106"
+      },
+      {
+        "component": "Button",
+        "child": "c106",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "/soundcloud-stories"
+            }
+          }
+        },
+        "id": "c107"
+      },
+      {
+        "component": "Column",
+        "children": [
+          "c105",
+          "c107"
+        ],
+        "id": "c108"
+      },
+      {
+        "component": "Text",
+        "text": "New Era Trance",
+        "id": "c109"
+      },
+      {
+        "component": "Button",
+        "child": "c109",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "/soundcloud-stories/sets/new-era-trance"
+            }
+          }
+        },
+        "id": "c110"
+      },
+      {
+        "component": "Text",
+        "text": "SoundCloud Stories",
+        "id": "c111"
+      },
+      {
+        "component": "Button",
+        "child": "c111",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "/soundcloud-stories"
+            }
+          }
+        },
+        "id": "c112"
+      },
+      {
+        "component": "Column",
+        "children": [
+          "c110",
+          "c112"
+        ],
+        "id": "c113"
+      },
+      {
+        "component": "List",
+        "children": [
+          "c93",
+          "c98",
+          "c103",
+          "c108",
+          "c113"
+        ],
+        "direction": "horizontal",
+        "align": "start",
+        "id": "c114"
+      },
+      {
+        "component": "Text",
+        "text": "**Exclusive Voice Notes**",
+        "id": "c115"
+      },
+      {
+        "component": "Text",
+        "text": "Voice Notes: Gusta & K.ONE",
+        "id": "c116"
+      },
+      {
+        "component": "Button",
+        "child": "c116",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "/soundcloud-stories/sets/voice-notes-gusta-k-one"
+            }
+          }
+        },
+        "id": "c117"
+      },
+      {
+        "component": "Text",
+        "text": "SoundCloud Stories",
+        "id": "c118"
+      },
+      {
+        "component": "Button",
+        "child": "c118",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "/soundcloud-stories"
+            }
+          }
+        },
+        "id": "c119"
+      },
+      {
+        "component": "Text",
+        "text": "2026",
+        "id": "c120"
+      },
+      {
+        "component": "Row",
+        "children": [
+          "c119",
+          "c120"
+        ],
+        "justify": "start",
+        "align": "center",
+        "id": "c121"
+      },
+      {
+        "component": "Column",
+        "children": [
+          "c117",
+          "c121"
+        ],
+        "id": "c122"
+      },
+      {
+        "component": "Text",
+        "text": "Voice Notes: mischluft",
+        "id": "c123"
+      },
+      {
+        "component": "Button",
+        "child": "c123",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "/soundcloud-stories/sets/voice-nots-mischluft"
+            }
+          }
+        },
+        "id": "c124"
+      },
+      {
+        "component": "Text",
+        "text": "SoundCloud Stories",
+        "id": "c125"
+      },
+      {
+        "component": "Button",
+        "child": "c125",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "/soundcloud-stories"
+            }
+          }
+        },
+        "id": "c126"
+      },
+      {
+        "component": "Text",
+        "text": "2026",
+        "id": "c127"
+      },
+      {
+        "component": "Row",
+        "children": [
+          "c126",
+          "c127"
+        ],
+        "justify": "start",
+        "align": "center",
+        "id": "c128"
+      },
+      {
+        "component": "Column",
+        "children": [
+          "c124",
+          "c128"
+        ],
+        "id": "c129"
+      },
+      {
+        "component": "Text",
+        "text": "Voice Notes: Ordley",
+        "id": "c130"
+      },
+      {
+        "component": "Button",
+        "child": "c130",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "/soundcloud-stories/sets/voice-notes-ordley"
+            }
+          }
+        },
+        "id": "c131"
+      },
+      {
+        "component": "Text",
+        "text": "SoundCloud Stories",
+        "id": "c132"
+      },
+      {
+        "component": "Button",
+        "child": "c132",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "/soundcloud-stories"
+            }
+          }
+        },
+        "id": "c133"
+      },
+      {
+        "component": "Text",
+        "text": "2026",
+        "id": "c134"
+      },
+      {
+        "component": "Row",
+        "children": [
+          "c133",
+          "c134"
+        ],
+        "justify": "start",
+        "align": "center",
+        "id": "c135"
+      },
+      {
+        "component": "Column",
+        "children": [
+          "c131",
+          "c135"
+        ],
+        "id": "c136"
+      },
+      {
+        "component": "Text",
+        "text": "Voice Notes: lil aaron",
+        "id": "c137"
+      },
+      {
+        "component": "Button",
+        "child": "c137",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "/soundcloud-stories/sets/voice-notes-lil-aaron"
+            }
+          }
+        },
+        "id": "c138"
+      },
+      {
+        "component": "Text",
+        "text": "SoundCloud Stories",
+        "id": "c139"
+      },
+      {
+        "component": "Button",
+        "child": "c139",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "/soundcloud-stories"
+            }
+          }
+        },
+        "id": "c140"
+      },
+      {
+        "component": "Text",
+        "text": "2026",
+        "id": "c141"
+      },
+      {
+        "component": "Row",
+        "children": [
+          "c140",
+          "c141"
+        ],
+        "justify": "start",
+        "align": "center",
+        "id": "c142"
+      },
+      {
+        "component": "Column",
+        "children": [
+          "c138",
+          "c142"
+        ],
+        "id": "c143"
+      },
+      {
+        "component": "Text",
+        "text": "Voice Notes: Lambb",
+        "id": "c144"
+      },
+      {
+        "component": "Button",
+        "child": "c144",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "/soundcloud-stories/sets/voice-notes-lambb"
+            }
+          }
+        },
+        "id": "c145"
+      },
+      {
+        "component": "Text",
+        "text": "SoundCloud Stories",
+        "id": "c146"
+      },
+      {
+        "component": "Button",
+        "child": "c146",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "/soundcloud-stories"
+            }
+          }
+        },
+        "id": "c147"
+      },
+      {
+        "component": "Text",
+        "text": "2026",
+        "id": "c148"
+      },
+      {
+        "component": "Row",
+        "children": [
+          "c147",
+          "c148"
+        ],
+        "justify": "start",
+        "align": "center",
+        "id": "c149"
+      },
+      {
+        "component": "Column",
+        "children": [
+          "c145",
+          "c149"
+        ],
+        "id": "c150"
+      },
+      {
+        "component": "List",
+        "children": [
+          "c122",
+          "c129",
+          "c136",
+          "c143",
+          "c150"
+        ],
+        "direction": "horizontal",
+        "align": "start",
+        "id": "c151"
+      },
+      {
+        "component": "Text",
+        "text": "**Trending by genre**",
+        "id": "c152"
+      },
+      {
+        "component": "Text",
+        "text": "Trap",
+        "id": "c153"
+      },
+      {
+        "component": "Button",
+        "child": "c153",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "/discover/sets/trending-by-genre:trap"
+            }
+          }
+        },
+        "id": "c154"
+      },
+      {
+        "component": "Text",
+        "text": "Trending",
+        "id": "c155"
+      },
+      {
+        "component": "Column",
+        "children": [
+          "c154",
+          "c155"
+        ],
+        "id": "c156"
+      },
+      {
+        "component": "Text",
+        "text": "All Genres",
+        "id": "c157"
+      },
+      {
+        "component": "Button",
+        "child": "c157",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "/discover/sets/trending-by-genre:all-genres"
+            }
+          }
+        },
+        "id": "c158"
+      },
+      {
+        "component": "Text",
+        "text": "Trending",
+        "id": "c159"
+      },
+      {
+        "component": "Column",
+        "children": [
+          "c158",
+          "c159"
+        ],
+        "id": "c160"
+      },
+      {
+        "component": "Text",
+        "text": "Hip Hop",
+        "id": "c161"
+      },
+      {
+        "component": "Button",
+        "child": "c161",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "/discover/sets/trending-by-genre:hip-hop"
+            }
+          }
+        },
+        "id": "c162"
+      },
+      {
+        "component": "Text",
+        "text": "Trending",
+        "id": "c163"
+      },
+      {
+        "component": "Column",
+        "children": [
+          "c162",
+          "c163"
+        ],
+        "id": "c164"
+      },
+      {
+        "component": "Text",
+        "text": "Pop",
+        "id": "c165"
+      },
+      {
+        "component": "Button",
+        "child": "c165",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "/discover/sets/trending-by-genre:pop"
+            }
+          }
+        },
+        "id": "c166"
+      },
+      {
+        "component": "Text",
+        "text": "Trending",
+        "id": "c167"
+      },
+      {
+        "component": "Column",
+        "children": [
+          "c166",
+          "c167"
+        ],
+        "id": "c168"
+      },
+      {
+        "component": "Text",
+        "text": "Electronic",
+        "id": "c169"
+      },
+      {
+        "component": "Button",
+        "child": "c169",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "/discover/sets/trending-by-genre:electronic"
+            }
+          }
+        },
+        "id": "c170"
+      },
+      {
+        "component": "Text",
+        "text": "Trending",
+        "id": "c171"
+      },
+      {
+        "component": "Column",
+        "children": [
+          "c170",
+          "c171"
+        ],
+        "id": "c172"
+      },
+      {
+        "component": "List",
+        "children": [
+          "c156",
+          "c160",
+          "c164",
+          "c168",
+          "c172"
+        ],
+        "direction": "horizontal",
+        "align": "start",
+        "id": "c173"
+      },
+      {
+        "component": "Text",
+        "text": "*Go mobile*",
+        "id": "c174"
+      },
+      {
+        "component": "Text",
+        "text": "Download on the App Store",
+        "id": "c175"
+      },
+      {
+        "component": "Button",
+        "child": "c175",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://itunes.apple.com/us/app/soundcloud/id336353151?mt=8"
+            }
+          }
+        },
+        "id": "c176"
+      },
+      {
+        "component": "Text",
+        "text": "Get it on Google Play",
+        "id": "c177"
+      },
+      {
+        "component": "Button",
+        "child": "c177",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://play.google.com/store/apps/details?id=com.soundcloud.android&hl=us&referrer=utm_source%3Dsoundcloud%26utm_medium%3Dweb%26utm_campaign%3Dweb_xsell_discover_page"
+            }
+          }
+        },
+        "id": "c178"
+      },
+      {
+        "component": "Column",
+        "children": [
+          "c174",
+          "c176",
+          "c178"
+        ],
+        "id": "c179"
+      },
+      {
+        "component": "Text",
+        "text": "Legal",
+        "id": "c180"
+      },
+      {
+        "component": "Button",
+        "child": "c180",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "/terms-of-use"
+            }
+          }
+        },
+        "id": "c181"
+      },
+      {
+        "component": "Text",
+        "text": "Privacy",
+        "id": "c182"
+      },
+      {
+        "component": "Button",
+        "child": "c182",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "/pages/privacy"
+            }
+          }
+        },
+        "id": "c183"
+      },
+      {
+        "component": "Text",
+        "text": "Cookie Policy",
+        "id": "c184"
+      },
+      {
+        "component": "Button",
+        "child": "c184",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "/pages/cookies"
+            }
+          }
+        },
+        "id": "c185"
+      },
+      {
+        "component": "Text",
+        "text": "Cookie Manager",
+        "id": "c186"
+      },
+      {
+        "component": "Button",
+        "child": "c186",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "#"
+            }
+          }
+        },
+        "id": "c187"
+      },
+      {
+        "component": "Text",
+        "text": "Imprint",
+        "id": "c188"
+      },
+      {
+        "component": "Button",
+        "child": "c188",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "/imprint"
+            }
+          }
+        },
+        "id": "c189"
+      },
+      {
+        "component": "Text",
+        "text": "Artist Resources",
+        "id": "c190"
+      },
+      {
+        "component": "Button",
+        "child": "c190",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://soundcloud.com/getstarted/getheard"
+            }
+          }
+        },
+        "id": "c191"
+      },
+      {
+        "component": "Text",
+        "text": "Newsroom",
+        "id": "c192"
+      },
+      {
+        "component": "Button",
+        "child": "c192",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://soundcloud.com/company/newsroom"
+            }
+          }
+        },
+        "id": "c193"
+      },
+      {
+        "component": "Text",
+        "text": "Topics",
+        "id": "c194"
+      },
+      {
+        "component": "Button",
+        "child": "c194",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://soundcloud.com/topic"
+            }
+          }
+        },
+        "id": "c195"
+      },
+      {
+        "component": "Text",
+        "text": "Charts",
+        "id": "c196"
+      },
+      {
+        "component": "Button",
+        "child": "c196",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "/charts/top"
+            }
+          }
+        },
+        "id": "c197"
+      },
+      {
+        "component": "Text",
+        "text": "Transparency Reports",
+        "id": "c198"
+      },
+      {
+        "component": "Button",
+        "child": "c198",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "/transparency-reports"
+            }
+          }
+        },
+        "id": "c199"
+      },
+      {
+        "component": "List",
+        "children": [
+          "c181",
+          "c183",
+          "c185",
+          "c187",
+          "c189",
+          "c191",
+          "c193",
+          "c195",
+          "c197",
+          "c199"
+        ],
+        "direction": "horizontal",
+        "align": "start",
+        "id": "c200"
+      },
+      {
+        "component": "Text",
+        "text": "English (US)",
+        "id": "c201"
+      },
+      {
+        "component": "Row",
+        "children": [
+          "c200",
+          "c201"
+        ],
+        "justify": "start",
+        "align": "center",
+        "id": "c202"
+      },
+      {
+        "component": "Column",
+        "children": [
+          "c33",
+          "c34",
+          "c60",
+          "c61",
+          "c87",
+          "c88",
+          "c114",
+          "c115",
+          "c151",
+          "c152",
+          "c173",
+          "c179",
+          "c202"
+        ],
+        "id": "c203"
+      },
+      {
+        "component": "Divider",
+        "id": "c204"
+      },
+      {
+        "component": "Text",
+        "text": "**Keep the scene alive & your vibe fresh**",
+        "id": "c205"
+      },
+      {
+        "component": "Text",
+        "text": "131",
+        "id": "c206"
+      },
+      {
+        "component": "Text",
+        "text": "Privacy Policy",
+        "id": "c207"
+      },
+      {
+        "component": "Button",
+        "child": "c207",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://soundcloud.com/pages/privacy"
+            }
+          }
+        },
+        "id": "c208"
+      },
+      {
+        "component": "Row",
+        "children": [
+          "c206",
+          "c208"
+        ],
+        "justify": "start",
+        "align": "center",
+        "id": "c209"
+      },
+      {
+        "component": "Text",
+        "text": "**Personalized Ads**",
+        "id": "c210"
+      },
+      {
+        "component": "Text",
+        "text": "List of Partners",
+        "id": "c211"
+      },
+      {
+        "component": "Button",
+        "child": "c211",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "#"
+            }
+          }
+        },
+        "id": "c212"
+      },
+      {
+        "component": "Text",
+        "text": "I accept",
+        "id": "c213"
+      },
+      {
+        "component": "Button",
+        "child": "c213",
+        "action": {
+          "event": {
+            "name": "activate",
+            "context": {
+              "label": "I accept"
+            }
+          }
+        },
+        "id": "c214"
+      },
+      {
+        "component": "Text",
+        "text": "Reject all",
+        "id": "c215"
+      },
+      {
+        "component": "Button",
+        "child": "c215",
+        "action": {
+          "event": {
+            "name": "activate",
+            "context": {
+              "label": "Reject all"
+            }
+          }
+        },
+        "id": "c216"
+      },
+      {
+        "component": "Text",
+        "text": "Manage preferences",
+        "id": "c217"
+      },
+      {
+        "component": "Button",
+        "child": "c217",
+        "action": {
+          "event": {
+            "name": "activate",
+            "context": {
+              "label": "Manage preferences"
+            }
+          }
+        },
+        "id": "c218"
+      },
+      {
+        "component": "Row",
+        "children": [
+          "c205",
+          "c209",
+          "c210",
+          "c212",
+          "c214",
+          "c216",
+          "c218"
+        ],
+        "justify": "start",
+        "align": "center",
+        "id": "c219"
+      },
+      {
+        "component": "Divider",
+        "id": "c220"
+      },
+      {
+        "id": "root",
+        "component": "Column",
+        "children": [
+          "c25",
+          "c32",
+          "c31",
+          "c204",
+          "c203",
+          "c220",
+          "c219"
+        ]
+      }
+    ],
+    "dataModel": {
+      "page": {
+        "url": "https://soundcloud.com/discover",
+        "title": "Discover the top streamed music and songs online on Soundcloud"
+      },
+      "fields": {
+        "q": ""
+      }
+    }
+  }
+}
