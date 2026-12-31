@@ -12,7 +12,7 @@
 
 use serde_json::{Map, Value, json};
 
-use crate::page::{Block, FieldKind, GroupRole, PageModel};
+use crate::page::{Block, FieldKind, Flow, GroupRole, ImageRole, PageModel, TextRole};
 
 /// The catalog every emitted surface declares.
 pub const CATALOG_ID: &str = "https://a2ui.org/specification/v1_0/catalogs/basic/catalog.json";
@@ -27,7 +27,7 @@ pub const ROOT_ID: &str = "root";
 #[must_use]
 pub fn emit_surface(model: &PageModel, surface_id: &str) -> Value {
     let mut builder = Builder::default();
-    let children = builder.blocks(&model.blocks);
+    let children = builder.top_level(&model.blocks);
 
     // A2UI reserves `root` for the surface's child, so it is emitted last and by hand rather
     // than being allocated like everything else.
@@ -80,12 +80,38 @@ impl Builder {
             .collect()
     }
 
+    /// The root's children, with rules between the page's major sections.
+    ///
+    /// Only at the top level, and only between groups: a `Divider` after every block would be
+    /// noise, but a long page with no rules at all is the single biggest reason a scraped
+    /// surface reads as undifferentiated.
+    fn top_level(&mut self, blocks: &[Block]) -> Vec<String> {
+        let mut out = Vec::new();
+        let mut previous_was_section = false;
+
+        for block in blocks {
+            let is_section = matches!(block, Block::Group { .. } | Block::List { .. });
+            let Some(id) = self.block(block) else {
+                continue;
+            };
+            if is_section && previous_was_section && !out.is_empty() {
+                let mut rule = Map::new();
+                rule.insert("component".to_owned(), json!("Divider"));
+                let rule = self.push(rule);
+                out.push(rule);
+            }
+            out.push(id);
+            previous_was_section = is_section;
+        }
+        out
+    }
+
     /// Emits one block, returning the id a parent should reference.
     fn block(&mut self, block: &Block) -> Option<String> {
         match block {
             Block::Heading { level, text } => Some(self.heading(*level, text)),
-            Block::Text { text } => Some(self.text(text)),
-            Block::Image { src, alt } => Some(self.image(src, alt.as_deref())),
+            Block::Text { text, role } => Some(self.text_with(text, *role)),
+            Block::Image { src, alt, role } => Some(self.image(src, alt.as_deref(), *role)),
             Block::Link { href, text } => Some(self.link(href, text)),
             Block::Button { label } => Some(self.button(label)),
             Block::Field {
@@ -100,14 +126,31 @@ impl Builder {
                 children,
             } => self.form(action.as_deref(), method, children),
             Block::Group { role, children } => self.group(*role, children),
-            Block::List { items, .. } => self.list(items),
+            Block::List {
+                items,
+                flow,
+                carded,
+                ..
+            } => self.list(items, *flow, *carded),
         }
     }
 
     fn text(&mut self, text: &str) -> String {
+        self.text_with(text, TextRole::Body)
+    }
+
+    /// Emits a `Text`, marking secondary prose as `caption`.
+    ///
+    /// `caption` and `body` are the catalog's only typographic distinction, so spending it on
+    /// the body/secondary split is what keeps metadata and fine print from reading with the
+    /// same weight as the page's actual content.
+    fn text_with(&mut self, text: &str, role: TextRole) -> String {
         let mut component = Map::new();
         component.insert("component".to_owned(), json!("Text"));
         component.insert("text".to_owned(), json!(text));
+        if role == TextRole::Caption {
+            component.insert("variant".to_owned(), json!("caption"));
+        }
         self.push(component)
     }
 
@@ -135,10 +178,27 @@ impl Builder {
         self.text(&format!("{marker}{text}{marker}"))
     }
 
-    fn image(&mut self, src: &str, alt: Option<&str>) -> String {
+    /// Emits an `Image`, sized by what the image is for.
+    ///
+    /// `variant` is the catalog's only size control, and leaving it unset is why a site logo
+    /// previously arrived at whatever intrinsic size it happened to have.
+    fn image(&mut self, src: &str, alt: Option<&str>, role: ImageRole) -> String {
         let mut component = Map::new();
         component.insert("component".to_owned(), json!("Image"));
         component.insert("url".to_owned(), json!(src));
+        component.insert(
+            "variant".to_owned(),
+            json!(match role {
+                ImageRole::Icon => "icon",
+                ImageRole::Avatar => "avatar",
+                ImageRole::Thumbnail => "smallFeature",
+                ImageRole::Feature => "mediumFeature",
+                ImageRole::Hero => "header",
+            }),
+        );
+        // `contain` rather than the catalog's `fill` default: a scraped image has no control
+        // over its box, and `fill` distorts anything whose aspect ratio does not match.
+        component.insert("fit".to_owned(), json!("contain"));
         if let Some(alt) = alt {
             component.insert("description".to_owned(), json!(alt));
         }
@@ -276,28 +336,53 @@ impl Builder {
         let mut map = Map::new();
         map.insert("component".to_owned(), json!(component));
         map.insert("children".to_owned(), json!(ids));
+        if role == GroupRole::Navigation {
+            // A nav reads as a line of options, not a stretched bar of equal thirds.
+            map.insert("justify".to_owned(), json!("start"));
+            map.insert("align".to_owned(), json!("center"));
+        }
         Some(self.push(map))
     }
 
-    /// A repeated run becomes a `List` of `Column`s, one per item.
+    /// A repeated run becomes a `List`, one entry per item.
     ///
-    /// The item wrapper is not optional: `List` takes child ids, so without it the items'
-    /// blocks would flatten back into one undifferentiated run — exactly what B7 collapsed.
-    fn list(&mut self, items: &[Vec<Block>]) -> Option<String> {
+    /// Three things carry over from how the run actually rendered, and all three are what
+    /// make a feed read as a feed rather than a wall of stacked text: the direction it flowed,
+    /// whether each item drew a box of its own, and the item grouping itself. Without the
+    /// wrapper the items' blocks would flatten back into one undifferentiated run — exactly
+    /// what B7 collapsed.
+    fn list(&mut self, items: &[Vec<Block>], flow: Flow, carded: bool) -> Option<String> {
         let mut ids = Vec::new();
         for item in items {
             let blocks = self.blocks(item);
-            if let Some(id) = self.column(blocks) {
-                ids.push(id);
-            }
+            let Some(grouped) = self.column(blocks) else {
+                continue;
+            };
+            // `Card` takes exactly one child, which the column above guarantees.
+            ids.push(if carded { self.card(&grouped) } else { grouped });
         }
         if ids.is_empty() {
             return None;
         }
+
         let mut map = Map::new();
         map.insert("component".to_owned(), json!("List"));
         map.insert("children".to_owned(), json!(ids));
+        if flow == Flow::Horizontal {
+            map.insert("direction".to_owned(), json!("horizontal"));
+            // Cards in a row should start at the same line rather than stretching to the
+            // tallest; `start` is what makes a grid of uneven cards look deliberate.
+            map.insert("align".to_owned(), json!("start"));
+        }
         Some(self.push(map))
+    }
+
+    /// Wraps a component in a `Card`, giving it a surface of its own.
+    fn card(&mut self, child: &str) -> String {
+        let mut map = Map::new();
+        map.insert("component".to_owned(), json!("Card"));
+        map.insert("child".to_owned(), json!(child));
+        self.push(map)
     }
 
     fn column(&mut self, children: Vec<String>) -> Option<String> {

@@ -9,7 +9,7 @@ mod catalog;
 
 use graft_core::classify::classify;
 use graft_core::emit::{CATALOG_ID, PROTOCOL_VERSION, ROOT_ID, emit_surface};
-use graft_core::{Block, FieldKind, GroupRole, PageModel, RawNode};
+use graft_core::{Block, FieldKind, Flow, GroupRole, ImageRole, PageModel, RawNode, TextRole};
 use std::collections::BTreeSet;
 
 use serde_json::Value;
@@ -48,6 +48,7 @@ fn c9_emits_one_create_surface_with_components_and_data_model() {
             },
             Block::Text {
                 text: "Body".into(),
+                role: TextRole::Body,
             },
         ]),
         "s1",
@@ -78,6 +79,7 @@ fn c9_root_is_a_column_referencing_top_level_blocks() {
             },
             Block::Text {
                 text: "Body".into(),
+                role: TextRole::Body,
             },
         ]),
         "s1",
@@ -96,8 +98,14 @@ fn c9_children_are_referenced_by_id_never_nested_inline() {
         &model(vec![Block::Group {
             role: GroupRole::Main,
             children: vec![
-                Block::Text { text: "one".into() },
-                Block::Text { text: "two".into() },
+                Block::Text {
+                    text: "one".into(),
+                    role: TextRole::Body,
+                },
+                Block::Text {
+                    text: "two".into(),
+                    role: TextRole::Body,
+                },
             ],
         }]),
         "s1",
@@ -166,7 +174,13 @@ fn c9_headings_already_containing_markdown_are_left_alone() {
 fn c10_a_surface_with_a_reserved_key_is_rejected_by_the_runtime() {
     // Guards the lesson directly: `@accessibility` is valid per the upstream ComponentCommon
     // schema and refused by the runtime, so schema validity alone proves nothing.
-    let mut message = emit_surface(&model(vec![Block::Text { text: "hi".into() }]), "s1");
+    let mut message = emit_surface(
+        &model(vec![Block::Text {
+            text: "hi".into(),
+            role: TextRole::Body,
+        }]),
+        "s1",
+    );
     message["createSurface"]["components"][0]
         .as_object_mut()
         .expect("a component object")
@@ -262,8 +276,14 @@ fn c9_component_ids_match_the_a2ui_identifier_pattern() {
     // A2UI's ComponentId is XID-based: no hyphens, no leading digit.
     let message = emit_surface(
         &model(vec![
-            Block::Text { text: "x".into() },
-            Block::Text { text: "y".into() },
+            Block::Text {
+                text: "x".into(),
+                role: TextRole::Body,
+            },
+            Block::Text {
+                text: "y".into(),
+                role: TextRole::Body,
+            },
         ]),
         "s1",
     );
@@ -286,14 +306,20 @@ fn c9_repeated_blocks_become_a_list_of_item_columns() {
             Block::Image {
                 src: format!("/{n}.png"),
                 alt: None,
+                role: ImageRole::Thumbnail,
             },
-            Block::Text { text: n.into() },
+            Block::Text {
+                text: n.into(),
+                role: TextRole::Body,
+            },
         ]
     };
     let message = emit_surface(
         &model(vec![Block::List {
             shape: "div(img,p)".into(),
             items: vec![item("a"), item("b"), item("c")],
+            flow: Flow::Vertical,
+            carded: false,
         }]),
         "s1",
     );
@@ -342,10 +368,12 @@ fn kitchen_sink() -> Vec<Block> {
         },
         Block::Text {
             text: "Body".into(),
+            role: TextRole::Body,
         },
         Block::Image {
             src: "/a.png".into(),
             alt: Some("A".into()),
+            role: ImageRole::Thumbnail,
         },
         Block::Link {
             href: "/next".into(),
@@ -380,13 +408,17 @@ fn kitchen_sink() -> Vec<Block> {
                         Block::Image {
                             src: format!("/{n}.png"),
                             alt: None,
+                            role: ImageRole::Thumbnail,
                         },
                         Block::Text {
                             text: n.to_string(),
+                            role: TextRole::Body,
                         },
                     ]
                 })
                 .collect(),
+            flow: Flow::Vertical,
+            carded: false,
         },
     ]
 }
@@ -406,10 +438,14 @@ fn c10_every_block_variant_emits_a_catalog_component() {
             level: 2,
             text: "h".into(),
         },
-        Block::Text { text: "t".into() },
+        Block::Text {
+            text: "t".into(),
+            role: TextRole::Body,
+        },
         Block::Image {
             src: "/i.png".into(),
             alt: None,
+            role: ImageRole::Thumbnail,
         },
         Block::Link {
             href: "/l".into(),
@@ -425,19 +461,36 @@ fn c10_every_block_variant_emits_a_catalog_component() {
         Block::Form {
             action: None,
             method: "get".into(),
-            children: vec![Block::Text { text: "f".into() }],
+            children: vec![Block::Text {
+                text: "f".into(),
+                role: TextRole::Body,
+            }],
         },
         Block::Group {
             role: GroupRole::Section,
-            children: vec![Block::Text { text: "g".into() }],
+            children: vec![Block::Text {
+                text: "g".into(),
+                role: TextRole::Body,
+            }],
         },
         Block::List {
             shape: "x".into(),
             items: vec![
-                vec![Block::Text { text: "1".into() }],
-                vec![Block::Text { text: "2".into() }],
-                vec![Block::Text { text: "3".into() }],
+                vec![Block::Text {
+                    text: "1".into(),
+                    role: TextRole::Body,
+                }],
+                vec![Block::Text {
+                    text: "2".into(),
+                    role: TextRole::Body,
+                }],
+                vec![Block::Text {
+                    text: "3".into(),
+                    role: TextRole::Body,
+                }],
             ],
+            flow: Flow::Vertical,
+            carded: false,
         },
     ];
     let message = emit_surface(&model(every_variant), "s1");
@@ -489,4 +542,204 @@ fn card(title: &str, href: &str) -> RawNode {
         RawNode::new("h3").with_text(title),
         RawNode::new("a").with_attr("href", href).with_text(title),
     ])
+}
+
+// --- Roles become catalog structures --------------------------------------------------
+//
+// The catalog's layout and sizing properties are the whole reason a scraped page can read as
+// the kind of page it is. These pin that the emitter actually spends them.
+
+fn emit(blocks: Vec<Block>) -> Value {
+    emit_surface(&model(blocks), "s1")
+}
+
+fn only(message: &Value, component: &str) -> Value {
+    components(message)
+        .iter()
+        .find(|c| c["component"] == component)
+        .unwrap_or_else(|| {
+            panic!(
+                "no {component} in {}",
+                serde_json::to_string(message).unwrap()
+            )
+        })
+        .clone()
+}
+
+#[test]
+fn image_role_becomes_the_catalog_size_variant() {
+    // `variant` is the only size control the catalog offers. Leaving it unset is why a site
+    // logo used to arrive at whatever intrinsic size it happened to have.
+    for (role, expected) in [
+        (ImageRole::Icon, "icon"),
+        (ImageRole::Avatar, "avatar"),
+        (ImageRole::Thumbnail, "smallFeature"),
+        (ImageRole::Feature, "mediumFeature"),
+        (ImageRole::Hero, "header"),
+    ] {
+        let message = emit(vec![Block::Image {
+            src: "/i.jpg".into(),
+            alt: None,
+            role,
+        }]);
+        assert_eq!(only(&message, "Image")["variant"], expected, "for {role:?}");
+    }
+}
+
+#[test]
+fn images_are_contained_rather_than_stretched() {
+    // The catalog defaults to `fill`, which distorts anything whose aspect ratio does not
+    // match its box — and a scraped image has no say in its box.
+    let message = emit(vec![Block::Image {
+        src: "/i.jpg".into(),
+        alt: None,
+        role: ImageRole::Feature,
+    }]);
+    assert_eq!(only(&message, "Image")["fit"], "contain");
+}
+
+#[test]
+fn caption_text_is_marked_as_such() {
+    let message = emit(vec![
+        Block::Text {
+            text: "body".into(),
+            role: TextRole::Body,
+        },
+        Block::Text {
+            text: "meta".into(),
+            role: TextRole::Caption,
+        },
+    ]);
+    let texts: Vec<_> = components(&message)
+        .iter()
+        .filter(|c| c["component"] == "Text")
+        .collect();
+    assert!(texts[0].get("variant").is_none(), "body is the default");
+    assert_eq!(texts[1]["variant"], "caption");
+}
+
+fn run(carded: bool, flow: Flow) -> Vec<Block> {
+    vec![Block::List {
+        shape: "div(img,p)".into(),
+        flow,
+        carded,
+        items: (1..=3)
+            .map(|n| {
+                vec![
+                    Block::Image {
+                        src: format!("/{n}.jpg"),
+                        alt: None,
+                        role: ImageRole::Thumbnail,
+                    },
+                    Block::Text {
+                        text: n.to_string(),
+                        role: TextRole::Body,
+                    },
+                ]
+            })
+            .collect(),
+    }]
+}
+
+#[test]
+fn a_carded_run_wraps_each_item_in_a_card() {
+    let message = emit(run(true, Flow::Vertical));
+    let list = only(&message, "List");
+    let children = list["children"].as_array().unwrap();
+    assert_eq!(children.len(), 3);
+
+    for child in children {
+        let item = component_by_id(&message, child.as_str().unwrap());
+        assert_eq!(item["component"], "Card", "each item gets its own surface");
+        // Card takes exactly one child, so the item's blocks must be grouped first.
+        assert!(item["child"].is_string());
+    }
+    catalog::assert_surface_valid(&message);
+}
+
+#[test]
+fn an_uncarded_run_has_no_cards() {
+    let message = emit(run(false, Flow::Vertical));
+    assert!(
+        !components(&message)
+            .iter()
+            .any(|c| c["component"] == "Card"),
+        "items that drew no box should not gain one"
+    );
+}
+
+#[test]
+fn a_horizontal_run_lays_out_horizontally() {
+    let message = emit(run(true, Flow::Horizontal));
+    let list = only(&message, "List");
+    assert_eq!(list["direction"], "horizontal");
+    assert_eq!(
+        list["align"], "start",
+        "uneven cards should share a top edge"
+    );
+}
+
+#[test]
+fn a_vertical_run_leaves_direction_at_the_default() {
+    let message = emit(run(true, Flow::Vertical));
+    assert!(only(&message, "List").get("direction").is_none());
+}
+
+#[test]
+fn rules_separate_major_sections_but_do_not_litter() {
+    let section = |text: &str| Block::Group {
+        role: GroupRole::Section,
+        children: vec![
+            Block::Text {
+                text: text.into(),
+                role: TextRole::Body,
+            },
+            Block::Text {
+                text: "more".into(),
+                role: TextRole::Body,
+            },
+        ],
+    };
+    let message = emit(vec![
+        Block::Text {
+            text: "intro".into(),
+            role: TextRole::Body,
+        },
+        section("one"),
+        section("two"),
+        section("three"),
+    ]);
+
+    let dividers = components(&message)
+        .iter()
+        .filter(|c| c["component"] == "Divider")
+        .count();
+    assert_eq!(
+        dividers, 2,
+        "between the three sections, not after every block"
+    );
+    catalog::assert_surface_valid(&message);
+}
+
+#[test]
+fn navigation_is_a_row_that_starts_at_the_left() {
+    let message = emit(vec![Block::Group {
+        role: GroupRole::Navigation,
+        children: vec![
+            Block::Link {
+                href: "/a".into(),
+                text: "A".into(),
+            },
+            Block::Link {
+                href: "/b".into(),
+                text: "B".into(),
+            },
+        ],
+    }]);
+    let row = only(&message, "Row");
+    assert_eq!(
+        row["justify"], "start",
+        "a nav is a line of options, not equal thirds"
+    );
+    assert_eq!(row["align"], "center");
 }

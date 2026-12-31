@@ -1,7 +1,7 @@
 //! Walks a live document into a [`RawNode`] tree.
 
 use graft_core::classify::classify;
-use graft_core::{PageModel, RawNode, Shadow};
+use graft_core::{Layout, PageModel, RawNode, Shadow};
 use wasm_bindgen::JsCast as _;
 
 /// Walks the current document and classifies it into a page model.
@@ -46,6 +46,7 @@ fn walk_element_at(element: &web_sys::Element, depth: usize) -> RawNode {
     }
 
     node.text = direct_text(element);
+    node.layout = measure(element);
 
     // A shadow host has *two* sets of children and both can hold real content. Reddit is the
     // case that proves it: `shreddit-app`'s open root contains a single wrapper, while every
@@ -129,4 +130,110 @@ fn looks_like_closed_shadow_host(element: &web_sys::Element, node: &RawNode) -> 
         .is_some_and(|html| html.offset_width() > 0 || html.offset_height() > 0);
 
     is_custom && is_empty && has_box
+}
+
+/// Reads how an element actually rendered.
+///
+/// This is the signal that lets the classifier assign a *role*. Markup cannot distinguish a
+/// logo from a hero banner or a row of cards from a stack of paragraphs — on a real site both
+/// are `<div><img></div>` — but size, position and flow direction can.
+///
+/// Returns `None` for elements with no box at all, which are the ones that render nothing and
+/// that the classifier is right to treat as structure rather than content.
+fn measure(element: &web_sys::Element) -> Option<Layout> {
+    let rect = element.get_bounding_client_rect();
+    #[allow(
+        clippy::cast_possible_truncation,
+        reason = "CSS pixel measurements; f64 precision is irrelevant at this scale"
+    )]
+    let (width, height) = (rect.width() as f32, rect.height() as f32);
+    if width <= 0.0 && height <= 0.0 {
+        return None;
+    }
+
+    let window = web_sys::window()?;
+    let style = window.get_computed_style(element).ok().flatten();
+    let number = |property: &str| {
+        style
+            .as_ref()
+            .and_then(|style| style.get_property_value(property).ok())
+            .and_then(|value| value.trim_end_matches("px").parse::<f32>().ok())
+            .unwrap_or_default()
+    };
+
+    #[allow(
+        clippy::cast_possible_truncation,
+        reason = "CSS pixel measurements; f64 precision is irrelevant at this scale"
+    )]
+    let top = (rect.top() + window.scroll_y().unwrap_or_default()) as f32;
+
+    Some(Layout {
+        width,
+        height,
+        top,
+        font_size: number("font-size"),
+        font_weight: number("font-weight"),
+        children_inline: children_inline(element, style.as_ref()),
+        has_surface: has_surface(style.as_ref()),
+    })
+}
+
+/// Whether an element lays its children out side by side.
+fn children_inline(
+    element: &web_sys::Element,
+    style: Option<&web_sys::CssStyleDeclaration>,
+) -> bool {
+    let property = |name: &str| {
+        style
+            .and_then(|style| style.get_property_value(name).ok())
+            .unwrap_or_default()
+    };
+    let display = property("display");
+
+    if display.contains("flex") {
+        return !property("flex-direction").starts_with("column");
+    }
+    if display.contains("grid") {
+        // A single-column grid is a stack; anything else puts siblings on a line together.
+        return !property("grid-template-columns")
+            .split_whitespace()
+            .count()
+            .eq(&1);
+    }
+    // Table rows and inline runs both read horizontally.
+    matches!(display.as_str(), "table-row" | "inline-flex")
+        || element
+            .first_element_child()
+            .and_then(|child| web_sys::window()?.get_computed_style(&child).ok().flatten())
+            .is_some_and(|child| {
+                child
+                    .get_property_value("display")
+                    .is_ok_and(|display| display.starts_with("inline"))
+            })
+}
+
+/// Whether an element draws a box of its own — the thing that makes a card a card.
+fn has_surface(style: Option<&web_sys::CssStyleDeclaration>) -> bool {
+    let property = |name: &str| {
+        style
+            .and_then(|style| style.get_property_value(name).ok())
+            .unwrap_or_default()
+    };
+
+    let has_border = property("border-top-width")
+        .trim_end_matches("px")
+        .parse::<f32>()
+        .is_ok_and(|width| width > 0.0)
+        && property("border-top-style") != "none";
+    let has_radius = property("border-radius")
+        .trim_end_matches("px")
+        .parse::<f32>()
+        .is_ok_and(|radius| radius > 0.0);
+    let has_shadow = !matches!(property("box-shadow").as_str(), "" | "none");
+    // `rgba(0, 0, 0, 0)` is the transparent default; anything else is a deliberate fill.
+    let background = property("background-color");
+    let has_background =
+        !background.is_empty() && !background.contains(", 0)") && background != "transparent";
+
+    has_border || has_radius || has_shadow || has_background
 }

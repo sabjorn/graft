@@ -5,7 +5,9 @@
 #![cfg(not(target_arch = "wasm32"))]
 
 use graft_core::classify::classify;
-use graft_core::{Block, FieldKind, GroupRole, Note, RawNode, Shadow};
+use graft_core::{
+    Block, FieldKind, Flow, GroupRole, ImageRole, Layout, Note, RawNode, Shadow, TextRole,
+};
 
 fn node(tag: &str) -> RawNode {
     RawNode::new(tag)
@@ -41,11 +43,13 @@ fn b4_captures_headings_text_images_and_links() {
                 text: "Hello".into()
             },
             Block::Text {
-                text: "Some prose.".into()
+                text: "Some prose.".into(),
+                role: TextRole::Body
             },
             Block::Image {
                 src: "/a.png".into(),
-                alt: Some("A".into())
+                alt: Some("A".into()),
+                role: ImageRole::Thumbnail
             },
             Block::Link {
                 href: "/next".into(),
@@ -171,7 +175,8 @@ fn b4_skips_scripts_styles_and_hidden_elements() {
     assert_eq!(
         model.blocks,
         vec![Block::Text {
-            text: "visible".into()
+            text: "visible".into(),
+            role: TextRole::Body
         }]
     );
 }
@@ -217,7 +222,8 @@ fn b5_closed_shadow_root_is_reported_not_silently_skipped() {
         vec![Block::Group {
             role: GroupRole::Main,
             children: vec![Block::Text {
-                text: "sibling survives".into()
+                text: "sibling survives".into(),
+                role: TextRole::Body
             }],
         }]
     );
@@ -234,7 +240,13 @@ fn b7_repeated_siblings_become_one_list() {
         ])]),
     );
 
-    let Some(Block::List { shape, items }) = model.blocks.first() else {
+    let Some(Block::List {
+        shape,
+        items,
+        flow: Flow::Vertical,
+        carded: false,
+    }) = model.blocks.first()
+    else {
         panic!("expected a list, got {:?}", model.blocks);
     };
     assert_eq!(items.len(), 4, "one entry per card, not a flattened soup");
@@ -251,7 +263,8 @@ fn b7_repeated_siblings_become_one_list() {
         vec![
             Block::Image {
                 src: "/1.jpg".into(),
-                alt: None
+                alt: None,
+                role: ImageRole::Thumbnail
             },
             Block::Heading {
                 level: 3,
@@ -313,4 +326,176 @@ fn b8_page_model_round_trips_through_json() {
 
     let parsed: graft_core::PageModel = serde_json::from_str(&json).expect("should parse back");
     assert_eq!(parsed, model);
+}
+
+// --- Role classification from rendered geometry ---------------------------------------
+//
+// Markup cannot distinguish a logo from a hero banner, or a row of cards from a stack of
+// paragraphs: on a real site both are `<div><img></div>`. These cover the geometry that can.
+
+fn laid_out(width: f32, height: f32, top: f32) -> Layout {
+    Layout {
+        width,
+        height,
+        top,
+        ..Layout::default()
+    }
+}
+
+fn img(src: &str) -> RawNode {
+    RawNode::new("img").with_attr("src", src)
+}
+
+fn role_for(image: RawNode) -> ImageRole {
+    let model = classify_body(&RawNode::new("body").with_children(vec![image]));
+    match model.blocks.first() {
+        Some(Block::Image { role, .. }) => *role,
+        other => panic!("expected an image, got {other:?}"),
+    }
+}
+
+#[test]
+fn a_glyph_sized_image_is_an_icon() {
+    assert_eq!(
+        role_for(img("/i.svg").with_layout(laid_out(16.0, 16.0, 20.0))),
+        ImageRole::Icon
+    );
+}
+
+#[test]
+fn a_small_image_that_looks_like_a_person_is_an_avatar() {
+    let avatar = img("/u.jpg")
+        .with_attr("class", "user-avatar")
+        .with_layout(laid_out(32.0, 32.0, 60.0));
+    assert_eq!(role_for(avatar), ImageRole::Avatar);
+}
+
+#[test]
+fn a_wide_image_near_the_top_is_a_hero() {
+    assert_eq!(
+        role_for(img("/banner.jpg").with_layout(laid_out(1200.0, 400.0, 0.0))),
+        ImageRole::Hero
+    );
+}
+
+#[test]
+fn the_same_wide_image_far_down_the_page_is_not_a_hero() {
+    // Position is what separates a banner from a big image in the middle of an article.
+    assert_eq!(
+        role_for(img("/wide.jpg").with_layout(laid_out(1200.0, 400.0, 3000.0))),
+        ImageRole::Feature
+    );
+}
+
+#[test]
+fn a_grid_sized_image_is_a_thumbnail() {
+    assert_eq!(
+        role_for(img("/t.jpg").with_layout(laid_out(180.0, 180.0, 900.0))),
+        ImageRole::Thumbnail
+    );
+}
+
+#[test]
+fn an_image_with_no_geometry_falls_back_to_thumbnail() {
+    // Handwritten trees carry no layout. A thumbnail is the least wrong default: it neither
+    // vanishes like an icon nor dominates like a hero.
+    assert_eq!(role_for(img("/x.jpg")), ImageRole::Thumbnail);
+}
+
+#[test]
+fn small_text_is_a_caption() {
+    let model = classify_body(&RawNode::new("body").with_children(vec![
+        RawNode::new("p").with_text("body copy").with_layout(Layout {
+            font_size: 16.0,
+            ..laid_out(600.0, 20.0, 100.0)
+        }),
+        RawNode::new("p").with_text("3 hours ago").with_layout(Layout {
+            font_size: 11.0,
+            ..laid_out(80.0, 14.0, 130.0)
+        }),
+    ]));
+
+    assert_eq!(
+        model.blocks,
+        vec![
+            Block::Text {
+                text: "body copy".into(),
+                role: TextRole::Body
+            },
+            Block::Text {
+                text: "3 hours ago".into(),
+                role: TextRole::Caption
+            },
+        ]
+    );
+}
+
+#[test]
+fn a_figcaption_is_a_caption_even_without_geometry() {
+    let model = classify_body(
+        &RawNode::new("body").with_children(vec![RawNode::new("figcaption").with_text("Fig 1.")]),
+    );
+    assert_eq!(
+        model.blocks,
+        vec![Block::Text {
+            text: "Fig 1.".into(),
+            role: TextRole::Caption
+        }]
+    );
+}
+
+/// Three cards that rendered side by side, each drawing its own box.
+fn card_run(carded: bool) -> RawNode {
+    let card = |n: usize, left_to_right: f32| {
+        RawNode::new("div")
+            .with_children(vec![
+                img(&format!("/{n}.jpg")).with_layout(laid_out(160.0, 160.0, 500.0)),
+                RawNode::new("p").with_text(&format!("Item {n}")),
+            ])
+            .with_layout(Layout {
+                has_surface: carded,
+                ..laid_out(180.0, 220.0, left_to_right)
+            })
+    };
+    // Same `top` for all three: that is what "side by side" means.
+    RawNode::new("div").with_children(vec![card(1, 500.0), card(2, 500.0), card(3, 500.0)])
+}
+
+#[test]
+fn a_horizontal_run_is_marked_horizontal() {
+    let model = classify_body(&RawNode::new("body").with_children(vec![card_run(false)]));
+    let Some(Block::List { flow, carded, .. }) = model.blocks.first() else {
+        panic!("expected a list, got {:?}", model.blocks);
+    };
+    assert_eq!(
+        *flow,
+        Flow::Horizontal,
+        "items sharing a row are not a vertical stack"
+    );
+    assert!(!carded, "these items drew no box of their own");
+}
+
+#[test]
+fn items_that_draw_their_own_box_are_carded() {
+    let model = classify_body(&RawNode::new("body").with_children(vec![card_run(true)]));
+    let Some(Block::List { carded, .. }) = model.blocks.first() else {
+        panic!("expected a list");
+    };
+    assert!(carded, "a bordered, backgrounded item is a card");
+}
+
+#[test]
+fn a_vertical_run_stays_vertical() {
+    let row = |top: f32| {
+        RawNode::new("div")
+            .with_children(vec![RawNode::new("p").with_text("line")])
+            .with_layout(laid_out(600.0, 40.0, top))
+    };
+    let model = classify_body(&RawNode::new("body").with_children(vec![
+        RawNode::new("div").with_children(vec![row(100.0), row(150.0), row(200.0)]),
+    ]));
+    let Some(Block::List { flow, .. }) = model.blocks.first() else {
+        panic!("expected a list, got {:?}", model.blocks);
+    };
+    assert_eq!(*flow, Flow::Vertical, "stacked items are not a row");
 }

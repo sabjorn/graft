@@ -125,6 +125,8 @@
           "c10",
           "c12"
         ],
+        "direction": "horizontal",
+        "align": "start",
         "id": "c13"
       },
       {
@@ -132,6 +134,8 @@
         "children": [
           "c13"
         ],
+        "justify": "start",
+        "align": "center",
         "id": "c14"
       },
       {
@@ -259,6 +263,8 @@
       {
         "component": "Image",
         "url": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgZmlsbD0ibm9uZSI+PHBhdGggZmlsbD0iIzZDMTJEMiIgZD0ibTguMzgzIDItNiAxMmg1LjM4bC0xLjg4IDguNzc2TDIzLjYzMSA3aC02Ljg2NGwzLTVIOC4zODNaIi8+PC9zdmc+",
+        "variant": "icon",
+        "fit": "contain",
         "id": "c28"
       },
       {
@@ -819,6 +825,8 @@
           "c77",
           "c88"
         ],
+        "direction": "horizontal",
+        "align": "start",
         "id": "c89"
       },
       {
@@ -1350,11 +1358,13 @@
           "c134",
           "c145"
         ],
+        "direction": "horizontal",
+        "align": "start",
         "id": "c146"
       },
       {
         "component": "Text",
-        "text": "**Trending by genre**",
+        "text": "**NYE Party Essentials**",
         "id": "c147"
       },
       {
@@ -1377,7 +1387,7 @@
       },
       {
         "component": "Text",
-        "text": "More",
+        "text": "Follow SoundCloud Stories",
         "id": "c150"
       },
       {
@@ -1387,7 +1397,7 @@
           "event": {
             "name": "activate",
             "context": {
-              "label": "More"
+              "label": "Follow SoundCloud Stories"
             }
           }
         },
@@ -1395,18 +1405,17 @@
       },
       {
         "component": "Text",
-        "text": "Trap",
+        "text": "More",
         "id": "c152"
       },
       {
         "component": "Button",
         "child": "c152",
-        "variant": "borderless",
         "action": {
           "event": {
-            "name": "navigate",
+            "name": "activate",
             "context": {
-              "href": "/discover/sets/trending-by-genre:trap"
+              "label": "More"
             }
           }
         },
@@ -1414,8 +1423,41 @@
       },
       {
         "component": "Text",
-        "text": "Trending",
+        "text": "Club Party Bangers 2026",
         "id": "c154"
+      },
+      {
+        "component": "Button",
+        "child": "c154",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "/soundcloud-stories/sets/club-party-bangers-2026"
+            }
+          }
+        },
+        "id": "c155"
+      },
+      {
+        "component": "Text",
+        "text": "SoundCloud Stories",
+        "id": "c156"
+      },
+      {
+        "component": "Button",
+        "child": "c156",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "/soundcloud-stories"
+            }
+          }
+        },
+        "id": "c157"
       },
       {
         "component": "Column",
@@ -1423,18 +1465,19 @@
           "c149",
           "c151",
           "c153",
-          "c154"
+          "c155",
+          "c157"
         ],
-        "id": "c155"
+        "id": "c158"
       },
       {
         "component": "Text",
         "text": "Like",
-        "id": "c156"
+        "id": "c159"
       },
       {
         "component": "Button",
-        "child": "c156",
+        "child": "c159",
         "action": {
           "event": {
             "name": "activate",
@@ -1443,16 +1486,34 @@
             }
           }
         },
-        "id": "c157"
+        "id": "c160"
+      },
+      {
+        "component": "Text",
+        "text": "Follow SoundCloud Stories",
+        "id": "c161"
+      },
+      {
+        "component": "Button",
+        "child": "c161",
+        "action": {
+          "event": {
+            "name": "activate",
+            "context": {
+              "label": "Follow SoundCloud Stories"
+            }
+          }
+        },
+        "id": "c162"
       },
       {
         "component": "Text",
         "text": "More",
-        "id": "c158"
+        "id": "c163"
       },
       {
         "component": "Button",
-        "child": "c158",
+        "child": "c163",
         "action": {
           "event": {
             "name": "activate",
@@ -1461,115 +1522,78 @@
             }
           }
         },
-        "id": "c159"
+        "id": "c164"
       },
       {
         "component": "Text",
-        "text": "All Genres",
-        "id": "c160"
+        "text": "Pop Party Bangers",
+        "id": "c165"
       },
       {
         "component": "Button",
-        "child": "c160",
+        "child": "c165",
         "variant": "borderless",
         "action": {
           "event": {
             "name": "navigate",
             "context": {
-              "href": "/discover/sets/trending-by-genre:all-genres"
+              "href": "/soundcloud-stories/sets/pop-party-bangers-2026"
             }
           }
         },
-        "id": "c161"
+        "id": "c166"
       },
       {
         "component": "Text",
-        "text": "Trending",
-        "id": "c162"
+        "text": "SoundCloud Stories",
+        "id": "c167"
+      },
+      {
+        "component": "Button",
+        "child": "c167",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "/soundcloud-stories"
+            }
+          }
+        },
+        "id": "c168"
       },
       {
         "component": "Column",
         "children": [
-          "c157",
-          "c159",
-          "c161",
-          "c162"
+          "c160",
+          "c162",
+          "c164",
+          "c166",
+          "c168"
         ],
-        "id": "c163"
-      },
-      {
-        "component": "Text",
-        "text": "Like",
-        "id": "c164"
-      },
-      {
-        "component": "Button",
-        "child": "c164",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "Like"
-            }
-          }
-        },
-        "id": "c165"
-      },
-      {
-        "component": "Text",
-        "text": "More",
-        "id": "c166"
-      },
-      {
-        "component": "Button",
-        "child": "c166",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "More"
-            }
-          }
-        },
-        "id": "c167"
-      },
-      {
-        "component": "Text",
-        "text": "Hip Hop",
-        "id": "c168"
-      },
-      {
-        "component": "Button",
-        "child": "c168",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "/discover/sets/trending-by-genre:hip-hop"
-            }
-          }
-        },
         "id": "c169"
       },
       {
         "component": "Text",
-        "text": "Trending",
+        "text": "Like",
         "id": "c170"
       },
       {
-        "component": "Column",
-        "children": [
-          "c165",
-          "c167",
-          "c169",
-          "c170"
-        ],
+        "component": "Button",
+        "child": "c170",
+        "action": {
+          "event": {
+            "name": "activate",
+            "context": {
+              "label": "Like"
+            }
+          }
+        },
         "id": "c171"
       },
       {
         "component": "Text",
-        "text": "Like",
+        "text": "Follow SoundCloud Stories",
         "id": "c172"
       },
       {
@@ -1579,7 +1603,7 @@
           "event": {
             "name": "activate",
             "context": {
-              "label": "Like"
+              "label": "Follow SoundCloud Stories"
             }
           }
         },
@@ -1605,7 +1629,7 @@
       },
       {
         "component": "Text",
-        "text": "Pop",
+        "text": "Piano House",
         "id": "c176"
       },
       {
@@ -1616,7 +1640,7 @@
           "event": {
             "name": "navigate",
             "context": {
-              "href": "/discover/sets/trending-by-genre:pop"
+              "href": "/soundcloud-stories/sets/piano-house"
             }
           }
         },
@@ -1624,27 +1648,42 @@
       },
       {
         "component": "Text",
-        "text": "Trending",
+        "text": "SoundCloud Stories",
         "id": "c178"
+      },
+      {
+        "component": "Button",
+        "child": "c178",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "/soundcloud-stories"
+            }
+          }
+        },
+        "id": "c179"
       },
       {
         "component": "Column",
         "children": [
+          "c171",
           "c173",
           "c175",
           "c177",
-          "c178"
+          "c179"
         ],
-        "id": "c179"
+        "id": "c180"
       },
       {
         "component": "Text",
         "text": "Like",
-        "id": "c180"
+        "id": "c181"
       },
       {
         "component": "Button",
-        "child": "c180",
+        "child": "c181",
         "action": {
           "event": {
             "name": "activate",
@@ -1653,16 +1692,34 @@
             }
           }
         },
-        "id": "c181"
+        "id": "c182"
+      },
+      {
+        "component": "Text",
+        "text": "Follow SoundCloud Stories",
+        "id": "c183"
+      },
+      {
+        "component": "Button",
+        "child": "c183",
+        "action": {
+          "event": {
+            "name": "activate",
+            "context": {
+              "label": "Follow SoundCloud Stories"
+            }
+          }
+        },
+        "id": "c184"
       },
       {
         "component": "Text",
         "text": "More",
-        "id": "c182"
+        "id": "c185"
       },
       {
         "component": "Button",
-        "child": "c182",
+        "child": "c185",
         "action": {
           "event": {
             "name": "activate",
@@ -1671,214 +1728,191 @@
             }
           }
         },
-        "id": "c183"
+        "id": "c186"
       },
       {
         "component": "Text",
-        "text": "Electronic",
-        "id": "c184"
+        "text": "Stutter House",
+        "id": "c187"
       },
       {
         "component": "Button",
-        "child": "c184",
+        "child": "c187",
         "variant": "borderless",
         "action": {
           "event": {
             "name": "navigate",
             "context": {
-              "href": "/discover/sets/trending-by-genre:electronic"
+              "href": "/soundcloud-stories/sets/stutter-house"
             }
           }
         },
-        "id": "c185"
-      },
-      {
-        "component": "Text",
-        "text": "Trending",
-        "id": "c186"
-      },
-      {
-        "component": "Column",
-        "children": [
-          "c181",
-          "c183",
-          "c185",
-          "c186"
-        ],
-        "id": "c187"
-      },
-      {
-        "component": "List",
-        "children": [
-          "c155",
-          "c163",
-          "c171",
-          "c179",
-          "c187"
-        ],
         "id": "c188"
       },
       {
         "component": "Text",
-        "text": "*Go mobile*",
+        "text": "SoundCloud Stories",
         "id": "c189"
       },
       {
-        "component": "Text",
-        "text": "Download on the App Store",
-        "id": "c190"
-      },
-      {
         "component": "Button",
-        "child": "c190",
+        "child": "c189",
         "variant": "borderless",
         "action": {
           "event": {
             "name": "navigate",
             "context": {
-              "href": "https://itunes.apple.com/us/app/soundcloud/id336353151?mt=8"
+              "href": "/soundcloud-stories"
             }
           }
         },
+        "id": "c190"
+      },
+      {
+        "component": "Column",
+        "children": [
+          "c182",
+          "c184",
+          "c186",
+          "c188",
+          "c190"
+        ],
         "id": "c191"
       },
       {
         "component": "Text",
-        "text": "Get it on Google Play",
+        "text": "Like",
         "id": "c192"
       },
       {
         "component": "Button",
         "child": "c192",
-        "variant": "borderless",
         "action": {
           "event": {
-            "name": "navigate",
+            "name": "activate",
             "context": {
-              "href": "https://play.google.com/store/apps/details?id=com.soundcloud.android&hl=us&referrer=utm_source%3Dsoundcloud%26utm_medium%3Dweb%26utm_campaign%3Dweb_xsell_discover_page"
+              "label": "Like"
             }
           }
         },
         "id": "c193"
       },
       {
-        "component": "Column",
-        "children": [
-          "c189",
-          "c191",
-          "c193"
-        ],
+        "component": "Text",
+        "text": "Follow SoundCloud Stories",
         "id": "c194"
       },
       {
-        "component": "Text",
-        "text": "Legal",
+        "component": "Button",
+        "child": "c194",
+        "action": {
+          "event": {
+            "name": "activate",
+            "context": {
+              "label": "Follow SoundCloud Stories"
+            }
+          }
+        },
         "id": "c195"
       },
       {
-        "component": "Button",
-        "child": "c195",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "/terms-of-use"
-            }
-          }
-        },
+        "component": "Text",
+        "text": "More",
         "id": "c196"
       },
       {
-        "component": "Text",
-        "text": "Privacy",
+        "component": "Button",
+        "child": "c196",
+        "action": {
+          "event": {
+            "name": "activate",
+            "context": {
+              "label": "More"
+            }
+          }
+        },
         "id": "c197"
       },
       {
-        "component": "Button",
-        "child": "c197",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "/pages/privacy"
-            }
-          }
-        },
+        "component": "Text",
+        "text": "New Era Trance",
         "id": "c198"
       },
       {
-        "component": "Text",
-        "text": "Cookie Policy",
+        "component": "Button",
+        "child": "c198",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "/soundcloud-stories/sets/new-era-trance"
+            }
+          }
+        },
         "id": "c199"
       },
       {
-        "component": "Button",
-        "child": "c199",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "/pages/cookies"
-            }
-          }
-        },
+        "component": "Text",
+        "text": "SoundCloud Stories",
         "id": "c200"
       },
       {
-        "component": "Text",
-        "text": "Cookie Manager",
+        "component": "Button",
+        "child": "c200",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "/soundcloud-stories"
+            }
+          }
+        },
         "id": "c201"
       },
       {
-        "component": "Button",
-        "child": "c201",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "#"
-            }
-          }
-        },
+        "component": "Column",
+        "children": [
+          "c193",
+          "c195",
+          "c197",
+          "c199",
+          "c201"
+        ],
         "id": "c202"
       },
       {
-        "component": "Text",
-        "text": "Imprint",
+        "component": "List",
+        "children": [
+          "c158",
+          "c169",
+          "c180",
+          "c191",
+          "c202"
+        ],
+        "direction": "horizontal",
+        "align": "start",
         "id": "c203"
       },
       {
-        "component": "Button",
-        "child": "c203",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "/imprint"
-            }
-          }
-        },
+        "component": "Text",
+        "text": "**Exclusive Voice Notes**",
         "id": "c204"
       },
       {
         "component": "Text",
-        "text": "Artist Resources",
+        "text": "Like",
         "id": "c205"
       },
       {
         "component": "Button",
         "child": "c205",
-        "variant": "borderless",
         "action": {
           "event": {
-            "name": "navigate",
+            "name": "activate",
             "context": {
-              "href": "https://soundcloud.com/getstarted/getheard"
+              "label": "Like"
             }
           }
         },
@@ -1886,18 +1920,17 @@
       },
       {
         "component": "Text",
-        "text": "Newsroom",
+        "text": "Follow SoundCloud Stories",
         "id": "c207"
       },
       {
         "component": "Button",
         "child": "c207",
-        "variant": "borderless",
         "action": {
           "event": {
-            "name": "navigate",
+            "name": "activate",
             "context": {
-              "href": "https://soundcloud.com/company/newsroom"
+              "label": "Follow SoundCloud Stories"
             }
           }
         },
@@ -1905,18 +1938,17 @@
       },
       {
         "component": "Text",
-        "text": "Topics",
+        "text": "More",
         "id": "c209"
       },
       {
         "component": "Button",
         "child": "c209",
-        "variant": "borderless",
         "action": {
           "event": {
-            "name": "navigate",
+            "name": "activate",
             "context": {
-              "href": "https://soundcloud.com/topic"
+              "label": "More"
             }
           }
         },
@@ -1924,7 +1956,7 @@
       },
       {
         "component": "Text",
-        "text": "Charts",
+        "text": "Voice Notes: Gusta & K.ONE",
         "id": "c211"
       },
       {
@@ -1935,7 +1967,7 @@
           "event": {
             "name": "navigate",
             "context": {
-              "href": "/charts/top"
+              "href": "/soundcloud-stories/sets/voice-notes-gusta-k-one"
             }
           }
         },
@@ -1943,7 +1975,7 @@
       },
       {
         "component": "Text",
-        "text": "Transparency Reports",
+        "text": "SoundCloud Stories",
         "id": "c213"
       },
       {
@@ -1954,57 +1986,50 @@
           "event": {
             "name": "navigate",
             "context": {
-              "href": "/transparency-reports"
+              "href": "/soundcloud-stories"
             }
           }
         },
         "id": "c214"
       },
       {
-        "component": "List",
-        "children": [
-          "c196",
-          "c198",
-          "c200",
-          "c202",
-          "c204",
-          "c206",
-          "c208",
-          "c210",
-          "c212",
-          "c214"
-        ],
-        "id": "c215"
-      },
-      {
         "component": "Text",
-        "text": "English (US)",
-        "id": "c216"
+        "text": "2026",
+        "id": "c215"
       },
       {
         "component": "Column",
         "children": [
-          "c32",
-          "c33",
-          "c89",
-          "c90",
-          "c146",
-          "c147",
-          "c188",
-          "c194",
-          "c215",
-          "c216"
+          "c206",
+          "c208",
+          "c210",
+          "c212",
+          "c214",
+          "c215"
         ],
-        "id": "c217"
+        "id": "c216"
       },
       {
         "component": "Text",
-        "text": "Next up",
+        "text": "Like",
+        "id": "c217"
+      },
+      {
+        "component": "Button",
+        "child": "c217",
+        "action": {
+          "event": {
+            "name": "activate",
+            "context": {
+              "label": "Like"
+            }
+          }
+        },
         "id": "c218"
       },
       {
         "component": "Text",
-        "text": "Clear",
+        "text": "Follow SoundCloud Stories",
         "id": "c219"
       },
       {
@@ -2014,7 +2039,7 @@
           "event": {
             "name": "activate",
             "context": {
-              "label": "Clear"
+              "label": "Follow SoundCloud Stories"
             }
           }
         },
@@ -2022,7 +2047,7 @@
       },
       {
         "component": "Text",
-        "text": "Skip to previous",
+        "text": "More",
         "id": "c221"
       },
       {
@@ -2032,7 +2057,7 @@
           "event": {
             "name": "activate",
             "context": {
-              "label": "Skip to previous"
+              "label": "More"
             }
           }
         },
@@ -2040,17 +2065,18 @@
       },
       {
         "component": "Text",
-        "text": "Play current",
+        "text": "Voice Notes: mischluft",
         "id": "c223"
       },
       {
         "component": "Button",
         "child": "c223",
+        "variant": "borderless",
         "action": {
           "event": {
-            "name": "activate",
+            "name": "navigate",
             "context": {
-              "label": "Play current"
+              "href": "/soundcloud-stories/sets/voice-nots-mischluft"
             }
           }
         },
@@ -2058,17 +2084,18 @@
       },
       {
         "component": "Text",
-        "text": "Skip to next",
+        "text": "SoundCloud Stories",
         "id": "c225"
       },
       {
         "component": "Button",
         "child": "c225",
+        "variant": "borderless",
         "action": {
           "event": {
-            "name": "activate",
+            "name": "navigate",
             "context": {
-              "label": "Skip to next"
+              "href": "/soundcloud-stories"
             }
           }
         },
@@ -2076,49 +2103,8 @@
       },
       {
         "component": "Text",
-        "text": "Shuffle",
+        "text": "2026",
         "id": "c227"
-      },
-      {
-        "component": "Button",
-        "child": "c227",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "Shuffle"
-            }
-          }
-        },
-        "id": "c228"
-      },
-      {
-        "component": "Text",
-        "text": "Repeat track",
-        "id": "c229"
-      },
-      {
-        "component": "Button",
-        "child": "c229",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "Repeat track"
-            }
-          }
-        },
-        "id": "c230"
-      },
-      {
-        "component": "Text",
-        "text": "Volume",
-        "id": "c231"
-      },
-      {
-        "component": "Text",
-        "text": "Use shift and the arrow up and down keys to change the volume.",
-        "id": "c232"
       },
       {
         "component": "Column",
@@ -2128,69 +2114,122 @@
           "c222",
           "c224",
           "c226",
-          "c228",
-          "c230",
-          "c231",
-          "c232"
+          "c227"
         ],
-        "id": "c233"
+        "id": "c228"
       },
       {
         "component": "Text",
-        "text": "**Keep the scene alive & your vibe fresh**",
+        "text": "Like",
+        "id": "c229"
+      },
+      {
+        "component": "Button",
+        "child": "c229",
+        "action": {
+          "event": {
+            "name": "activate",
+            "context": {
+              "label": "Like"
+            }
+          }
+        },
+        "id": "c230"
+      },
+      {
+        "component": "Text",
+        "text": "Follow SoundCloud Stories",
+        "id": "c231"
+      },
+      {
+        "component": "Button",
+        "child": "c231",
+        "action": {
+          "event": {
+            "name": "activate",
+            "context": {
+              "label": "Follow SoundCloud Stories"
+            }
+          }
+        },
+        "id": "c232"
+      },
+      {
+        "component": "Text",
+        "text": "More",
+        "id": "c233"
+      },
+      {
+        "component": "Button",
+        "child": "c233",
+        "action": {
+          "event": {
+            "name": "activate",
+            "context": {
+              "label": "More"
+            }
+          }
+        },
         "id": "c234"
       },
       {
         "component": "Text",
-        "text": "131",
+        "text": "Voice Notes: Ordley",
         "id": "c235"
       },
       {
-        "component": "Text",
-        "text": "Privacy Policy",
-        "id": "c236"
-      },
-      {
         "component": "Button",
-        "child": "c236",
+        "child": "c235",
         "variant": "borderless",
         "action": {
           "event": {
             "name": "navigate",
             "context": {
-              "href": "https://soundcloud.com/pages/privacy"
+              "href": "/soundcloud-stories/sets/voice-notes-ordley"
             }
           }
         },
-        "id": "c237"
+        "id": "c236"
       },
       {
         "component": "Text",
-        "text": "**Personalized Ads**",
+        "text": "SoundCloud Stories",
+        "id": "c237"
+      },
+      {
+        "component": "Button",
+        "child": "c237",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "/soundcloud-stories"
+            }
+          }
+        },
         "id": "c238"
       },
       {
         "component": "Text",
-        "text": "List of Partners",
+        "text": "2026",
         "id": "c239"
       },
       {
-        "component": "Button",
-        "child": "c239",
-        "variant": "borderless",
-        "action": {
-          "event": {
-            "name": "navigate",
-            "context": {
-              "href": "#"
-            }
-          }
-        },
+        "component": "Column",
+        "children": [
+          "c230",
+          "c232",
+          "c234",
+          "c236",
+          "c238",
+          "c239"
+        ],
         "id": "c240"
       },
       {
         "component": "Text",
-        "text": "I accept",
+        "text": "Like",
         "id": "c241"
       },
       {
@@ -2200,7 +2239,7 @@
           "event": {
             "name": "activate",
             "context": {
-              "label": "I accept"
+              "label": "Like"
             }
           }
         },
@@ -2208,7 +2247,7 @@
       },
       {
         "component": "Text",
-        "text": "Reject all",
+        "text": "Follow SoundCloud Stories",
         "id": "c243"
       },
       {
@@ -2218,7 +2257,7 @@
           "event": {
             "name": "activate",
             "context": {
-              "label": "Reject all"
+              "label": "Follow SoundCloud Stories"
             }
           }
         },
@@ -2226,7 +2265,7 @@
       },
       {
         "component": "Text",
-        "text": "Manage preferences",
+        "text": "More",
         "id": "c245"
       },
       {
@@ -2236,26 +2275,34 @@
           "event": {
             "name": "activate",
             "context": {
-              "label": "Manage preferences"
+              "label": "More"
             }
           }
         },
         "id": "c246"
       },
       {
-        "component": "Image",
-        "url": "https://cdn.cookielaw.org/logos/static/ot_company_logo.png",
-        "description": "Company Logo",
+        "component": "Text",
+        "text": "Voice Notes: lil aaron",
         "id": "c247"
       },
       {
-        "component": "Text",
-        "text": "**About Your Privacy**",
+        "component": "Button",
+        "child": "c247",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "/soundcloud-stories/sets/voice-notes-lil-aaron"
+            }
+          }
+        },
         "id": "c248"
       },
       {
         "component": "Text",
-        "text": "Read more about our Cookie Policy",
+        "text": "SoundCloud Stories",
         "id": "c249"
       },
       {
@@ -2266,7 +2313,7 @@
           "event": {
             "name": "navigate",
             "context": {
-              "href": "https://soundcloud.com/pages/cookies"
+              "href": "/soundcloud-stories"
             }
           }
         },
@@ -2274,45 +2321,60 @@
       },
       {
         "component": "Text",
-        "text": "Allow All",
+        "text": "2026",
         "id": "c251"
       },
       {
-        "component": "Button",
-        "child": "c251",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "Allow All"
-            }
-          }
-        },
+        "component": "Column",
+        "children": [
+          "c242",
+          "c244",
+          "c246",
+          "c248",
+          "c250",
+          "c251"
+        ],
         "id": "c252"
       },
       {
         "component": "Text",
-        "text": "**Manage Consent Preferences**",
+        "text": "Like",
         "id": "c253"
       },
       {
-        "component": "Text",
-        "text": "*Strictly Necessary Cookies*",
+        "component": "Button",
+        "child": "c253",
+        "action": {
+          "event": {
+            "name": "activate",
+            "context": {
+              "label": "Like"
+            }
+          }
+        },
         "id": "c254"
       },
       {
         "component": "Text",
-        "text": "Always Active",
+        "text": "Follow SoundCloud Stories",
         "id": "c255"
       },
       {
-        "component": "Text",
-        "text": "These cookies are necessary for the website to function and cannot be switched off in our systems. They are usually only set in response to actions made by you which amount to a request for services, such as setting your privacy preferences, logging in or filling in forms. You can set your browser to block these cookies, but some parts of the site will not then work.",
+        "component": "Button",
+        "child": "c255",
+        "action": {
+          "event": {
+            "name": "activate",
+            "context": {
+              "label": "Follow SoundCloud Stories"
+            }
+          }
+        },
         "id": "c256"
       },
       {
         "component": "Text",
-        "text": "Cookies Details",
+        "text": "More",
         "id": "c257"
       },
       {
@@ -2322,7 +2384,7 @@
           "event": {
             "name": "activate",
             "context": {
-              "label": "Cookies Details"
+              "label": "More"
             }
           }
         },
@@ -2330,134 +2392,168 @@
       },
       {
         "component": "Text",
-        "text": "*Functional Cookies*",
+        "text": "Voice Notes: Lambb",
         "id": "c259"
       },
       {
-        "value": {
-          "@path": "/fields/ot_group_id_C0003"
+        "component": "Button",
+        "child": "c259",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "/soundcloud-stories/sets/voice-notes-lambb"
+            }
+          }
         },
-        "component": "CheckBox",
-        "label": "ot-group-id-C0003",
         "id": "c260"
       },
       {
         "component": "Text",
-        "text": "Functional Cookies",
+        "text": "SoundCloud Stories",
         "id": "c261"
       },
       {
-        "component": "Text",
-        "text": "These cookies enable the website to provide enhanced functionality and personalisation. They may be set by us or by third party providers whose services we have added to our pages. If you do not allow these cookies then some or all of these services may not function properly.",
+        "component": "Button",
+        "child": "c261",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "/soundcloud-stories"
+            }
+          }
+        },
         "id": "c262"
       },
       {
         "component": "Text",
-        "text": "Cookies Details",
+        "text": "2026",
         "id": "c263"
-      },
-      {
-        "component": "Button",
-        "child": "c263",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "Cookies Details"
-            }
-          }
-        },
-        "id": "c264"
       },
       {
         "component": "Column",
         "children": [
-          "c259",
+          "c254",
+          "c256",
+          "c258",
           "c260",
-          "c261",
           "c262",
+          "c263"
+        ],
+        "id": "c264"
+      },
+      {
+        "component": "List",
+        "children": [
+          "c216",
+          "c228",
+          "c240",
+          "c252",
           "c264"
         ],
+        "direction": "horizontal",
+        "align": "start",
         "id": "c265"
       },
       {
         "component": "Text",
-        "text": "*Targeting Cookies*",
+        "text": "**Trending by genre**",
         "id": "c266"
       },
       {
-        "value": {
-          "@path": "/fields/ot_group_id_C0004"
-        },
-        "component": "CheckBox",
-        "label": "ot-group-id-C0004",
+        "component": "Text",
+        "text": "Like",
         "id": "c267"
       },
       {
-        "component": "Text",
-        "text": "Targeting Cookies",
-        "id": "c268"
-      },
-      {
-        "component": "Text",
-        "text": "These cookies may be set by us or by our advertising partners. They are used for targeted advertising or for other purposes related to our marketing efforts.",
-        "id": "c269"
-      },
-      {
-        "component": "Text",
-        "text": "Cookies Details",
-        "id": "c270"
-      },
-      {
         "component": "Button",
-        "child": "c270",
+        "child": "c267",
         "action": {
           "event": {
             "name": "activate",
             "context": {
-              "label": "Cookies Details"
+              "label": "Like"
             }
           }
         },
+        "id": "c268"
+      },
+      {
+        "component": "Text",
+        "text": "More",
+        "id": "c269"
+      },
+      {
+        "component": "Button",
+        "child": "c269",
+        "action": {
+          "event": {
+            "name": "activate",
+            "context": {
+              "label": "More"
+            }
+          }
+        },
+        "id": "c270"
+      },
+      {
+        "component": "Text",
+        "text": "Trap",
         "id": "c271"
       },
       {
-        "component": "Column",
-        "children": [
-          "c266",
-          "c267",
-          "c268",
-          "c269",
-          "c271"
-        ],
+        "component": "Button",
+        "child": "c271",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "/discover/sets/trending-by-genre:trap"
+            }
+          }
+        },
         "id": "c272"
       },
       {
         "component": "Text",
-        "text": "*Performance Cookies*",
+        "text": "Trending",
         "id": "c273"
       },
       {
-        "value": {
-          "@path": "/fields/ot_group_id_C0002"
-        },
-        "component": "CheckBox",
-        "label": "ot-group-id-C0002",
+        "component": "Column",
+        "children": [
+          "c268",
+          "c270",
+          "c272",
+          "c273"
+        ],
         "id": "c274"
       },
       {
         "component": "Text",
-        "text": "Performance Cookies",
+        "text": "Like",
         "id": "c275"
       },
       {
-        "component": "Text",
-        "text": "These cookies allow us to count unique visits and traffic sources so we can measure and improve the performance of our site. They help us to know which pages are the most and least popular and see how visitors move around the site.",
+        "component": "Button",
+        "child": "c275",
+        "action": {
+          "event": {
+            "name": "activate",
+            "context": {
+              "label": "Like"
+            }
+          }
+        },
         "id": "c276"
       },
       {
         "component": "Text",
-        "text": "Cookies Details",
+        "text": "More",
         "id": "c277"
       },
       {
@@ -2467,58 +2563,67 @@
           "event": {
             "name": "activate",
             "context": {
-              "label": "Cookies Details"
+              "label": "More"
             }
           }
         },
         "id": "c278"
       },
       {
-        "component": "Column",
-        "children": [
-          "c273",
-          "c274",
-          "c275",
-          "c276",
-          "c278"
-        ],
+        "component": "Text",
+        "text": "All Genres",
         "id": "c279"
       },
       {
-        "component": "List",
-        "children": [
-          "c265",
-          "c272",
-          "c279"
-        ],
+        "component": "Button",
+        "child": "c279",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "/discover/sets/trending-by-genre:all-genres"
+            }
+          }
+        },
         "id": "c280"
       },
       {
         "component": "Text",
-        "text": "*Store and/or access information on a device 119 partners can use this purpose*",
+        "text": "Trending",
         "id": "c281"
       },
       {
-        "value": {
-          "@path": "/fields/ot_group_id_IAB2V2_1"
-        },
-        "component": "CheckBox",
-        "label": "ot-group-id-IAB2V2_1",
+        "component": "Column",
+        "children": [
+          "c276",
+          "c278",
+          "c280",
+          "c281"
+        ],
         "id": "c282"
       },
       {
         "component": "Text",
-        "text": "Store and/or access information on a device",
+        "text": "Like",
         "id": "c283"
       },
       {
-        "component": "Text",
-        "text": "Cookies, device or similar online identifiers (e.g. login-based identifiers, randomly assigned identifiers, network based identifiers) together with other information (e.g. browser type and information, language, screen size, supported technologies etc.) can be stored or read on your device to recognise it each time it connects to an app or to a website, for one or several of the purposes presented here.",
+        "component": "Button",
+        "child": "c283",
+        "action": {
+          "event": {
+            "name": "activate",
+            "context": {
+              "label": "Like"
+            }
+          }
+        },
         "id": "c284"
       },
       {
         "component": "Text",
-        "text": "List of IAB Vendors",
+        "text": "More",
         "id": "c285"
       },
       {
@@ -2528,7 +2633,7 @@
           "event": {
             "name": "activate",
             "context": {
-              "label": "List of IAB Vendors"
+              "label": "More"
             }
           }
         },
@@ -2536,17 +2641,18 @@
       },
       {
         "component": "Text",
-        "text": "| View Full Legal Text",
+        "text": "Hip Hop",
         "id": "c287"
       },
       {
         "component": "Button",
         "child": "c287",
+        "variant": "borderless",
         "action": {
           "event": {
-            "name": "activate",
+            "name": "navigate",
             "context": {
-              "label": "| View Full Legal Text"
+              "href": "/discover/sets/trending-by-genre:hip-hop"
             }
           }
         },
@@ -2554,433 +2660,537 @@
       },
       {
         "component": "Text",
-        "text": "*Personalised advertising and content, advertising and content measurement, audience research and services development 129 partners can use this purpose*",
+        "text": "Trending",
         "id": "c289"
       },
       {
-        "value": {
-          "@path": "/fields/ot_group_id_V2STACK42"
-        },
-        "component": "CheckBox",
-        "label": "ot-group-id-V2STACK42",
+        "component": "Column",
+        "children": [
+          "c284",
+          "c286",
+          "c288",
+          "c289"
+        ],
         "id": "c290"
       },
       {
         "component": "Text",
-        "text": "Personalised advertising and content, advertising and content measurement, audience research and services development",
+        "text": "Like",
         "id": "c291"
       },
       {
-        "component": "Text",
-        "text": "*Use limited data to select advertising 101 partners can use this purpose*",
+        "component": "Button",
+        "child": "c291",
+        "action": {
+          "event": {
+            "name": "activate",
+            "context": {
+              "label": "Like"
+            }
+          }
+        },
         "id": "c292"
       },
       {
-        "value": {
-          "@path": "/fields/switch"
-        },
-        "component": "CheckBox",
-        "label": "Use limited data to select advertising",
+        "component": "Text",
+        "text": "More",
         "id": "c293"
       },
       {
-        "component": "Text",
-        "text": "Switch Label",
+        "component": "Button",
+        "child": "c293",
+        "action": {
+          "event": {
+            "name": "activate",
+            "context": {
+              "label": "More"
+            }
+          }
+        },
         "id": "c294"
       },
       {
         "component": "Text",
-        "text": "Advertising presented to you on this service can be based on limited data, such as the website or app you are using, your non-precise location, your device type or which content you are (or have been) interacting with (for example, to limit the number of times an ad is presented to you).",
+        "text": "Pop",
         "id": "c295"
       },
       {
-        "component": "Text",
-        "text": "View Full Legal Text",
+        "component": "Button",
+        "child": "c295",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "/discover/sets/trending-by-genre:pop"
+            }
+          }
+        },
         "id": "c296"
       },
       {
-        "component": "Button",
-        "child": "c296",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "View Full Legal Text"
-            }
-          }
-        },
+        "component": "Text",
+        "text": "Trending",
         "id": "c297"
       },
       {
-        "component": "Text",
-        "text": "Object to Legitimate Interests",
+        "component": "Column",
+        "children": [
+          "c292",
+          "c294",
+          "c296",
+          "c297"
+        ],
         "id": "c298"
       },
       {
-        "component": "Button",
-        "child": "c298",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "Object to Legitimate Interests"
-            }
-          }
-        },
+        "component": "Text",
+        "text": "Like",
         "id": "c299"
       },
       {
-        "component": "Text",
-        "text": "Remove Objection",
-        "id": "c300"
-      },
-      {
         "component": "Button",
-        "child": "c300",
+        "child": "c299",
         "action": {
           "event": {
             "name": "activate",
             "context": {
-              "label": "Remove Objection"
+              "label": "Like"
             }
           }
         },
+        "id": "c300"
+      },
+      {
+        "component": "Text",
+        "text": "More",
         "id": "c301"
       },
       {
-        "component": "Text",
-        "text": "*Create profiles for personalised advertising 96 partners can use this purpose*",
+        "component": "Button",
+        "child": "c301",
+        "action": {
+          "event": {
+            "name": "activate",
+            "context": {
+              "label": "More"
+            }
+          }
+        },
         "id": "c302"
       },
       {
-        "value": {
-          "@path": "/fields/switch_2"
-        },
-        "component": "CheckBox",
-        "label": "Create profiles for personalised advertising",
+        "component": "Text",
+        "text": "Electronic",
         "id": "c303"
       },
       {
-        "component": "Text",
-        "text": "Switch Label",
+        "component": "Button",
+        "child": "c303",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "/discover/sets/trending-by-genre:electronic"
+            }
+          }
+        },
         "id": "c304"
       },
       {
         "component": "Text",
-        "text": "Information about your activity on this service (such as forms you submit, content you look at) can be stored and combined with other information about you (for example, information from your previous activity on this service and other websites or apps) or similar users. This is then used to build or improve a profile about you (that might include possible interests and personal aspects). Your profile can be used (also later) to present advertising that appears more relevant based on your possible interests by this and other entities.",
+        "text": "Trending",
         "id": "c305"
-      },
-      {
-        "component": "Text",
-        "text": "View Full Legal Text",
-        "id": "c306"
-      },
-      {
-        "component": "Button",
-        "child": "c306",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "View Full Legal Text"
-            }
-          }
-        },
-        "id": "c307"
       },
       {
         "component": "Column",
         "children": [
+          "c300",
           "c302",
-          "c303",
           "c304",
-          "c305",
-          "c307"
+          "c305"
         ],
+        "id": "c306"
+      },
+      {
+        "component": "List",
+        "children": [
+          "c274",
+          "c282",
+          "c290",
+          "c298",
+          "c306"
+        ],
+        "direction": "horizontal",
+        "align": "start",
+        "id": "c307"
+      },
+      {
+        "component": "Text",
+        "text": "*Go mobile*",
         "id": "c308"
       },
       {
         "component": "Text",
-        "text": "*Use profiles to select personalised advertising 95 partners can use this purpose*",
+        "text": "Download on the App Store",
         "id": "c309"
       },
       {
-        "value": {
-          "@path": "/fields/switch_3"
+        "component": "Button",
+        "child": "c309",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://itunes.apple.com/us/app/soundcloud/id336353151?mt=8"
+            }
+          }
         },
-        "component": "CheckBox",
-        "label": "Use profiles to select personalised advertising",
         "id": "c310"
       },
       {
         "component": "Text",
-        "text": "Switch Label",
+        "text": "Get it on Google Play",
         "id": "c311"
       },
       {
-        "component": "Text",
-        "text": "Advertising presented to you on this service can be based on your advertising profiles, which can reflect your activity on this service or other websites or apps (like the forms you submit, content you look at), possible interests and personal aspects.",
-        "id": "c312"
-      },
-      {
-        "component": "Text",
-        "text": "View Full Legal Text",
-        "id": "c313"
-      },
-      {
         "component": "Button",
-        "child": "c313",
+        "child": "c311",
+        "variant": "borderless",
         "action": {
           "event": {
-            "name": "activate",
+            "name": "navigate",
             "context": {
-              "label": "View Full Legal Text"
+              "href": "https://play.google.com/store/apps/details?id=com.soundcloud.android&hl=us&referrer=utm_source%3Dsoundcloud%26utm_medium%3Dweb%26utm_campaign%3Dweb_xsell_discover_page"
             }
           }
         },
-        "id": "c314"
+        "id": "c312"
       },
       {
         "component": "Column",
         "children": [
-          "c309",
+          "c308",
           "c310",
-          "c311",
-          "c312",
-          "c314"
+          "c312"
         ],
+        "id": "c313"
+      },
+      {
+        "component": "Text",
+        "text": "Legal",
+        "id": "c314"
+      },
+      {
+        "component": "Button",
+        "child": "c314",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "/terms-of-use"
+            }
+          }
+        },
         "id": "c315"
       },
       {
         "component": "Text",
-        "text": "*Create profiles to personalise content 33 partners can use this purpose*",
+        "text": "Privacy",
         "id": "c316"
       },
       {
-        "value": {
-          "@path": "/fields/switch_4"
+        "component": "Button",
+        "child": "c316",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "/pages/privacy"
+            }
+          }
         },
-        "component": "CheckBox",
-        "label": "Create profiles to personalise content",
         "id": "c317"
       },
       {
         "component": "Text",
-        "text": "Switch Label",
+        "text": "Cookie Policy",
         "id": "c318"
       },
       {
-        "component": "Text",
-        "text": "Information about your activity on this service (for instance, forms you submit, non-advertising content you look at) can be stored and combined with other information about you (such as your previous activity on this service or other websites or apps) or similar users. This is then used to build or improve a profile about you (which might for example include possible interests and personal aspects). Your profile can be used (also later) to present content that appears more relevant based on your possible interests, such as by adapting the order in which content is shown to you, so that it is even easier for you to find content that matches your interests.",
+        "component": "Button",
+        "child": "c318",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "/pages/cookies"
+            }
+          }
+        },
         "id": "c319"
       },
       {
         "component": "Text",
-        "text": "View Full Legal Text",
+        "text": "Cookie Manager",
         "id": "c320"
       },
       {
         "component": "Button",
         "child": "c320",
+        "variant": "borderless",
         "action": {
           "event": {
-            "name": "activate",
+            "name": "navigate",
             "context": {
-              "label": "View Full Legal Text"
+              "href": "#"
             }
           }
         },
         "id": "c321"
       },
       {
-        "component": "Column",
-        "children": [
-          "c316",
-          "c317",
-          "c318",
-          "c319",
-          "c321"
-        ],
+        "component": "Text",
+        "text": "Imprint",
         "id": "c322"
       },
       {
-        "component": "Text",
-        "text": "*Use profiles to select personalised content 31 partners can use this purpose*",
+        "component": "Button",
+        "child": "c322",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "/imprint"
+            }
+          }
+        },
         "id": "c323"
       },
       {
-        "value": {
-          "@path": "/fields/switch_5"
-        },
-        "component": "CheckBox",
-        "label": "Use profiles to select personalised content",
+        "component": "Text",
+        "text": "Artist Resources",
         "id": "c324"
       },
       {
-        "component": "Text",
-        "text": "Switch Label",
+        "component": "Button",
+        "child": "c324",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://soundcloud.com/getstarted/getheard"
+            }
+          }
+        },
         "id": "c325"
       },
       {
         "component": "Text",
-        "text": "Content presented to you on this service can be based on your content personalisation profiles, which can reflect your activity on this or other services (for instance, the forms you submit, content you look at), possible interests and personal aspects. This can for example be used to adapt the order in which content is shown to you, so that it is even easier for you to find (non-advertising) content that matches your interests.",
+        "text": "Newsroom",
         "id": "c326"
       },
       {
-        "component": "Text",
-        "text": "View Full Legal Text",
-        "id": "c327"
-      },
-      {
         "component": "Button",
-        "child": "c327",
+        "child": "c326",
+        "variant": "borderless",
         "action": {
           "event": {
-            "name": "activate",
+            "name": "navigate",
             "context": {
-              "label": "View Full Legal Text"
+              "href": "https://soundcloud.com/company/newsroom"
             }
           }
         },
+        "id": "c327"
+      },
+      {
+        "component": "Text",
+        "text": "Topics",
         "id": "c328"
       },
       {
-        "component": "Column",
-        "children": [
-          "c323",
-          "c324",
-          "c325",
-          "c326",
-          "c328"
-        ],
+        "component": "Button",
+        "child": "c328",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://soundcloud.com/topic"
+            }
+          }
+        },
         "id": "c329"
+      },
+      {
+        "component": "Text",
+        "text": "Charts",
+        "id": "c330"
+      },
+      {
+        "component": "Button",
+        "child": "c330",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "/charts/top"
+            }
+          }
+        },
+        "id": "c331"
+      },
+      {
+        "component": "Text",
+        "text": "Transparency Reports",
+        "id": "c332"
+      },
+      {
+        "component": "Button",
+        "child": "c332",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "/transparency-reports"
+            }
+          }
+        },
+        "id": "c333"
       },
       {
         "component": "List",
         "children": [
-          "c308",
           "c315",
-          "c322",
-          "c329"
+          "c317",
+          "c319",
+          "c321",
+          "c323",
+          "c325",
+          "c327",
+          "c329",
+          "c331",
+          "c333"
         ],
-        "id": "c330"
-      },
-      {
-        "component": "Text",
-        "text": "*Measure advertising performance 123 partners can use this purpose*",
-        "id": "c331"
-      },
-      {
-        "value": {
-          "@path": "/fields/switch_6"
-        },
-        "component": "CheckBox",
-        "label": "Measure advertising performance",
-        "id": "c332"
-      },
-      {
-        "component": "Text",
-        "text": "Switch Label",
-        "id": "c333"
-      },
-      {
-        "component": "Text",
-        "text": "Information regarding which advertising is presented to you and how you interact with it can be used to determine how well an advert has worked for you or other users and whether the goals of the advertising were reached. For instance, whether you saw an ad, whether you clicked on it, whether it led you to buy a product or visit a website, etc. This is very helpful to understand the relevance of advertising campaigns.",
+        "direction": "horizontal",
+        "align": "start",
         "id": "c334"
       },
       {
         "component": "Text",
-        "text": "View Full Legal Text",
+        "text": "English (US)",
         "id": "c335"
-      },
-      {
-        "component": "Button",
-        "child": "c335",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "View Full Legal Text"
-            }
-          }
-        },
-        "id": "c336"
-      },
-      {
-        "component": "Text",
-        "text": "Object to Legitimate Interests",
-        "id": "c337"
-      },
-      {
-        "component": "Button",
-        "child": "c337",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "Object to Legitimate Interests"
-            }
-          }
-        },
-        "id": "c338"
-      },
-      {
-        "component": "Text",
-        "text": "Remove Objection",
-        "id": "c339"
-      },
-      {
-        "component": "Button",
-        "child": "c339",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "Remove Objection"
-            }
-          }
-        },
-        "id": "c340"
       },
       {
         "component": "Column",
         "children": [
-          "c331",
-          "c332",
-          "c333",
+          "c32",
+          "c33",
+          "c89",
+          "c90",
+          "c146",
+          "c147",
+          "c203",
+          "c204",
+          "c265",
+          "c266",
+          "c307",
+          "c313",
           "c334",
-          "c336",
-          "c338",
-          "c340"
+          "c335"
         ],
+        "id": "c336"
+      },
+      {
+        "component": "Text",
+        "text": "Next up",
+        "id": "c337"
+      },
+      {
+        "component": "Text",
+        "text": "Clear",
+        "id": "c338"
+      },
+      {
+        "component": "Button",
+        "child": "c338",
+        "action": {
+          "event": {
+            "name": "activate",
+            "context": {
+              "label": "Clear"
+            }
+          }
+        },
+        "id": "c339"
+      },
+      {
+        "component": "Text",
+        "text": "Skip to previous",
+        "id": "c340"
+      },
+      {
+        "component": "Button",
+        "child": "c340",
+        "action": {
+          "event": {
+            "name": "activate",
+            "context": {
+              "label": "Skip to previous"
+            }
+          }
+        },
         "id": "c341"
       },
       {
         "component": "Text",
-        "text": "*Measure content performance 52 partners can use this purpose*",
+        "text": "Play current",
         "id": "c342"
       },
       {
-        "value": {
-          "@path": "/fields/switch_7"
+        "component": "Button",
+        "child": "c342",
+        "action": {
+          "event": {
+            "name": "activate",
+            "context": {
+              "label": "Play current"
+            }
+          }
         },
-        "component": "CheckBox",
-        "label": "Measure content performance",
         "id": "c343"
       },
       {
         "component": "Text",
-        "text": "Switch Label",
+        "text": "Skip to next",
         "id": "c344"
       },
       {
-        "component": "Text",
-        "text": "Information regarding which content is presented to you and how you interact with it can be used to determine whether the (non-advertising) content e.g. reached its intended audience and matched your interests. For instance, whether you read an article, watch a video, listen to a podcast or look at a product description, how long you spent on this service and the web pages you visit etc. This is very helpful to understand the relevance of (non-advertising) content that is shown to you.",
+        "component": "Button",
+        "child": "c344",
+        "action": {
+          "event": {
+            "name": "activate",
+            "context": {
+              "label": "Skip to next"
+            }
+          }
+        },
         "id": "c345"
       },
       {
         "component": "Text",
-        "text": "View Full Legal Text",
+        "text": "Shuffle",
         "id": "c346"
       },
       {
@@ -2990,7 +3200,7 @@
           "event": {
             "name": "activate",
             "context": {
-              "label": "View Full Legal Text"
+              "label": "Shuffle"
             }
           }
         },
@@ -2998,7 +3208,7 @@
       },
       {
         "component": "Text",
-        "text": "Object to Legitimate Interests",
+        "text": "Repeat track",
         "id": "c348"
       },
       {
@@ -3008,7 +3218,7 @@
           "event": {
             "name": "activate",
             "context": {
-              "label": "Object to Legitimate Interests"
+              "label": "Repeat track"
             }
           }
         },
@@ -3016,89 +3226,81 @@
       },
       {
         "component": "Text",
-        "text": "Remove Objection",
+        "text": "Volume",
         "id": "c350"
       },
       {
-        "component": "Button",
-        "child": "c350",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "Remove Objection"
-            }
-          }
-        },
+        "component": "Text",
+        "text": "Use shift and the arrow up and down keys to change the volume.",
         "id": "c351"
       },
       {
         "component": "Column",
         "children": [
-          "c342",
+          "c337",
+          "c339",
+          "c341",
           "c343",
-          "c344",
           "c345",
           "c347",
           "c349",
+          "c350",
           "c351"
         ],
         "id": "c352"
       },
       {
-        "component": "Text",
-        "text": "*Understand audiences through statistics or combinations of data from different sources 87 partners can use this purpose*",
+        "component": "Divider",
         "id": "c353"
       },
       {
-        "value": {
-          "@path": "/fields/switch_8"
-        },
-        "component": "CheckBox",
-        "label": "Understand audiences through statistics or combinations of data from different sources",
+        "component": "Text",
+        "text": "**Keep the scene alive & your vibe fresh**",
         "id": "c354"
       },
       {
         "component": "Text",
-        "text": "Switch Label",
+        "text": "131",
         "id": "c355"
       },
       {
         "component": "Text",
-        "text": "Reports can be generated based on the combination of data sets (like user profiles, statistics, market research, analytics data) regarding your interactions and those of other users with advertising or (non-advertising) content to identify common characteristics (for instance, to determine which target audiences are more receptive to an ad campaign or to certain contents).",
+        "text": "Privacy Policy",
         "id": "c356"
       },
       {
-        "component": "Text",
-        "text": "View Full Legal Text",
-        "id": "c357"
-      },
-      {
         "component": "Button",
-        "child": "c357",
+        "child": "c356",
+        "variant": "borderless",
         "action": {
           "event": {
-            "name": "activate",
+            "name": "navigate",
             "context": {
-              "label": "View Full Legal Text"
+              "href": "https://soundcloud.com/pages/privacy"
             }
           }
         },
+        "id": "c357"
+      },
+      {
+        "component": "Text",
+        "text": "**Personalized Ads**",
         "id": "c358"
       },
       {
         "component": "Text",
-        "text": "Object to Legitimate Interests",
+        "text": "List of Partners",
         "id": "c359"
       },
       {
         "component": "Button",
         "child": "c359",
+        "variant": "borderless",
         "action": {
           "event": {
-            "name": "activate",
+            "name": "navigate",
             "context": {
-              "label": "Object to Legitimate Interests"
+              "href": "#"
             }
           }
         },
@@ -3106,7 +3308,7 @@
       },
       {
         "component": "Text",
-        "text": "Remove Objection",
+        "text": "I accept",
         "id": "c361"
       },
       {
@@ -3116,177 +3318,162 @@
           "event": {
             "name": "activate",
             "context": {
-              "label": "Remove Objection"
+              "label": "I accept"
             }
           }
         },
         "id": "c362"
       },
       {
-        "component": "Column",
-        "children": [
-          "c353",
-          "c354",
-          "c355",
-          "c356",
-          "c358",
-          "c360",
-          "c362"
-        ],
+        "component": "Text",
+        "text": "Reject all",
         "id": "c363"
       },
       {
-        "component": "Text",
-        "text": "*Develop and improve services 105 partners can use this purpose*",
+        "component": "Button",
+        "child": "c363",
+        "action": {
+          "event": {
+            "name": "activate",
+            "context": {
+              "label": "Reject all"
+            }
+          }
+        },
         "id": "c364"
       },
       {
-        "value": {
-          "@path": "/fields/switch_9"
-        },
-        "component": "CheckBox",
-        "label": "Develop and improve services",
+        "component": "Text",
+        "text": "Manage preferences",
         "id": "c365"
       },
       {
-        "component": "Text",
-        "text": "Switch Label",
+        "component": "Button",
+        "child": "c365",
+        "action": {
+          "event": {
+            "name": "activate",
+            "context": {
+              "label": "Manage preferences"
+            }
+          }
+        },
         "id": "c366"
       },
       {
-        "component": "Text",
-        "text": "Information about your activity on this service, such as your interaction with ads or content, can be very helpful to improve products and services and to build new products and services based on user interactions, the type of audience, etc. This specific purpose does not include the development or improvement of user profiles and identifiers.",
+        "component": "Image",
+        "url": "https://cdn.cookielaw.org/logos/static/ot_company_logo.png",
+        "variant": "smallFeature",
+        "fit": "contain",
+        "description": "Company Logo",
         "id": "c367"
       },
       {
         "component": "Text",
-        "text": "View Full Legal Text",
+        "text": "**About Your Privacy**",
         "id": "c368"
       },
       {
-        "component": "Button",
-        "child": "c368",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "View Full Legal Text"
-            }
-          }
-        },
+        "component": "Text",
+        "text": "Read more about our Cookie Policy",
         "id": "c369"
       },
       {
-        "component": "Text",
-        "text": "Object to Legitimate Interests",
+        "component": "Button",
+        "child": "c369",
+        "variant": "borderless",
+        "action": {
+          "event": {
+            "name": "navigate",
+            "context": {
+              "href": "https://soundcloud.com/pages/cookies"
+            }
+          }
+        },
         "id": "c370"
       },
       {
-        "component": "Button",
-        "child": "c370",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "Object to Legitimate Interests"
-            }
-          }
-        },
+        "component": "Text",
+        "text": "Allow All",
         "id": "c371"
       },
       {
-        "component": "Text",
-        "text": "Remove Objection",
-        "id": "c372"
-      },
-      {
         "component": "Button",
-        "child": "c372",
+        "child": "c371",
         "action": {
           "event": {
             "name": "activate",
             "context": {
-              "label": "Remove Objection"
+              "label": "Allow All"
             }
           }
         },
+        "id": "c372"
+      },
+      {
+        "component": "Text",
+        "text": "**Manage Consent Preferences**",
         "id": "c373"
       },
       {
-        "component": "Column",
-        "children": [
-          "c364",
-          "c365",
-          "c366",
-          "c367",
-          "c369",
-          "c371",
-          "c373"
-        ],
+        "component": "Text",
+        "text": "*Strictly Necessary Cookies*",
         "id": "c374"
       },
       {
         "component": "Text",
-        "text": "*Use limited data to select content 21 partners can use this purpose*",
+        "text": "Always Active",
         "id": "c375"
       },
       {
-        "value": {
-          "@path": "/fields/switch_10"
-        },
-        "component": "CheckBox",
-        "label": "Use limited data to select content",
+        "component": "Text",
+        "text": "These cookies are necessary for the website to function and cannot be switched off in our systems. They are usually only set in response to actions made by you which amount to a request for services, such as setting your privacy preferences, logging in or filling in forms. You can set your browser to block these cookies, but some parts of the site will not then work.",
         "id": "c376"
       },
       {
         "component": "Text",
-        "text": "Switch Label",
+        "text": "Cookies Details",
         "id": "c377"
       },
       {
-        "component": "Text",
-        "text": "Content presented to you on this service can be based on limited data, such as the website or app you are using, your non-precise location, your device type, or which content you are (or have been) interacting with (for example, to limit the number of times a video or an article is presented to you).",
+        "component": "Button",
+        "child": "c377",
+        "action": {
+          "event": {
+            "name": "activate",
+            "context": {
+              "label": "Cookies Details"
+            }
+          }
+        },
         "id": "c378"
       },
       {
         "component": "Text",
-        "text": "View Full Legal Text",
+        "text": "*Functional Cookies*",
         "id": "c379"
       },
       {
-        "component": "Button",
-        "child": "c379",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "View Full Legal Text"
-            }
-          }
+        "value": {
+          "@path": "/fields/ot_group_id_C0003"
         },
+        "component": "CheckBox",
+        "label": "ot-group-id-C0003",
         "id": "c380"
       },
       {
         "component": "Text",
-        "text": "Object to Legitimate Interests",
+        "text": "Functional Cookies",
         "id": "c381"
       },
       {
-        "component": "Button",
-        "child": "c381",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "Object to Legitimate Interests"
-            }
-          }
-        },
+        "component": "Text",
+        "text": "These cookies enable the website to provide enhanced functionality and personalisation. They may be set by us or by third party providers whose services we have added to our pages. If you do not allow these cookies then some or all of these services may not function properly.",
         "id": "c382"
       },
       {
         "component": "Text",
-        "text": "Remove Objection",
+        "text": "Cookies Details",
         "id": "c383"
       },
       {
@@ -3296,7 +3483,7 @@
           "event": {
             "name": "activate",
             "context": {
-              "label": "Remove Objection"
+              "label": "Cookies Details"
             }
           }
         },
@@ -3305,150 +3492,158 @@
       {
         "component": "Column",
         "children": [
-          "c375",
-          "c376",
-          "c377",
-          "c378",
+          "c379",
           "c380",
+          "c381",
           "c382",
           "c384"
         ],
         "id": "c385"
       },
       {
-        "component": "List",
-        "children": [
-          "c341",
-          "c352",
-          "c363",
-          "c374",
-          "c385"
-        ],
+        "component": "Text",
+        "text": "*Targeting Cookies*",
         "id": "c386"
       },
       {
-        "component": "Text",
-        "text": "List of IAB Vendors",
+        "value": {
+          "@path": "/fields/ot_group_id_C0004"
+        },
+        "component": "CheckBox",
+        "label": "ot-group-id-C0004",
         "id": "c387"
       },
       {
-        "component": "Button",
-        "child": "c387",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "List of IAB Vendors"
-            }
-          }
-        },
+        "component": "Text",
+        "text": "Targeting Cookies",
         "id": "c388"
       },
       {
         "component": "Text",
-        "text": "*Use precise geolocation data 51 partners can use this special feature*",
+        "text": "These cookies may be set by us or by our advertising partners. They are used for targeted advertising or for other purposes related to our marketing efforts.",
         "id": "c389"
       },
       {
-        "value": {
-          "@path": "/fields/ot_group_id_ISF2V2_1"
-        },
-        "component": "CheckBox",
-        "label": "ot-group-id-ISF2V2_1",
+        "component": "Text",
+        "text": "Cookies Details",
         "id": "c390"
       },
       {
-        "component": "Text",
-        "text": "Use precise geolocation data",
+        "component": "Button",
+        "child": "c390",
+        "action": {
+          "event": {
+            "name": "activate",
+            "context": {
+              "label": "Cookies Details"
+            }
+          }
+        },
         "id": "c391"
       },
       {
-        "component": "Text",
-        "text": "With your acceptance, your precise location (within a radius of less than 500 metres) may be used in support of the purposes explained in this notice.",
+        "component": "Column",
+        "children": [
+          "c386",
+          "c387",
+          "c388",
+          "c389",
+          "c391"
+        ],
         "id": "c392"
       },
       {
         "component": "Text",
-        "text": "List of IAB Vendors",
+        "text": "*Performance Cookies*",
         "id": "c393"
       },
       {
-        "component": "Button",
-        "child": "c393",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "List of IAB Vendors"
-            }
-          }
+        "value": {
+          "@path": "/fields/ot_group_id_C0002"
         },
+        "component": "CheckBox",
+        "label": "ot-group-id-C0002",
         "id": "c394"
       },
       {
         "component": "Text",
-        "text": "*Identify devices based on information actively requested 16 partners can use this special feature*",
+        "text": "Performance Cookies",
         "id": "c395"
       },
       {
-        "value": {
-          "@path": "/fields/ot_group_id_ISF2V2_2"
-        },
-        "component": "CheckBox",
-        "label": "ot-group-id-ISF2V2_2",
+        "component": "Text",
+        "text": "These cookies allow us to count unique visits and traffic sources so we can measure and improve the performance of our site. They help us to know which pages are the most and least popular and see how visitors move around the site.",
         "id": "c396"
       },
       {
         "component": "Text",
-        "text": "Identify devices based on information actively requested",
+        "text": "Cookies Details",
         "id": "c397"
       },
       {
-        "component": "Text",
-        "text": "With your acceptance, certain characteristics specific to your device might be requested and used to distinguish it from other devices (such as the installed fonts or plugins, the resolution of your screen) in support of the purposes explained in this notice.",
-        "id": "c398"
-      },
-      {
-        "component": "Text",
-        "text": "List of IAB Vendors",
-        "id": "c399"
-      },
-      {
         "component": "Button",
-        "child": "c399",
+        "child": "c397",
         "action": {
           "event": {
             "name": "activate",
             "context": {
-              "label": "List of IAB Vendors"
+              "label": "Cookies Details"
             }
           }
         },
+        "id": "c398"
+      },
+      {
+        "component": "Column",
+        "children": [
+          "c393",
+          "c394",
+          "c395",
+          "c396",
+          "c398"
+        ],
+        "id": "c399"
+      },
+      {
+        "component": "List",
+        "children": [
+          "c385",
+          "c392",
+          "c399"
+        ],
         "id": "c400"
       },
       {
         "component": "Text",
-        "text": "*Ensure security, prevent and detect fraud, and fix errors 100 partners can use this special purpose*",
+        "text": "*Store and/or access information on a device 119 partners can use this purpose*",
         "id": "c401"
       },
       {
-        "component": "Text",
-        "text": "Always Active",
+        "value": {
+          "@path": "/fields/ot_group_id_IAB2V2_1"
+        },
+        "component": "CheckBox",
+        "label": "ot-group-id-IAB2V2_1",
         "id": "c402"
       },
       {
         "component": "Text",
-        "text": "Your data can be used to monitor for and prevent unusual and possibly fraudulent activity (for example, regarding advertising, ad clicks by bots), and ensure systems and processes work properly and securely. It can also be used to correct any problems you, the publisher or the advertiser may encounter in the delivery of content and ads and in your interaction with them.",
+        "text": "Store and/or access information on a device",
         "id": "c403"
       },
       {
         "component": "Text",
-        "text": "List of IAB Vendors",
+        "text": "Cookies, device or similar online identifiers (e.g. login-based identifiers, randomly assigned identifiers, network based identifiers) together with other information (e.g. browser type and information, language, screen size, supported technologies etc.) can be stored or read on your device to recognise it each time it connects to an app or to a website, for one or several of the purposes presented here.",
         "id": "c404"
       },
       {
+        "component": "Text",
+        "text": "List of IAB Vendors",
+        "id": "c405"
+      },
+      {
         "component": "Button",
-        "child": "c404",
+        "child": "c405",
         "action": {
           "event": {
             "name": "activate",
@@ -3457,16 +3652,16 @@
             }
           }
         },
-        "id": "c405"
+        "id": "c406"
       },
       {
         "component": "Text",
         "text": "| View Full Legal Text",
-        "id": "c406"
+        "id": "c407"
       },
       {
         "component": "Button",
-        "child": "c406",
+        "child": "c407",
         "action": {
           "event": {
             "name": "activate",
@@ -3475,77 +3670,70 @@
             }
           }
         },
-        "id": "c407"
-      },
-      {
-        "component": "Text",
-        "text": "*Deliver and present advertising and content 92 partners can use this special purpose*",
         "id": "c408"
       },
       {
         "component": "Text",
-        "text": "Always Active",
+        "text": "*Personalised advertising and content, advertising and content measurement, audience research and services development 129 partners can use this purpose*",
         "id": "c409"
       },
       {
-        "component": "Text",
-        "text": "Certain information (like an IP address or device capabilities) is used to ensure the technical compatibility of the content or advertising, and to facilitate the transmission of the content or ad to your device.",
+        "value": {
+          "@path": "/fields/ot_group_id_V2STACK42"
+        },
+        "component": "CheckBox",
+        "label": "ot-group-id-V2STACK42",
         "id": "c410"
       },
       {
         "component": "Text",
-        "text": "List of IAB Vendors",
+        "text": "Personalised advertising and content, advertising and content measurement, audience research and services development",
         "id": "c411"
       },
       {
-        "component": "Button",
-        "child": "c411",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "List of IAB Vendors"
-            }
-          }
-        },
+        "component": "Text",
+        "text": "*Use limited data to select advertising 101 partners can use this purpose*",
         "id": "c412"
       },
       {
-        "component": "Text",
-        "text": "| View Full Legal Text",
+        "value": {
+          "@path": "/fields/switch"
+        },
+        "component": "CheckBox",
+        "label": "Use limited data to select advertising",
         "id": "c413"
       },
       {
-        "component": "Button",
-        "child": "c413",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "| View Full Legal Text"
-            }
-          }
-        },
+        "component": "Text",
+        "text": "Switch Label",
         "id": "c414"
       },
       {
         "component": "Text",
-        "text": "*Match and combine data from other data sources 88 partners can use this feature*",
+        "text": "Advertising presented to you on this service can be based on limited data, such as the website or app you are using, your non-precise location, your device type or which content you are (or have been) interacting with (for example, to limit the number of times an ad is presented to you).",
         "id": "c415"
       },
       {
         "component": "Text",
-        "text": "Always Active",
+        "text": "View Full Legal Text",
         "id": "c416"
       },
       {
-        "component": "Text",
-        "text": "Information about your activity on this service may be matched and combined with other information relating to you and originating from various sources (for instance your activity on a separate online service, your use of a loyalty card in-store, or your answers to a survey), in support of the purposes explained in this notice.",
+        "component": "Button",
+        "child": "c416",
+        "action": {
+          "event": {
+            "name": "activate",
+            "context": {
+              "label": "View Full Legal Text"
+            }
+          }
+        },
         "id": "c417"
       },
       {
         "component": "Text",
-        "text": "List of IAB Vendors",
+        "text": "Object to Legitimate Interests",
         "id": "c418"
       },
       {
@@ -3555,7 +3743,7 @@
           "event": {
             "name": "activate",
             "context": {
-              "label": "List of IAB Vendors"
+              "label": "Object to Legitimate Interests"
             }
           }
         },
@@ -3563,7 +3751,7 @@
       },
       {
         "component": "Text",
-        "text": "| View Full Legal Text",
+        "text": "Remove Objection",
         "id": "c420"
       },
       {
@@ -3573,7 +3761,7 @@
           "event": {
             "name": "activate",
             "context": {
-              "label": "| View Full Legal Text"
+              "label": "Remove Objection"
             }
           }
         },
@@ -3581,151 +3769,134 @@
       },
       {
         "component": "Text",
-        "text": "| Features",
+        "text": "*Create profiles for personalised advertising 96 partners can use this purpose*",
         "id": "c422"
       },
       {
-        "component": "Button",
-        "child": "c422",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "| Features"
-            }
-          }
+        "value": {
+          "@path": "/fields/switch_2"
         },
+        "component": "CheckBox",
+        "label": "Create profiles for personalised advertising",
         "id": "c423"
       },
       {
-        "component": "Column",
-        "children": [
-          "c415",
-          "c416",
-          "c417",
-          "c419",
-          "c421",
-          "c423"
-        ],
+        "component": "Text",
+        "text": "Switch Label",
         "id": "c424"
       },
       {
         "component": "Text",
-        "text": "*Link different devices 86 partners can use this feature*",
+        "text": "Information about your activity on this service (such as forms you submit, content you look at) can be stored and combined with other information about you (for example, information from your previous activity on this service and other websites or apps) or similar users. This is then used to build or improve a profile about you (that might include possible interests and personal aspects). Your profile can be used (also later) to present advertising that appears more relevant based on your possible interests by this and other entities.",
         "id": "c425"
       },
       {
         "component": "Text",
-        "text": "Always Active",
+        "text": "View Full Legal Text",
         "id": "c426"
       },
       {
-        "component": "Text",
-        "text": "In support of the purposes explained in this notice, your device might be considered as likely linked to other devices that belong to you or your household (for instance because you are logged in to the same service on both your phone and your computer, or because you may use the same Internet connection on both devices).",
+        "component": "Button",
+        "child": "c426",
+        "action": {
+          "event": {
+            "name": "activate",
+            "context": {
+              "label": "View Full Legal Text"
+            }
+          }
+        },
         "id": "c427"
-      },
-      {
-        "component": "Text",
-        "text": "List of IAB Vendors",
-        "id": "c428"
-      },
-      {
-        "component": "Button",
-        "child": "c428",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "List of IAB Vendors"
-            }
-          }
-        },
-        "id": "c429"
-      },
-      {
-        "component": "Text",
-        "text": "| View Full Legal Text",
-        "id": "c430"
-      },
-      {
-        "component": "Button",
-        "child": "c430",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "| View Full Legal Text"
-            }
-          }
-        },
-        "id": "c431"
-      },
-      {
-        "component": "Text",
-        "text": "| Features",
-        "id": "c432"
-      },
-      {
-        "component": "Button",
-        "child": "c432",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "| Features"
-            }
-          }
-        },
-        "id": "c433"
       },
       {
         "component": "Column",
         "children": [
+          "c422",
+          "c423",
+          "c424",
           "c425",
-          "c426",
-          "c427",
-          "c429",
-          "c431",
-          "c433"
+          "c427"
         ],
-        "id": "c434"
+        "id": "c428"
       },
       {
         "component": "Text",
-        "text": "*Identify devices based on information transmitted automatically 90 partners can use this feature*",
-        "id": "c435"
+        "text": "*Use profiles to select personalised advertising 95 partners can use this purpose*",
+        "id": "c429"
+      },
+      {
+        "value": {
+          "@path": "/fields/switch_3"
+        },
+        "component": "CheckBox",
+        "label": "Use profiles to select personalised advertising",
+        "id": "c430"
       },
       {
         "component": "Text",
-        "text": "Always Active",
-        "id": "c436"
+        "text": "Switch Label",
+        "id": "c431"
       },
       {
         "component": "Text",
-        "text": "Your device might be distinguished from other devices based on information it automatically sends when accessing the Internet (for instance, the IP address of your Internet connection or the type of browser you are using) in support of the purposes exposed in this notice.",
-        "id": "c437"
+        "text": "Advertising presented to you on this service can be based on your advertising profiles, which can reflect your activity on this service or other websites or apps (like the forms you submit, content you look at), possible interests and personal aspects.",
+        "id": "c432"
       },
       {
         "component": "Text",
-        "text": "List of IAB Vendors",
-        "id": "c438"
+        "text": "View Full Legal Text",
+        "id": "c433"
       },
       {
         "component": "Button",
-        "child": "c438",
+        "child": "c433",
         "action": {
           "event": {
             "name": "activate",
             "context": {
-              "label": "List of IAB Vendors"
+              "label": "View Full Legal Text"
             }
           }
         },
+        "id": "c434"
+      },
+      {
+        "component": "Column",
+        "children": [
+          "c429",
+          "c430",
+          "c431",
+          "c432",
+          "c434"
+        ],
+        "id": "c435"
+      },
+      {
+        "component": "Text",
+        "text": "*Create profiles to personalise content 33 partners can use this purpose*",
+        "id": "c436"
+      },
+      {
+        "value": {
+          "@path": "/fields/switch_4"
+        },
+        "component": "CheckBox",
+        "label": "Create profiles to personalise content",
+        "id": "c437"
+      },
+      {
+        "component": "Text",
+        "text": "Switch Label",
+        "id": "c438"
+      },
+      {
+        "component": "Text",
+        "text": "Information about your activity on this service (for instance, forms you submit, non-advertising content you look at) can be stored and combined with other information about you (such as your previous activity on this service or other websites or apps) or similar users. This is then used to build or improve a profile about you (which might for example include possible interests and personal aspects). Your profile can be used (also later) to present content that appears more relevant based on your possible interests, such as by adapting the order in which content is shown to you, so that it is even easier for you to find content that matches your interests.",
         "id": "c439"
       },
       {
         "component": "Text",
-        "text": "| View Full Legal Text",
+        "text": "View Full Legal Text",
         "id": "c440"
       },
       {
@@ -3735,74 +3906,554 @@
           "event": {
             "name": "activate",
             "context": {
-              "label": "| View Full Legal Text"
+              "label": "View Full Legal Text"
             }
           }
         },
         "id": "c441"
       },
       {
-        "component": "Text",
-        "text": "| Features",
+        "component": "Column",
+        "children": [
+          "c436",
+          "c437",
+          "c438",
+          "c439",
+          "c441"
+        ],
         "id": "c442"
       },
       {
-        "component": "Button",
-        "child": "c442",
-        "action": {
-          "event": {
-            "name": "activate",
-            "context": {
-              "label": "| Features"
-            }
-          }
-        },
+        "component": "Text",
+        "text": "*Use profiles to select personalised content 31 partners can use this purpose*",
         "id": "c443"
       },
       {
-        "component": "Column",
-        "children": [
-          "c435",
-          "c436",
-          "c437",
-          "c439",
-          "c441",
-          "c443"
-        ],
+        "value": {
+          "@path": "/fields/switch_5"
+        },
+        "component": "CheckBox",
+        "label": "Use profiles to select personalised content",
         "id": "c444"
       },
       {
-        "component": "List",
-        "children": [
-          "c424",
-          "c434",
-          "c444"
-        ],
+        "component": "Text",
+        "text": "Switch Label",
         "id": "c445"
       },
       {
         "component": "Text",
-        "text": "*Save and communicate privacy choices 80 partners can use this special purpose*",
+        "text": "Content presented to you on this service can be based on your content personalisation profiles, which can reflect your activity on this or other services (for instance, the forms you submit, content you look at), possible interests and personal aspects. This can for example be used to adapt the order in which content is shown to you, so that it is even easier for you to find (non-advertising) content that matches your interests.",
         "id": "c446"
       },
       {
         "component": "Text",
-        "text": "Always Active",
+        "text": "View Full Legal Text",
         "id": "c447"
       },
       {
-        "component": "Text",
-        "text": "The choices you make regarding the purposes and entities listed in this notice are saved and made available to those entities in the form of digital signals (such as a string of characters). This is necessary in order to enable both this service and those entities to respect such choices.",
+        "component": "Button",
+        "child": "c447",
+        "action": {
+          "event": {
+            "name": "activate",
+            "context": {
+              "label": "View Full Legal Text"
+            }
+          }
+        },
         "id": "c448"
+      },
+      {
+        "component": "Column",
+        "children": [
+          "c443",
+          "c444",
+          "c445",
+          "c446",
+          "c448"
+        ],
+        "id": "c449"
+      },
+      {
+        "component": "List",
+        "children": [
+          "c428",
+          "c435",
+          "c442",
+          "c449"
+        ],
+        "id": "c450"
+      },
+      {
+        "component": "Text",
+        "text": "*Measure advertising performance 123 partners can use this purpose*",
+        "id": "c451"
+      },
+      {
+        "value": {
+          "@path": "/fields/switch_6"
+        },
+        "component": "CheckBox",
+        "label": "Measure advertising performance",
+        "id": "c452"
+      },
+      {
+        "component": "Text",
+        "text": "Switch Label",
+        "id": "c453"
+      },
+      {
+        "component": "Text",
+        "text": "Information regarding which advertising is presented to you and how you interact with it can be used to determine how well an advert has worked for you or other users and whether the goals of the advertising were reached. For instance, whether you saw an ad, whether you clicked on it, whether it led you to buy a product or visit a website, etc. This is very helpful to understand the relevance of advertising campaigns.",
+        "id": "c454"
+      },
+      {
+        "component": "Text",
+        "text": "View Full Legal Text",
+        "id": "c455"
+      },
+      {
+        "component": "Button",
+        "child": "c455",
+        "action": {
+          "event": {
+            "name": "activate",
+            "context": {
+              "label": "View Full Legal Text"
+            }
+          }
+        },
+        "id": "c456"
+      },
+      {
+        "component": "Text",
+        "text": "Object to Legitimate Interests",
+        "id": "c457"
+      },
+      {
+        "component": "Button",
+        "child": "c457",
+        "action": {
+          "event": {
+            "name": "activate",
+            "context": {
+              "label": "Object to Legitimate Interests"
+            }
+          }
+        },
+        "id": "c458"
+      },
+      {
+        "component": "Text",
+        "text": "Remove Objection",
+        "id": "c459"
+      },
+      {
+        "component": "Button",
+        "child": "c459",
+        "action": {
+          "event": {
+            "name": "activate",
+            "context": {
+              "label": "Remove Objection"
+            }
+          }
+        },
+        "id": "c460"
+      },
+      {
+        "component": "Column",
+        "children": [
+          "c451",
+          "c452",
+          "c453",
+          "c454",
+          "c456",
+          "c458",
+          "c460"
+        ],
+        "id": "c461"
+      },
+      {
+        "component": "Text",
+        "text": "*Measure content performance 52 partners can use this purpose*",
+        "id": "c462"
+      },
+      {
+        "value": {
+          "@path": "/fields/switch_7"
+        },
+        "component": "CheckBox",
+        "label": "Measure content performance",
+        "id": "c463"
+      },
+      {
+        "component": "Text",
+        "text": "Switch Label",
+        "id": "c464"
+      },
+      {
+        "component": "Text",
+        "text": "Information regarding which content is presented to you and how you interact with it can be used to determine whether the (non-advertising) content e.g. reached its intended audience and matched your interests. For instance, whether you read an article, watch a video, listen to a podcast or look at a product description, how long you spent on this service and the web pages you visit etc. This is very helpful to understand the relevance of (non-advertising) content that is shown to you.",
+        "id": "c465"
+      },
+      {
+        "component": "Text",
+        "text": "View Full Legal Text",
+        "id": "c466"
+      },
+      {
+        "component": "Button",
+        "child": "c466",
+        "action": {
+          "event": {
+            "name": "activate",
+            "context": {
+              "label": "View Full Legal Text"
+            }
+          }
+        },
+        "id": "c467"
+      },
+      {
+        "component": "Text",
+        "text": "Object to Legitimate Interests",
+        "id": "c468"
+      },
+      {
+        "component": "Button",
+        "child": "c468",
+        "action": {
+          "event": {
+            "name": "activate",
+            "context": {
+              "label": "Object to Legitimate Interests"
+            }
+          }
+        },
+        "id": "c469"
+      },
+      {
+        "component": "Text",
+        "text": "Remove Objection",
+        "id": "c470"
+      },
+      {
+        "component": "Button",
+        "child": "c470",
+        "action": {
+          "event": {
+            "name": "activate",
+            "context": {
+              "label": "Remove Objection"
+            }
+          }
+        },
+        "id": "c471"
+      },
+      {
+        "component": "Column",
+        "children": [
+          "c462",
+          "c463",
+          "c464",
+          "c465",
+          "c467",
+          "c469",
+          "c471"
+        ],
+        "id": "c472"
+      },
+      {
+        "component": "Text",
+        "text": "*Understand audiences through statistics or combinations of data from different sources 87 partners can use this purpose*",
+        "id": "c473"
+      },
+      {
+        "value": {
+          "@path": "/fields/switch_8"
+        },
+        "component": "CheckBox",
+        "label": "Understand audiences through statistics or combinations of data from different sources",
+        "id": "c474"
+      },
+      {
+        "component": "Text",
+        "text": "Switch Label",
+        "id": "c475"
+      },
+      {
+        "component": "Text",
+        "text": "Reports can be generated based on the combination of data sets (like user profiles, statistics, market research, analytics data) regarding your interactions and those of other users with advertising or (non-advertising) content to identify common characteristics (for instance, to determine which target audiences are more receptive to an ad campaign or to certain contents).",
+        "id": "c476"
+      },
+      {
+        "component": "Text",
+        "text": "View Full Legal Text",
+        "id": "c477"
+      },
+      {
+        "component": "Button",
+        "child": "c477",
+        "action": {
+          "event": {
+            "name": "activate",
+            "context": {
+              "label": "View Full Legal Text"
+            }
+          }
+        },
+        "id": "c478"
+      },
+      {
+        "component": "Text",
+        "text": "Object to Legitimate Interests",
+        "id": "c479"
+      },
+      {
+        "component": "Button",
+        "child": "c479",
+        "action": {
+          "event": {
+            "name": "activate",
+            "context": {
+              "label": "Object to Legitimate Interests"
+            }
+          }
+        },
+        "id": "c480"
+      },
+      {
+        "component": "Text",
+        "text": "Remove Objection",
+        "id": "c481"
+      },
+      {
+        "component": "Button",
+        "child": "c481",
+        "action": {
+          "event": {
+            "name": "activate",
+            "context": {
+              "label": "Remove Objection"
+            }
+          }
+        },
+        "id": "c482"
+      },
+      {
+        "component": "Column",
+        "children": [
+          "c473",
+          "c474",
+          "c475",
+          "c476",
+          "c478",
+          "c480",
+          "c482"
+        ],
+        "id": "c483"
+      },
+      {
+        "component": "Text",
+        "text": "*Develop and improve services 105 partners can use this purpose*",
+        "id": "c484"
+      },
+      {
+        "value": {
+          "@path": "/fields/switch_9"
+        },
+        "component": "CheckBox",
+        "label": "Develop and improve services",
+        "id": "c485"
+      },
+      {
+        "component": "Text",
+        "text": "Switch Label",
+        "id": "c486"
+      },
+      {
+        "component": "Text",
+        "text": "Information about your activity on this service, such as your interaction with ads or content, can be very helpful to improve products and services and to build new products and services based on user interactions, the type of audience, etc. This specific purpose does not include the development or improvement of user profiles and identifiers.",
+        "id": "c487"
+      },
+      {
+        "component": "Text",
+        "text": "View Full Legal Text",
+        "id": "c488"
+      },
+      {
+        "component": "Button",
+        "child": "c488",
+        "action": {
+          "event": {
+            "name": "activate",
+            "context": {
+              "label": "View Full Legal Text"
+            }
+          }
+        },
+        "id": "c489"
+      },
+      {
+        "component": "Text",
+        "text": "Object to Legitimate Interests",
+        "id": "c490"
+      },
+      {
+        "component": "Button",
+        "child": "c490",
+        "action": {
+          "event": {
+            "name": "activate",
+            "context": {
+              "label": "Object to Legitimate Interests"
+            }
+          }
+        },
+        "id": "c491"
+      },
+      {
+        "component": "Text",
+        "text": "Remove Objection",
+        "id": "c492"
+      },
+      {
+        "component": "Button",
+        "child": "c492",
+        "action": {
+          "event": {
+            "name": "activate",
+            "context": {
+              "label": "Remove Objection"
+            }
+          }
+        },
+        "id": "c493"
+      },
+      {
+        "component": "Column",
+        "children": [
+          "c484",
+          "c485",
+          "c486",
+          "c487",
+          "c489",
+          "c491",
+          "c493"
+        ],
+        "id": "c494"
+      },
+      {
+        "component": "Text",
+        "text": "*Use limited data to select content 21 partners can use this purpose*",
+        "id": "c495"
+      },
+      {
+        "value": {
+          "@path": "/fields/switch_10"
+        },
+        "component": "CheckBox",
+        "label": "Use limited data to select content",
+        "id": "c496"
+      },
+      {
+        "component": "Text",
+        "text": "Switch Label",
+        "id": "c497"
+      },
+      {
+        "component": "Text",
+        "text": "Content presented to you on this service can be based on limited data, such as the website or app you are using, your non-precise location, your device type, or which content you are (or have been) interacting with (for example, to limit the number of times a video or an article is presented to you).",
+        "id": "c498"
+      },
+      {
+        "component": "Text",
+        "text": "View Full Legal Text",
+        "id": "c499"
+      },
+      {
+        "component": "Button",
+        "child": "c499",
+        "action": {
+          "event": {
+            "name": "activate",
+            "context": {
+              "label": "View Full Legal Text"
+            }
+          }
+        },
+        "id": "c500"
+      },
+      {
+        "component": "Text",
+        "text": "Object to Legitimate Interests",
+        "id": "c501"
+      },
+      {
+        "component": "Button",
+        "child": "c501",
+        "action": {
+          "event": {
+            "name": "activate",
+            "context": {
+              "label": "Object to Legitimate Interests"
+            }
+          }
+        },
+        "id": "c502"
+      },
+      {
+        "component": "Text",
+        "text": "Remove Objection",
+        "id": "c503"
+      },
+      {
+        "component": "Button",
+        "child": "c503",
+        "action": {
+          "event": {
+            "name": "activate",
+            "context": {
+              "label": "Remove Objection"
+            }
+          }
+        },
+        "id": "c504"
+      },
+      {
+        "component": "Column",
+        "children": [
+          "c495",
+          "c496",
+          "c497",
+          "c498",
+          "c500",
+          "c502",
+          "c504"
+        ],
+        "id": "c505"
+      },
+      {
+        "component": "List",
+        "children": [
+          "c461",
+          "c472",
+          "c483",
+          "c494",
+          "c505"
+        ],
+        "id": "c506"
       },
       {
         "component": "Text",
         "text": "List of IAB Vendors",
-        "id": "c449"
+        "id": "c507"
       },
       {
         "component": "Button",
-        "child": "c449",
+        "child": "c507",
         "action": {
           "event": {
             "name": "activate",
@@ -3811,16 +4462,131 @@
             }
           }
         },
-        "id": "c450"
+        "id": "c508"
+      },
+      {
+        "component": "Text",
+        "text": "*Use precise geolocation data 51 partners can use this special feature*",
+        "id": "c509"
+      },
+      {
+        "value": {
+          "@path": "/fields/ot_group_id_ISF2V2_1"
+        },
+        "component": "CheckBox",
+        "label": "ot-group-id-ISF2V2_1",
+        "id": "c510"
+      },
+      {
+        "component": "Text",
+        "text": "Use precise geolocation data",
+        "id": "c511"
+      },
+      {
+        "component": "Text",
+        "text": "With your acceptance, your precise location (within a radius of less than 500 metres) may be used in support of the purposes explained in this notice.",
+        "id": "c512"
+      },
+      {
+        "component": "Text",
+        "text": "List of IAB Vendors",
+        "id": "c513"
+      },
+      {
+        "component": "Button",
+        "child": "c513",
+        "action": {
+          "event": {
+            "name": "activate",
+            "context": {
+              "label": "List of IAB Vendors"
+            }
+          }
+        },
+        "id": "c514"
+      },
+      {
+        "component": "Text",
+        "text": "*Identify devices based on information actively requested 16 partners can use this special feature*",
+        "id": "c515"
+      },
+      {
+        "value": {
+          "@path": "/fields/ot_group_id_ISF2V2_2"
+        },
+        "component": "CheckBox",
+        "label": "ot-group-id-ISF2V2_2",
+        "id": "c516"
+      },
+      {
+        "component": "Text",
+        "text": "Identify devices based on information actively requested",
+        "id": "c517"
+      },
+      {
+        "component": "Text",
+        "text": "With your acceptance, certain characteristics specific to your device might be requested and used to distinguish it from other devices (such as the installed fonts or plugins, the resolution of your screen) in support of the purposes explained in this notice.",
+        "id": "c518"
+      },
+      {
+        "component": "Text",
+        "text": "List of IAB Vendors",
+        "id": "c519"
+      },
+      {
+        "component": "Button",
+        "child": "c519",
+        "action": {
+          "event": {
+            "name": "activate",
+            "context": {
+              "label": "List of IAB Vendors"
+            }
+          }
+        },
+        "id": "c520"
+      },
+      {
+        "component": "Text",
+        "text": "*Ensure security, prevent and detect fraud, and fix errors 100 partners can use this special purpose*",
+        "id": "c521"
+      },
+      {
+        "component": "Text",
+        "text": "Always Active",
+        "id": "c522"
+      },
+      {
+        "component": "Text",
+        "text": "Your data can be used to monitor for and prevent unusual and possibly fraudulent activity (for example, regarding advertising, ad clicks by bots), and ensure systems and processes work properly and securely. It can also be used to correct any problems you, the publisher or the advertiser may encounter in the delivery of content and ads and in your interaction with them.",
+        "id": "c523"
+      },
+      {
+        "component": "Text",
+        "text": "List of IAB Vendors",
+        "id": "c524"
+      },
+      {
+        "component": "Button",
+        "child": "c524",
+        "action": {
+          "event": {
+            "name": "activate",
+            "context": {
+              "label": "List of IAB Vendors"
+            }
+          }
+        },
+        "id": "c525"
       },
       {
         "component": "Text",
         "text": "| View Full Legal Text",
-        "id": "c451"
+        "id": "c526"
       },
       {
         "component": "Button",
-        "child": "c451",
+        "child": "c526",
         "action": {
           "event": {
             "name": "activate",
@@ -3829,73 +4595,427 @@
             }
           }
         },
-        "id": "c452"
+        "id": "c527"
+      },
+      {
+        "component": "Text",
+        "text": "*Deliver and present advertising and content 92 partners can use this special purpose*",
+        "id": "c528"
+      },
+      {
+        "component": "Text",
+        "text": "Always Active",
+        "id": "c529"
+      },
+      {
+        "component": "Text",
+        "text": "Certain information (like an IP address or device capabilities) is used to ensure the technical compatibility of the content or advertising, and to facilitate the transmission of the content or ad to your device.",
+        "id": "c530"
+      },
+      {
+        "component": "Text",
+        "text": "List of IAB Vendors",
+        "id": "c531"
+      },
+      {
+        "component": "Button",
+        "child": "c531",
+        "action": {
+          "event": {
+            "name": "activate",
+            "context": {
+              "label": "List of IAB Vendors"
+            }
+          }
+        },
+        "id": "c532"
+      },
+      {
+        "component": "Text",
+        "text": "| View Full Legal Text",
+        "id": "c533"
+      },
+      {
+        "component": "Button",
+        "child": "c533",
+        "action": {
+          "event": {
+            "name": "activate",
+            "context": {
+              "label": "| View Full Legal Text"
+            }
+          }
+        },
+        "id": "c534"
+      },
+      {
+        "component": "Text",
+        "text": "*Match and combine data from other data sources 88 partners can use this feature*",
+        "id": "c535"
+      },
+      {
+        "component": "Text",
+        "text": "Always Active",
+        "id": "c536"
+      },
+      {
+        "component": "Text",
+        "text": "Information about your activity on this service may be matched and combined with other information relating to you and originating from various sources (for instance your activity on a separate online service, your use of a loyalty card in-store, or your answers to a survey), in support of the purposes explained in this notice.",
+        "id": "c537"
+      },
+      {
+        "component": "Text",
+        "text": "List of IAB Vendors",
+        "id": "c538"
+      },
+      {
+        "component": "Button",
+        "child": "c538",
+        "action": {
+          "event": {
+            "name": "activate",
+            "context": {
+              "label": "List of IAB Vendors"
+            }
+          }
+        },
+        "id": "c539"
+      },
+      {
+        "component": "Text",
+        "text": "| View Full Legal Text",
+        "id": "c540"
+      },
+      {
+        "component": "Button",
+        "child": "c540",
+        "action": {
+          "event": {
+            "name": "activate",
+            "context": {
+              "label": "| View Full Legal Text"
+            }
+          }
+        },
+        "id": "c541"
+      },
+      {
+        "component": "Text",
+        "text": "| Features",
+        "id": "c542"
+      },
+      {
+        "component": "Button",
+        "child": "c542",
+        "action": {
+          "event": {
+            "name": "activate",
+            "context": {
+              "label": "| Features"
+            }
+          }
+        },
+        "id": "c543"
       },
       {
         "component": "Column",
         "children": [
-          "c253",
-          "c254",
-          "c255",
-          "c256",
-          "c258",
-          "c280",
-          "c281",
-          "c282",
-          "c283",
-          "c284",
-          "c286",
-          "c288",
-          "c289",
-          "c290",
-          "c291",
-          "c292",
-          "c293",
-          "c294",
-          "c295",
-          "c297",
-          "c299",
-          "c301",
-          "c330",
-          "c386",
-          "c388",
-          "c389",
-          "c390",
-          "c391",
-          "c392",
-          "c394",
-          "c395",
-          "c396",
-          "c397",
-          "c398",
+          "c535",
+          "c536",
+          "c537",
+          "c539",
+          "c541",
+          "c543"
+        ],
+        "id": "c544"
+      },
+      {
+        "component": "Text",
+        "text": "*Link different devices 86 partners can use this feature*",
+        "id": "c545"
+      },
+      {
+        "component": "Text",
+        "text": "Always Active",
+        "id": "c546"
+      },
+      {
+        "component": "Text",
+        "text": "In support of the purposes explained in this notice, your device might be considered as likely linked to other devices that belong to you or your household (for instance because you are logged in to the same service on both your phone and your computer, or because you may use the same Internet connection on both devices).",
+        "id": "c547"
+      },
+      {
+        "component": "Text",
+        "text": "List of IAB Vendors",
+        "id": "c548"
+      },
+      {
+        "component": "Button",
+        "child": "c548",
+        "action": {
+          "event": {
+            "name": "activate",
+            "context": {
+              "label": "List of IAB Vendors"
+            }
+          }
+        },
+        "id": "c549"
+      },
+      {
+        "component": "Text",
+        "text": "| View Full Legal Text",
+        "id": "c550"
+      },
+      {
+        "component": "Button",
+        "child": "c550",
+        "action": {
+          "event": {
+            "name": "activate",
+            "context": {
+              "label": "| View Full Legal Text"
+            }
+          }
+        },
+        "id": "c551"
+      },
+      {
+        "component": "Text",
+        "text": "| Features",
+        "id": "c552"
+      },
+      {
+        "component": "Button",
+        "child": "c552",
+        "action": {
+          "event": {
+            "name": "activate",
+            "context": {
+              "label": "| Features"
+            }
+          }
+        },
+        "id": "c553"
+      },
+      {
+        "component": "Column",
+        "children": [
+          "c545",
+          "c546",
+          "c547",
+          "c549",
+          "c551",
+          "c553"
+        ],
+        "id": "c554"
+      },
+      {
+        "component": "Text",
+        "text": "*Identify devices based on information transmitted automatically 90 partners can use this feature*",
+        "id": "c555"
+      },
+      {
+        "component": "Text",
+        "text": "Always Active",
+        "id": "c556"
+      },
+      {
+        "component": "Text",
+        "text": "Your device might be distinguished from other devices based on information it automatically sends when accessing the Internet (for instance, the IP address of your Internet connection or the type of browser you are using) in support of the purposes exposed in this notice.",
+        "id": "c557"
+      },
+      {
+        "component": "Text",
+        "text": "List of IAB Vendors",
+        "id": "c558"
+      },
+      {
+        "component": "Button",
+        "child": "c558",
+        "action": {
+          "event": {
+            "name": "activate",
+            "context": {
+              "label": "List of IAB Vendors"
+            }
+          }
+        },
+        "id": "c559"
+      },
+      {
+        "component": "Text",
+        "text": "| View Full Legal Text",
+        "id": "c560"
+      },
+      {
+        "component": "Button",
+        "child": "c560",
+        "action": {
+          "event": {
+            "name": "activate",
+            "context": {
+              "label": "| View Full Legal Text"
+            }
+          }
+        },
+        "id": "c561"
+      },
+      {
+        "component": "Text",
+        "text": "| Features",
+        "id": "c562"
+      },
+      {
+        "component": "Button",
+        "child": "c562",
+        "action": {
+          "event": {
+            "name": "activate",
+            "context": {
+              "label": "| Features"
+            }
+          }
+        },
+        "id": "c563"
+      },
+      {
+        "component": "Column",
+        "children": [
+          "c555",
+          "c556",
+          "c557",
+          "c559",
+          "c561",
+          "c563"
+        ],
+        "id": "c564"
+      },
+      {
+        "component": "List",
+        "children": [
+          "c544",
+          "c554",
+          "c564"
+        ],
+        "id": "c565"
+      },
+      {
+        "component": "Text",
+        "text": "*Save and communicate privacy choices 80 partners can use this special purpose*",
+        "id": "c566"
+      },
+      {
+        "component": "Text",
+        "text": "Always Active",
+        "id": "c567"
+      },
+      {
+        "component": "Text",
+        "text": "The choices you make regarding the purposes and entities listed in this notice are saved and made available to those entities in the form of digital signals (such as a string of characters). This is necessary in order to enable both this service and those entities to respect such choices.",
+        "id": "c568"
+      },
+      {
+        "component": "Text",
+        "text": "List of IAB Vendors",
+        "id": "c569"
+      },
+      {
+        "component": "Button",
+        "child": "c569",
+        "action": {
+          "event": {
+            "name": "activate",
+            "context": {
+              "label": "List of IAB Vendors"
+            }
+          }
+        },
+        "id": "c570"
+      },
+      {
+        "component": "Text",
+        "text": "| View Full Legal Text",
+        "id": "c571"
+      },
+      {
+        "component": "Button",
+        "child": "c571",
+        "action": {
+          "event": {
+            "name": "activate",
+            "context": {
+              "label": "| View Full Legal Text"
+            }
+          }
+        },
+        "id": "c572"
+      },
+      {
+        "component": "Column",
+        "children": [
+          "c373",
+          "c374",
+          "c375",
+          "c376",
+          "c378",
           "c400",
           "c401",
           "c402",
           "c403",
-          "c405",
-          "c407",
+          "c404",
+          "c406",
           "c408",
           "c409",
           "c410",
+          "c411",
           "c412",
+          "c413",
           "c414",
-          "c445",
-          "c446",
-          "c447",
-          "c448",
+          "c415",
+          "c417",
+          "c419",
+          "c421",
           "c450",
-          "c452"
+          "c506",
+          "c508",
+          "c509",
+          "c510",
+          "c511",
+          "c512",
+          "c514",
+          "c515",
+          "c516",
+          "c517",
+          "c518",
+          "c520",
+          "c521",
+          "c522",
+          "c523",
+          "c525",
+          "c527",
+          "c528",
+          "c529",
+          "c530",
+          "c532",
+          "c534",
+          "c565",
+          "c566",
+          "c567",
+          "c568",
+          "c570",
+          "c572"
         ],
-        "id": "c453"
+        "id": "c573"
       },
       {
         "component": "Text",
         "text": "Back Button",
-        "id": "c454"
+        "id": "c574"
       },
       {
         "component": "Button",
-        "child": "c454",
+        "child": "c574",
         "action": {
           "event": {
             "name": "activate",
@@ -3904,12 +5024,12 @@
             }
           }
         },
-        "id": "c455"
+        "id": "c575"
       },
       {
         "component": "Text",
         "text": "**Cookie List**",
-        "id": "c456"
+        "id": "c576"
       },
       {
         "value": {
@@ -3917,16 +5037,16 @@
         },
         "component": "TextField",
         "label": "Cookie list search",
-        "id": "c457"
+        "id": "c577"
       },
       {
         "component": "Text",
         "text": "Filter Icon",
-        "id": "c458"
+        "id": "c578"
       },
       {
         "component": "Button",
-        "child": "c458",
+        "child": "c578",
         "action": {
           "event": {
             "name": "activate",
@@ -3935,16 +5055,16 @@
             }
           }
         },
-        "id": "c459"
+        "id": "c579"
       },
       {
         "component": "Text",
         "text": "Clear",
-        "id": "c460"
+        "id": "c580"
       },
       {
         "component": "Button",
-        "child": "c460",
+        "child": "c580",
         "action": {
           "event": {
             "name": "activate",
@@ -3953,7 +5073,7 @@
             }
           }
         },
-        "id": "c461"
+        "id": "c581"
       },
       {
         "value": {
@@ -3961,26 +5081,26 @@
         },
         "component": "CheckBox",
         "label": "Field",
-        "id": "c462"
+        "id": "c582"
       },
       {
         "component": "Text",
         "text": "checkbox label",
-        "id": "c463"
+        "id": "c583"
       },
       {
         "component": "Text",
         "text": "label",
-        "id": "c464"
+        "id": "c584"
       },
       {
         "component": "Text",
         "text": "Apply",
-        "id": "c465"
+        "id": "c585"
       },
       {
         "component": "Button",
-        "child": "c465",
+        "child": "c585",
         "action": {
           "event": {
             "name": "activate",
@@ -3989,16 +5109,16 @@
             }
           }
         },
-        "id": "c466"
+        "id": "c586"
       },
       {
         "component": "Text",
         "text": "Cancel",
-        "id": "c467"
+        "id": "c587"
       },
       {
         "component": "Button",
-        "child": "c467",
+        "child": "c587",
         "action": {
           "event": {
             "name": "activate",
@@ -4007,29 +5127,29 @@
             }
           }
         },
-        "id": "c468"
+        "id": "c588"
       },
       {
         "component": "Column",
         "children": [
-          "c461",
-          "c462",
-          "c463",
-          "c464",
-          "c466",
-          "c468"
+          "c581",
+          "c582",
+          "c583",
+          "c584",
+          "c586",
+          "c588"
         ],
-        "id": "c469"
+        "id": "c589"
       },
       {
         "component": "Text",
         "text": "Consent",
-        "id": "c470"
+        "id": "c590"
       },
       {
         "component": "Text",
         "text": "Leg.Interest",
-        "id": "c471"
+        "id": "c591"
       },
       {
         "value": {
@@ -4037,26 +5157,26 @@
         },
         "component": "CheckBox",
         "label": "Field",
-        "id": "c472"
+        "id": "c592"
       },
       {
         "component": "Text",
         "text": "checkbox label",
-        "id": "c473"
+        "id": "c593"
       },
       {
         "component": "Text",
         "text": "label",
-        "id": "c474"
+        "id": "c594"
       },
       {
         "component": "Column",
         "children": [
-          "c472",
-          "c473",
-          "c474"
+          "c592",
+          "c593",
+          "c594"
         ],
-        "id": "c475"
+        "id": "c595"
       },
       {
         "value": {
@@ -4064,26 +5184,26 @@
         },
         "component": "CheckBox",
         "label": "Field",
-        "id": "c476"
+        "id": "c596"
       },
       {
         "component": "Text",
         "text": "checkbox label",
-        "id": "c477"
+        "id": "c597"
       },
       {
         "component": "Text",
         "text": "label",
-        "id": "c478"
+        "id": "c598"
       },
       {
         "component": "Column",
         "children": [
-          "c476",
-          "c477",
-          "c478"
+          "c596",
+          "c597",
+          "c598"
         ],
-        "id": "c479"
+        "id": "c599"
       },
       {
         "value": {
@@ -4091,65 +5211,69 @@
         },
         "component": "CheckBox",
         "label": "Field",
-        "id": "c480"
+        "id": "c600"
       },
       {
         "component": "Text",
         "text": "checkbox label",
-        "id": "c481"
+        "id": "c601"
       },
       {
         "component": "Text",
         "text": "label",
-        "id": "c482"
+        "id": "c602"
       },
       {
         "component": "Column",
         "children": [
-          "c480",
-          "c481",
-          "c482"
+          "c600",
+          "c601",
+          "c602"
         ],
-        "id": "c483"
+        "id": "c603"
       },
       {
         "component": "List",
         "children": [
-          "c475",
-          "c479",
-          "c483"
+          "c595",
+          "c599",
+          "c603"
         ],
-        "id": "c484"
+        "id": "c604"
       },
       {
         "component": "Column",
         "children": [
-          "c470",
-          "c471",
-          "c484"
+          "c590",
+          "c591",
+          "c604"
         ],
-        "id": "c485"
+        "id": "c605"
       },
       {
         "component": "Column",
         "children": [
-          "c455",
-          "c456",
-          "c457",
-          "c459",
-          "c469",
-          "c485"
+          "c575",
+          "c576",
+          "c577",
+          "c579",
+          "c589",
+          "c605"
         ],
-        "id": "c486"
+        "id": "c606"
+      },
+      {
+        "component": "Divider",
+        "id": "c607"
       },
       {
         "component": "Text",
         "text": "Reject All",
-        "id": "c487"
+        "id": "c608"
       },
       {
         "component": "Button",
-        "child": "c487",
+        "child": "c608",
         "action": {
           "event": {
             "name": "activate",
@@ -4158,16 +5282,16 @@
             }
           }
         },
-        "id": "c488"
+        "id": "c609"
       },
       {
         "component": "Text",
         "text": "Confirm My Choices",
-        "id": "c489"
+        "id": "c610"
       },
       {
         "component": "Button",
-        "child": "c489",
+        "child": "c610",
         "action": {
           "event": {
             "name": "activate",
@@ -4176,29 +5300,33 @@
             }
           }
         },
-        "id": "c490"
+        "id": "c611"
       },
       {
         "component": "Image",
         "url": "https://cdn.cookielaw.org/logos/static/powered_by_logo.svg",
+        "variant": "smallFeature",
+        "fit": "contain",
         "description": "Powered by Onetrust",
-        "id": "c491"
+        "id": "c612"
       },
       {
         "component": "Text",
         "text": "Drop your files here",
-        "id": "c492"
+        "id": "c613"
       },
       {
         "component": "Text",
         "text": "After you sign in, your upload will start.",
-        "id": "c493"
+        "id": "c614"
       },
       {
         "component": "Image",
         "url": "//ams-pageview-public.s3.amazonaws.com/1x1-pixel.png?id=237ecab448e7",
+        "variant": "smallFeature",
+        "fit": "contain",
         "description": ".",
-        "id": "c494"
+        "id": "c615"
       },
       {
         "id": "root",
@@ -4209,28 +5337,30 @@
           "c28",
           "c29",
           "c31",
-          "c217",
-          "c233",
-          "c234",
-          "c235",
-          "c237",
-          "c238",
-          "c240",
-          "c242",
-          "c244",
-          "c246",
-          "c247",
-          "c248",
-          "c250",
-          "c252",
-          "c453",
-          "c486",
-          "c488",
-          "c490",
-          "c491",
-          "c492",
-          "c493",
-          "c494"
+          "c336",
+          "c353",
+          "c352",
+          "c354",
+          "c355",
+          "c357",
+          "c358",
+          "c360",
+          "c362",
+          "c364",
+          "c366",
+          "c367",
+          "c368",
+          "c370",
+          "c372",
+          "c573",
+          "c607",
+          "c606",
+          "c609",
+          "c611",
+          "c612",
+          "c613",
+          "c614",
+          "c615"
         ]
       }
     ],

@@ -47,19 +47,17 @@ html[data-graft-takeover] #graft-root {
   margin: 0 auto;
   padding: 1.5rem;
 }
-/* A2UI Image has no size properties and defaults to object-fit: fill, so a site logo
-   arrives at its intrinsic size and takes over the viewport. Bounding it here is the
-   difference between three sites that look alike and three that do not. */
+/* Image sizing is the emitter's job -- it sets `Image.variant` from what the image is for,
+   which is the catalog's own size control. This is only a backstop so nothing can exceed the
+   column, however wrong a variant turns out to be. */
 html[data-graft-takeover] #graft-root img {
   max-width: 100%;
-  max-height: 12rem;
-  width: auto;
   height: auto;
-  object-fit: contain;
 }
-/* `a2ui-leptos` ships STRUCTURAL_CSS only -- layout, no theming -- so everything below is
-   Graft's. Without it Cards have no surface, nothing has rhythm, and the result reads as
-   one undifferentiated column of text. */
+/* `a2ui-leptos` ships STRUCTURAL_CSS only -- layout, no theming -- so Cards, rhythm and
+   rules are Graft's to supply. What is *not* here is anything the catalog can express:
+   sizing, direction and card-ness all come from the emitter, so that a saved or exported
+   design carries them and does not depend on this stylesheet. */
 html[data-graft-takeover] .a2ui-column > * + * { margin-block-start: 0.75rem; }
 html[data-graft-takeover] .a2ui-row { gap: 1rem; align-items: center; }
 html[data-graft-takeover] .a2ui-list { gap: 1rem; flex-wrap: wrap; }

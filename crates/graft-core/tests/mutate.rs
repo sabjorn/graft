@@ -10,7 +10,7 @@ use graft_core::emit::{ROOT_ID, emit_surface};
 use graft_core::mutate::{
     Direction, MutationError, add, find, move_among_siblings, move_to, remove,
 };
-use graft_core::{Block, FieldKind, GroupRole, PageModel};
+use graft_core::{Block, FieldKind, GroupRole, ImageRole, PageModel};
 use serde_json::Value;
 
 fn model(blocks: Vec<Block>) -> PageModel {
@@ -50,6 +50,7 @@ fn sample() -> Value {
             Block::Image {
                 src: "/i.png".into(),
                 alt: None,
+                role: ImageRole::Thumbnail,
             },
             Block::Form {
                 action: Some("/go".into()),

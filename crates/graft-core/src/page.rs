@@ -58,6 +58,45 @@ pub enum GroupRole {
     Section,
 }
 
+/// What an image is *for*, which decides how big it renders.
+///
+/// A2UI's `Image.variant` is the only size control the catalog offers, so getting this right
+/// is the difference between a site logo filling the viewport and a page that reads normally.
+#[derive(Clone, Copy, Debug, Deserialize, Eq, PartialEq, Serialize)]
+#[serde(rename_all = "snake_case")]
+pub enum ImageRole {
+    /// A glyph-sized mark: bullets, UI affordances, inline badges.
+    Icon,
+    /// A small round or square portrait.
+    Avatar,
+    /// A thumbnail in a grid or list.
+    Thumbnail,
+    /// The main image of a section.
+    Feature,
+    /// A full-width banner at the top of the page.
+    Hero,
+}
+
+/// How prominent a run of text is.
+#[derive(Clone, Copy, Debug, Default, Deserialize, Eq, PartialEq, Serialize)]
+#[serde(rename_all = "snake_case")]
+pub enum TextRole {
+    /// Ordinary prose.
+    #[default]
+    Body,
+    /// Secondary text: metadata, timestamps, figure captions, fine print.
+    Caption,
+}
+
+/// Which way a repeated run was laid out on the page.
+#[derive(Clone, Copy, Debug, Default, Deserialize, Eq, PartialEq, Serialize)]
+#[serde(rename_all = "snake_case")]
+pub enum Flow {
+    #[default]
+    Vertical,
+    Horizontal,
+}
+
 /// The kind of input a [`Block::Field`] stands for.
 #[derive(Clone, Copy, Debug, Deserialize, Eq, PartialEq, Serialize)]
 #[serde(rename_all = "snake_case")]
@@ -83,11 +122,14 @@ pub enum Block {
     },
     Text {
         text: String,
+        #[serde(default, skip_serializing_if = "is_body")]
+        role: TextRole,
     },
     Image {
         src: String,
         #[serde(default, skip_serializing_if = "Option::is_none")]
         alt: Option<String>,
+        role: ImageRole,
     },
     Link {
         href: String,
@@ -120,5 +162,27 @@ pub enum Block {
     List {
         shape: String,
         items: Vec<Vec<Block>>,
+        /// How the run was laid out on the source page.
+        #[serde(default, skip_serializing_if = "is_vertical")]
+        flow: Flow,
+        /// Whether each item drew a box of its own, and so should render as a `Card`.
+        #[serde(default, skip_serializing_if = "std::ops::Not::not")]
+        carded: bool,
     },
+}
+
+#[allow(
+    clippy::trivially_copy_pass_by_ref,
+    reason = "serde requires this signature"
+)]
+fn is_body(role: &TextRole) -> bool {
+    *role == TextRole::Body
+}
+
+#[allow(
+    clippy::trivially_copy_pass_by_ref,
+    reason = "serde requires this signature"
+)]
+fn is_vertical(flow: &Flow) -> bool {
+    *flow == Flow::Vertical
 }

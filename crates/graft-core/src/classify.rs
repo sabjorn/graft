@@ -4,8 +4,69 @@
 //! repeated structure, what gets thrown away — precisely so it can be tested without a
 //! browser.
 
-use crate::page::{Block, FieldKind, GroupRole, Note, PageModel};
+use crate::page::{Block, FieldKind, Flow, GroupRole, ImageRole, Note, PageModel, TextRole};
 use crate::raw::{RawNode, Shadow};
+
+/// Widest an image can be and still be a glyph rather than content.
+const ICON_MAX: f32 = 40.0;
+/// Widest a thumbnail gets before it is the subject of its section.
+const THUMBNAIL_MAX: f32 = 220.0;
+/// An image at least this wide, near the top, is a banner.
+const HERO_MIN_WIDTH: f32 = 600.0;
+/// How far down the page still counts as "the top" for hero purposes.
+const HERO_MAX_TOP: f32 = 400.0;
+/// Text below this size is secondary — metadata, fine print, timestamps.
+const CAPTION_MAX_FONT: f32 = 13.0;
+
+/// What an image is for, from how it rendered.
+///
+/// Markup cannot tell us this: a logo, a thumbnail and a hero banner are all `<img>`. Size
+/// and position can, and they are the only signal that generalises across sites nobody wrote
+/// for us.
+fn image_role(node: &RawNode) -> ImageRole {
+    let Some(layout) = node.layout else {
+        // Handwritten trees in tests carry no geometry; a thumbnail is the least wrong guess,
+        // being the one that neither disappears nor dominates.
+        return ImageRole::Thumbnail;
+    };
+
+    let longest = layout.width.max(layout.height);
+    if longest <= ICON_MAX {
+        // Round images at glyph size are almost always people.
+        return if is_avatarish(node) {
+            ImageRole::Avatar
+        } else {
+            ImageRole::Icon
+        };
+    }
+    if layout.width >= HERO_MIN_WIDTH && layout.top <= HERO_MAX_TOP {
+        return ImageRole::Hero;
+    }
+    if longest <= THUMBNAIL_MAX {
+        return ImageRole::Thumbnail;
+    }
+    ImageRole::Feature
+}
+
+/// Whether an image looks like a person rather than a symbol.
+fn is_avatarish(node: &RawNode) -> bool {
+    let hint = |key: &str| node.attr(key).unwrap_or_default().to_ascii_lowercase();
+    let haystack = format!("{} {} {}", hint("class"), hint("alt"), hint("src"));
+    ["avatar", "profile", "user", "author", "photo"]
+        .iter()
+        .any(|needle| haystack.contains(needle))
+}
+
+/// How prominent a run of text is, from its rendered size.
+fn text_role(node: &RawNode) -> TextRole {
+    match node.layout {
+        Some(layout) if layout.font_size > 0.0 && layout.font_size <= CAPTION_MAX_FONT => {
+            TextRole::Caption
+        }
+        _ if matches!(node.tag.as_str(), "figcaption" | "small") => TextRole::Caption,
+        _ => TextRole::Body,
+    }
+}
 
 /// Tags whose content never belongs in a page model.
 const IGNORED: &[&str] = &[
@@ -67,7 +128,15 @@ fn children_of(node: &RawNode, path: &mut Path, notes: &mut Vec<Note>) -> Vec<Bl
             // Items can vanish once classified (a run of empty wrappers, say), so the
             // threshold is re-checked against what actually survived.
             if items.len() >= MIN_LIST_ITEMS {
-                blocks.push(Block::List { shape, items });
+                let run = &children[index..end];
+                blocks.push(Block::List {
+                    shape,
+                    items,
+                    flow: run_flow(node, run),
+                    carded: run
+                        .iter()
+                        .all(|item| item.layout.is_some_and(|layout| layout.has_surface)),
+                });
             } else {
                 blocks.extend(items.into_iter().flatten());
             }
@@ -80,6 +149,29 @@ fn children_of(node: &RawNode, path: &mut Path, notes: &mut Vec<Note>) -> Vec<Bl
     }
 
     blocks
+}
+
+/// Which way a repeated run was laid out.
+///
+/// Taken from the items' own positions rather than the parent's `display`, because a flex
+/// container that wrapped onto several lines is still, visually, a grid of cards — and that
+/// is what the reader sees.
+fn run_flow(parent: &RawNode, run: &[RawNode]) -> Flow {
+    if parent.layout.is_some_and(|layout| layout.children_inline) {
+        return Flow::Horizontal;
+    }
+    // Two items sharing a row is enough: it cannot have been a vertical stack.
+    let side_by_side = run
+        .windows(2)
+        .any(|pair| match (pair[0].layout, pair[1].layout) {
+            (Some(a), Some(b)) => b.top < a.top + a.height && b.top + b.height > a.top,
+            _ => false,
+        });
+    if side_by_side {
+        Flow::Horizontal
+    } else {
+        Flow::Vertical
+    }
 }
 
 /// Whether a repeated sibling is a *structure* worth collapsing.
@@ -151,6 +243,7 @@ fn leaf_block(node: &RawNode) -> Option<Block> {
                 .attr("alt")
                 .filter(|alt| !alt.is_empty())
                 .map(ToOwned::to_owned),
+            role: image_role(node),
         }),
         "a" => {
             let text = node.text_content();
@@ -170,14 +263,20 @@ fn leaf_block(node: &RawNode) -> Option<Block> {
                 return None;
             }
             let text = node.text_content();
-            (!text.is_empty()).then_some(Block::Text { text })
+            (!text.is_empty()).then(|| Block::Text {
+                text,
+                role: text_role(node),
+            })
         }
         "input" | "textarea" | "select" => Some(field(node)),
         _ => {
             // A custom element or div holding nothing but text is a text block.
             if node.children.is_empty() {
                 let text = node.text_content();
-                return (!text.is_empty()).then_some(Block::Text { text });
+                return (!text.is_empty()).then(|| Block::Text {
+                    text,
+                    role: text_role(node),
+                });
             }
             None
         }

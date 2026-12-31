@@ -14,5 +14,5 @@ pub mod raw;
 pub mod store;
 pub mod surface;
 
-pub use page::{Block, FieldKind, GroupRole, Note, PageModel};
-pub use raw::{RawNode, Shadow};
+pub use page::{Block, FieldKind, Flow, GroupRole, ImageRole, Note, PageModel, TextRole};
+pub use raw::{Layout, RawNode, Shadow};

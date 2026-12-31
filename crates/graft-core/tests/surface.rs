@@ -7,7 +7,7 @@ mod catalog;
 
 use graft_core::emit::emit_surface;
 use graft_core::surface::{SurfaceError, check};
-use graft_core::{Block, GroupRole, PageModel};
+use graft_core::{Block, GroupRole, PageModel, TextRole};
 use serde_json::{Value, json};
 
 fn sample() -> Value {
@@ -24,6 +24,7 @@ fn sample() -> Value {
                     role: GroupRole::Main,
                     children: vec![Block::Text {
                         text: "Body".into(),
+                        role: TextRole::Body,
                     }],
                 },
             ],

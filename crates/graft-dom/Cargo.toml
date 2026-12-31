@@ -21,9 +21,12 @@ wasm-bindgen-futures = "0.4"
 version = "0.3"
 features = [
     "Document",
+    "CssStyleDeclaration",
+    "DomRect",
     "DomTokenList",
     "Element",
     "HtmlElement",
+    "Location",
     "MutationObserver",
     "MutationObserverInit",
     "MutationRecord",
